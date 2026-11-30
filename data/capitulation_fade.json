@@ -1,16 +1,37 @@
 {
   "date": "2026-11-30",
-  "updated_at": "2026-11-30T14:11:15.456442+00:00",
+  "updated_at": "2026-11-30T21:09:26.406706+00:00",
   "stocks": [
     {
-      "ticker": "STOK",
+      "ticker": "SMMT",
+      "setup": "Fade Short",
+      "direction": "short",
+      "score": "5/6",
+      "close": 20.41,
+      "stretch": "+48.5%",
+      "rvol": "6.3x",
+      "roc3": "+94.4%",
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": []
+    },
+    {
+      "ticker": "LIND",
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 36.87,
-      "stretch": "+31.2%",
-      "rvol": "0.5x",
-      "roc3": "+31.1%",
+      "close": 40.56,
+      "stretch": "+20.3%",
+      "rvol": "8.9x",
+      "roc3": "+23.5%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -28,10 +49,10 @@
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 28.2,
-      "stretch": "+9.4%",
-      "rvol": "0.7x",
-      "roc3": "+8.3%",
+      "close": 28.93,
+      "stretch": "+11.7%",
+      "rvol": "1.4x",
+      "roc3": "+9.5%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -45,17 +66,35 @@
       "corporate_flags": []
     },
     {
-      "ticker": "DKS",
+      "ticker": "STOK",
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 164.41,
-      "stretch": "+13.2%",
-      "rvol": "0.7x",
-      "roc3": "+23.0%",
-      "earnings_date": "2026-11-24",
-      "earnings_move_pct": 14.59,
-      "sessions_since_earnings": 2,
+      "close": 37.11,
+      "stretch": "+29.6%",
+      "rvol": "1.8x",
+      "roc3": "+13.0%",
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": []
+    },
+    {
+      "ticker": "NTSK",
+      "setup": "Fade Short",
+      "direction": "short",
+      "score": "4/6",
+      "close": 28.64,
+      "stretch": "+21.9%",
+      "rvol": "2.0x",
+      "roc3": "+12.2%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -73,13 +112,13 @@
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 184.43,
-      "stretch": "+18.9%",
-      "rvol": "1.1x",
-      "roc3": "+31.3%",
+      "close": 186.15,
+      "stretch": "+19.1%",
+      "rvol": "1.3x",
+      "roc3": "+10.7%",
       "earnings_date": "2026-11-24",
       "earnings_move_pct": 19.69,
-      "sessions_since_earnings": 2,
+      "sessions_since_earnings": 3,
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -93,35 +132,14 @@
       "corporate_flags": []
     },
     {
-      "ticker": "VRDN",
+      "ticker": "TTWO",
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 38.82,
-      "stretch": "+27.2%",
-      "rvol": "0.5x",
-      "roc3": "+21.7%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "CHTR",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 153.87,
-      "stretch": "+17.9%",
+      "close": 237.61,
+      "stretch": "+10.0%",
       "rvol": "0.9x",
-      "roc3": "+20.3%",
+      "roc3": "+7.8%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -135,35 +153,14 @@
       "corporate_flags": []
     },
     {
-      "ticker": "INSM",
+      "ticker": "GCT",
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 170.44,
-      "stretch": "+32.9%",
-      "rvol": "0.7x",
-      "roc3": "+14.3%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": null
-    },
-    {
-      "ticker": "LIF",
-      "setup": "Fade Long",
-      "direction": "long",
-      "score": "4/6",
-      "close": 38.68,
-      "stretch": "-10.9%",
-      "rvol": "0.5x",
-      "roc3": "-6.6%",
+      "close": 67.35,
+      "stretch": "+8.6%",
+      "rvol": "1.3x",
+      "roc3": "+14.2%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -177,35 +174,14 @@
       "corporate_flags": []
     },
     {
-      "ticker": "VIA",
+      "ticker": "QLYS",
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 48.14,
-      "stretch": "+13.1%",
-      "rvol": "0.4x",
-      "roc3": "+5.1%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "GRDN",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 52.82,
-      "stretch": "+12.8%",
+      "close": 210.51,
+      "stretch": "+9.1%",
       "rvol": "1.0x",
-      "roc3": "+11.1%",
+      "roc3": "+9.6%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -220,9 +196,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 728.32,
-    "chg_3d_pct": 0.83,
-    "chg_5d_pct": 1.74,
-    "vs_sma20_pct": -1.35
+    "last_close": 731.67,
+    "chg_3d_pct": 1.79,
+    "chg_5d_pct": 6.07,
+    "vs_sma20_pct": -0.73
   }
 }
