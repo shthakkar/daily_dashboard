@@ -1,5 +1,34 @@
 {
-  "date": "2026-11-29",
-  "updated_at": "2026-11-29T14:11:03.549506+00:00",
-  "stocks": []
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T14:11:24.567205+00:00",
+  "stocks": [
+    {
+      "ticker": "CIRC",
+      "price": "$0.14",
+      "change": "+3.95%",
+      "volume": "44.5M",
+      "avg_volume": "1.1M",
+      "rel_volume": "792.8x",
+      "high_dollar_volume": false,
+      "earnings_date": "2026-11-23"
+    },
+    {
+      "ticker": "QNME",
+      "price": "$0.20",
+      "change": "-24.62%",
+      "volume": "85.3M",
+      "avg_volume": "11.0M",
+      "rel_volume": "155.5x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "SMMT",
+      "price": "$17.69",
+      "change": "+66.42%",
+      "volume": "7.7M",
+      "avg_volume": "6.6M",
+      "rel_volume": "23.3x",
+      "high_dollar_volume": false
+    }
+  ]
 }

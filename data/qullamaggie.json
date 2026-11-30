@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-29",
-  "updated_at": "2026-11-29T14:11:03.555960+00:00",
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T14:11:24.572399+00:00",
   "stocks": [
     {
       "ticker": "BBY",
       "tightness": 5.2,
       "rating": "Medium",
       "close": 104.18,
-      "avg_rank": 0.9306,
+      "avg_rank": 0.9304,
       "earnings_date": "2026-11-24"
     },
     {
@@ -22,42 +22,42 @@
       "tightness": 1.9,
       "rating": "Wide",
       "close": 111.52,
-      "avg_rank": 0.9498
+      "avg_rank": 0.9501
     },
     {
       "ticker": "PCOR",
       "tightness": 1.5,
       "rating": "Wide",
       "close": 75.48,
-      "avg_rank": 0.9326
+      "avg_rank": 0.9324
     },
     {
       "ticker": "CDW",
       "tightness": 1.4,
       "rating": "Wide",
       "close": 179.1,
-      "avg_rank": 0.9222
+      "avg_rank": 0.9223
     },
     {
       "ticker": "BBIO",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 91.12,
-      "avg_rank": 0.9238
+      "avg_rank": 0.9235
     },
     {
       "ticker": "GKOS",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 264.06,
-      "avg_rank": 0.9723
+      "avg_rank": 0.9722
     },
     {
       "ticker": "INSM",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 170.44,
-      "avg_rank": 0.9209
+      "avg_rank": 0.9207
     },
     {
       "ticker": "KYMR",
@@ -71,7 +71,7 @@
       "tightness": 1.0,
       "rating": "Wide",
       "close": 28.5,
-      "avg_rank": 0.9904
+      "avg_rank": 0.9903
     },
     {
       "ticker": "SN",
@@ -85,7 +85,7 @@
       "tightness": 1.0,
       "rating": "Wide",
       "close": 69.46,
-      "avg_rank": 0.9683
+      "avg_rank": 0.9682
     }
   ]
 }
