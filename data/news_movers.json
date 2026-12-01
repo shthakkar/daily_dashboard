@@ -1,141 +1,59 @@
 {
-  "date": "2026-11-30",
-  "updated_at": "2026-11-30T21:09:33.612236+00:00",
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T14:11:18.281839+00:00",
   "stocks": [
     {
-      "ticker": "CIRC",
-      "price": "$0.36",
-      "change": "+163.16%",
-      "volume": "570.6M",
-      "avg_volume": "1.1M",
-      "rel_volume": "508.4x",
-      "high_dollar_volume": false,
-      "earnings_date": "2026-11-23"
-    },
-    {
-      "ticker": "SEER",
-      "price": "$1.81",
-      "change": "+26.57%",
-      "volume": "13.5M",
-      "avg_volume": "217.1K",
-      "rel_volume": "62.0x",
+      "ticker": "JEM",
+      "price": "$4.00",
+      "change": "+116.15%",
+      "volume": "23.0M",
+      "avg_volume": "55.8K",
+      "rel_volume": "8249.5x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "EVRL",
-      "price": "$0.83",
-      "change": "-1.43%",
-      "volume": "5.1M",
-      "avg_volume": "148.8K",
-      "rel_volume": "34.2x",
+      "ticker": "SRTM",
+      "price": "$0.34",
+      "change": "+38.00%",
+      "volume": "72.7M",
+      "avg_volume": "713.5K",
+      "rel_volume": "2038.0x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "CADL",
-      "price": "$2.39",
-      "change": "-60.17%",
-      "volume": "30.8M",
-      "avg_volume": "1.3M",
-      "rel_volume": "24.5x",
+      "ticker": "TPST",
+      "price": "$0.48",
+      "change": "+58.31%",
+      "volume": "140.9M",
+      "avg_volume": "3.2M",
+      "rel_volume": "877.9x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "LIND",
-      "price": "$40.56",
-      "change": "+24.84%",
-      "volume": "13.6M",
-      "avg_volume": "908.2K",
-      "rel_volume": "15.0x",
-      "high_dollar_volume": true
-    },
-    {
-      "ticker": "QNME",
-      "price": "$0.15",
-      "change": "-44.79%",
-      "volume": "120.3M",
-      "avg_volume": "11.0M",
-      "rel_volume": "11.0x",
-      "high_dollar_volume": false
-    },
-    {
-      "ticker": "SMMT",
-      "price": "$20.41",
-      "change": "+92.00%",
-      "volume": "62.8M",
-      "avg_volume": "6.6M",
-      "rel_volume": "9.6x",
-      "high_dollar_volume": true
-    },
-    {
-      "ticker": "ASH",
-      "price": "$71.35",
-      "change": "+0.22%",
-      "volume": "6.3M",
-      "avg_volume": "685.7K",
-      "rel_volume": "9.2x",
-      "high_dollar_volume": true
-    },
-    {
-      "ticker": "KNTK",
-      "price": "$56.38",
-      "change": "-5.66%",
-      "volume": "9.8M",
-      "avg_volume": "1.2M",
-      "rel_volume": "8.0x",
-      "high_dollar_volume": true
-    },
-    {
-      "ticker": "CTRI",
-      "price": "$21.75",
-      "change": "-3.33%",
-      "volume": "15.1M",
-      "avg_volume": "2.0M",
-      "rel_volume": "7.5x",
-      "high_dollar_volume": true
-    },
-    {
-      "ticker": "TARA",
-      "price": "$3.08",
-      "change": "+12.41%",
-      "volume": "8.0M",
-      "avg_volume": "1.1M",
-      "rel_volume": "7.3x",
-      "high_dollar_volume": false
-    },
-    {
-      "ticker": "LFST",
-      "price": "$13.99",
-      "change": "-4.24%",
-      "volume": "32.4M",
-      "avg_volume": "5.3M",
-      "rel_volume": "6.1x",
-      "high_dollar_volume": true
-    },
-    {
-      "ticker": "LEGN",
-      "price": "$17.70",
-      "change": "-2.26%",
-      "volume": "9.3M",
-      "avg_volume": "2.3M",
-      "rel_volume": "4.0x",
-      "high_dollar_volume": false
-    },
-    {
-      "ticker": "AIOT",
-      "price": "$2.12",
-      "change": "+6.53%",
-      "volume": "7.5M",
-      "avg_volume": "1.9M",
-      "rel_volume": "3.9x",
-      "high_dollar_volume": false
-    },
-    {
-      "ticker": "SIDU",
-      "price": "$1.16",
-      "change": "+8.41%",
+      "ticker": "PARA",
+      "price": "$3.25",
+      "change": "+32.63%",
       "volume": "12.6M",
-      "avg_volume": "4.1M",
-      "rel_volume": "3.1x",
+      "avg_volume": "312.9K",
+      "rel_volume": "806.5x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "SRFM",
+      "price": "$0.47",
+      "change": "+17.60%",
+      "volume": "14.2M",
+      "avg_volume": "4.5M",
+      "rel_volume": "63.4x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "MEDS",
+      "price": "$1.35",
+      "change": "+15.38%",
+      "volume": "9.6M",
+      "avg_volume": "10.1M",
+      "rel_volume": "19.1x",
       "high_dollar_volume": false
     }
   ]

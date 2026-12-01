@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "updated_at": "2026-11-30T21:09:26.406706+00:00",
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T14:11:10.338102+00:00",
   "stocks": [
     {
       "ticker": "SMMT",
@@ -30,7 +30,7 @@
       "score": "4/6",
       "close": 40.56,
       "stretch": "+20.3%",
-      "rvol": "8.9x",
+      "rvol": "9.0x",
       "roc3": "+23.5%",
       "analyst_tape": {
         "status": "ok",
@@ -51,7 +51,7 @@
       "score": "4/6",
       "close": 28.93,
       "stretch": "+11.7%",
-      "rvol": "1.4x",
+      "rvol": "1.5x",
       "roc3": "+9.5%",
       "analyst_tape": {
         "status": "ok",
@@ -93,7 +93,7 @@
       "score": "4/6",
       "close": 28.64,
       "stretch": "+21.9%",
-      "rvol": "2.0x",
+      "rvol": "2.2x",
       "roc3": "+12.2%",
       "analyst_tape": {
         "status": "ok",
@@ -112,9 +112,9 @@
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 186.15,
+      "close": 186.12,
       "stretch": "+19.1%",
-      "rvol": "1.3x",
+      "rvol": "1.6x",
       "roc3": "+10.7%",
       "earnings_date": "2026-11-24",
       "earnings_move_pct": 19.69,
@@ -138,8 +138,29 @@
       "score": "4/6",
       "close": 237.61,
       "stretch": "+10.0%",
-      "rvol": "0.9x",
+      "rvol": "1.0x",
       "roc3": "+7.8%",
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": []
+    },
+    {
+      "ticker": "CHTR",
+      "setup": "Fade Short",
+      "direction": "short",
+      "score": "4/6",
+      "close": 150.23,
+      "stretch": "+13.4%",
+      "rvol": "3.0x",
+      "roc3": "+10.6%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -180,7 +201,7 @@
       "score": "4/6",
       "close": 210.51,
       "stretch": "+9.1%",
-      "rvol": "1.0x",
+      "rvol": "1.1x",
       "roc3": "+9.6%",
       "analyst_tape": {
         "status": "ok",
@@ -196,9 +217,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 731.67,
-    "chg_3d_pct": 1.79,
-    "chg_5d_pct": 6.07,
-    "vs_sma20_pct": -0.73
+    "last_close": 732.92,
+    "chg_3d_pct": 1.97,
+    "chg_5d_pct": 6.25,
+    "vs_sma20_pct": -0.57
   }
 }
