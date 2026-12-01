@@ -1,135 +1,121 @@
 {
   "date": "2026-12-01",
-  "updated_at": "2026-12-01T14:11:18.289048+00:00",
+  "updated_at": "2026-12-01T21:08:56.055640+00:00",
   "stocks": [
     {
-      "ticker": "MRNA",
-      "tightness": 5.9,
-      "rating": "Tight",
-      "close": 243.8,
-      "avg_rank": 0.9803
-    },
-    {
       "ticker": "BBY",
-      "tightness": 5.6,
-      "rating": "Tight",
-      "close": 102.75,
-      "avg_rank": 0.9235,
+      "tightness": 5.3,
+      "rating": "Medium",
+      "close": 103.57,
+      "avg_rank": 0.9315,
       "earnings_date": "2026-11-24"
     },
     {
       "ticker": "OKTA",
-      "tightness": 4.2,
+      "tightness": 5.2,
       "rating": "Medium",
-      "close": 216.2,
-      "avg_rank": 0.9823,
+      "close": 206.28,
+      "avg_rank": 0.9577,
       "earnings_date": "2026-12-01"
     },
     {
-      "ticker": "PANW",
-      "tightness": 4.0,
+      "ticker": "MRNA",
+      "tightness": 5.1,
       "rating": "Medium",
-      "close": 403.96,
-      "avg_rank": 0.9678
+      "close": 238.53,
+      "avg_rank": 0.946
+    },
+    {
+      "ticker": "NET",
+      "tightness": 4.3,
+      "rating": "Medium",
+      "close": 332.52,
+      "avg_rank": 0.9347
+    },
+    {
+      "ticker": "PANW",
+      "tightness": 3.0,
+      "rating": "Wide",
+      "close": 397.57,
+      "avg_rank": 0.9577
     },
     {
       "ticker": "ZS",
-      "tightness": 3.1,
+      "tightness": 2.6,
       "rating": "Wide",
-      "close": 260.46,
-      "avg_rank": 0.971,
+      "close": 257.89,
+      "avg_rank": 0.9698,
       "earnings_date": "2026-11-23"
     },
     {
-      "ticker": "LTH",
-      "tightness": 2.8,
-      "rating": "Wide",
-      "close": 48.56,
-      "avg_rank": 0.9283
-    },
-    {
-      "ticker": "SYRE",
-      "tightness": 2.8,
-      "rating": "Wide",
-      "close": 106.2,
-      "avg_rank": 0.9493
-    },
-    {
       "ticker": "SAIL",
-      "tightness": 1.8,
+      "tightness": 2.2,
       "rating": "Wide",
-      "close": 23.91,
-      "avg_rank": 0.9308
+      "close": 23.42,
+      "avg_rank": 0.9254
     },
     {
-      "ticker": "PCOR",
-      "tightness": 1.6,
+      "ticker": "SMMT",
+      "tightness": 2.2,
       "rating": "Wide",
-      "close": 75.46,
-      "avg_rank": 0.9271
-    },
-    {
-      "ticker": "U",
-      "tightness": 1.6,
-      "rating": "Wide",
-      "close": 51.32,
-      "avg_rank": 0.9835
+      "close": 23.48,
+      "avg_rank": 0.9625
     },
     {
       "ticker": "FROG",
-      "tightness": 1.0,
+      "tightness": 1.5,
       "rating": "Wide",
-      "close": 116.89,
-      "avg_rank": 0.9694
+      "close": 113.11,
+      "avg_rank": 0.9657
+    },
+    {
+      "ticker": "TGTX",
+      "tightness": 1.2,
+      "rating": "Wide",
+      "close": 68.46,
+      "avg_rank": 0.969
     },
     {
       "ticker": "GKOS",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 262.21,
-      "avg_rank": 0.973
-    },
-    {
-      "ticker": "INSM",
-      "tightness": 1.0,
-      "rating": "Wide",
-      "close": 170.55,
-      "avg_rank": 0.9231
+      "close": 265.37,
+      "avg_rank": 0.9851
     },
     {
       "ticker": "KYMR",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 173.0,
+      "close": 173.77,
       "avg_rank": 0.9907
     },
     {
       "ticker": "NTSK",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 28.64,
-      "avg_rank": 0.9948
+      "close": 27.69,
+      "avg_rank": 0.9915
     },
     {
-      "ticker": "SMMT",
+      "ticker": "PCOR",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 20.41,
-      "avg_rank": 0.9223
+      "close": 79.7,
+      "avg_rank": 0.9476
     },
     {
       "ticker": "SN",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 235.7,
-      "avg_rank": 0.9714
+      "close": 240.36,
+      "avg_rank": 0.9806
     },
     {
-      "ticker": "TGTX",
+      "ticker": "U",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 68.89,
-      "avg_rank": 0.9722
+      "close": 53.61,
+      "avg_rank": 0.9879
     }
   ]
 }
