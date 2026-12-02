@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "updated_at": "2026-12-01T21:08:52.345263+00:00",
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02T14:11:53.229082+00:00",
   "stocks": [
     {
       "ticker": "SMMT",
@@ -51,7 +51,7 @@
       "score": "4/6",
       "close": 69.55,
       "stretch": "+11.1%",
-      "rvol": "0.8x",
+      "rvol": "0.9x",
       "roc3": "+12.7%",
       "analyst_tape": {
         "status": "ok",
@@ -93,7 +93,7 @@
       "score": "4/6",
       "close": 90.81,
       "stretch": "+15.8%",
-      "rvol": "0.7x",
+      "rvol": "0.9x",
       "roc3": "+7.2%",
       "analyst_tape": {
         "status": "ok",
@@ -112,9 +112,9 @@
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 36.63,
+      "close": 36.64,
       "stretch": "+9.7%",
-      "rvol": "0.7x",
+      "rvol": "0.9x",
       "roc3": "+14.6%",
       "analyst_tape": {
         "status": "ok",
@@ -151,9 +151,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 738.95,
-    "chg_3d_pct": 3.1,
-    "chg_5d_pct": 2.31,
-    "vs_sma20_pct": 0.34
+    "last_close": 739.05,
+    "chg_3d_pct": 3.12,
+    "chg_5d_pct": 2.32,
+    "vs_sma20_pct": 0.35
   }
 }

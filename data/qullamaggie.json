@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-01",
-  "updated_at": "2026-12-01T21:08:56.055640+00:00",
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02T14:11:58.815833+00:00",
   "stocks": [
     {
       "ticker": "BBY",
-      "tightness": 5.3,
+      "tightness": 5.2,
       "rating": "Medium",
-      "close": 103.57,
-      "avg_rank": 0.9315,
+      "close": 103.59,
+      "avg_rank": 0.9306,
       "earnings_date": "2026-11-24"
     },
     {
@@ -15,7 +15,7 @@
       "tightness": 5.2,
       "rating": "Medium",
       "close": 206.28,
-      "avg_rank": 0.9577,
+      "avg_rank": 0.9571,
       "earnings_date": "2026-12-01"
     },
     {
@@ -23,28 +23,28 @@
       "tightness": 5.1,
       "rating": "Medium",
       "close": 238.53,
-      "avg_rank": 0.946
+      "avg_rank": 0.945
     },
     {
       "ticker": "NET",
       "tightness": 4.3,
       "rating": "Medium",
-      "close": 332.52,
-      "avg_rank": 0.9347
+      "close": 332.5,
+      "avg_rank": 0.9342
     },
     {
       "ticker": "PANW",
       "tightness": 3.0,
       "rating": "Wide",
       "close": 397.57,
-      "avg_rank": 0.9577
+      "avg_rank": 0.9571
     },
     {
       "ticker": "ZS",
       "tightness": 2.6,
       "rating": "Wide",
       "close": 257.89,
-      "avg_rank": 0.9698,
+      "avg_rank": 0.9695,
       "earnings_date": "2026-11-23"
     },
     {
@@ -52,70 +52,71 @@
       "tightness": 2.2,
       "rating": "Wide",
       "close": 23.42,
-      "avg_rank": 0.9254
+      "avg_rank": 0.925
     },
     {
       "ticker": "SMMT",
       "tightness": 2.2,
       "rating": "Wide",
       "close": 23.48,
-      "avg_rank": 0.9625
+      "avg_rank": 0.9631
     },
     {
       "ticker": "FROG",
       "tightness": 1.5,
       "rating": "Wide",
       "close": 113.11,
-      "avg_rank": 0.9657
+      "avg_rank": 0.9651
     },
     {
       "ticker": "TGTX",
       "tightness": 1.2,
       "rating": "Wide",
       "close": 68.46,
-      "avg_rank": 0.969
+      "avg_rank": 0.9687
     },
     {
       "ticker": "GKOS",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 265.37,
-      "avg_rank": 0.9851
+      "avg_rank": 0.9848
     },
     {
       "ticker": "KYMR",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 173.77,
-      "avg_rank": 0.9907
+      "avg_rank": 0.9904
     },
     {
       "ticker": "NTSK",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 27.69,
-      "avg_rank": 0.9915
+      "avg_rank": 0.9912,
+      "earnings_date": "2026-12-02"
     },
     {
       "ticker": "PCOR",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 79.7,
-      "avg_rank": 0.9476
+      "close": 79.71,
+      "avg_rank": 0.9474
     },
     {
       "ticker": "SN",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 240.36,
-      "avg_rank": 0.9806
+      "close": 240.42,
+      "avg_rank": 0.9803
     },
     {
       "ticker": "U",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 53.61,
-      "avg_rank": 0.9879
+      "avg_rank": 0.9876
     }
   ]
 }
