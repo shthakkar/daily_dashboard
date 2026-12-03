@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "updated_at": "2026-12-02T22:37:44.181313+00:00",
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03T14:11:43.291501+00:00",
   "stocks": [
     {
       "ticker": "OKTA",
@@ -22,7 +22,7 @@
       "tightness": 3.7,
       "rating": "Wide",
       "close": 329.98,
-      "avg_rank": 0.9246
+      "avg_rank": 0.924
     },
     {
       "ticker": "SMMT",
@@ -65,7 +65,7 @@
       "tightness": 1.0,
       "rating": "Wide",
       "close": 116.66,
-      "avg_rank": 0.9604
+      "avg_rank": 0.9599
     },
     {
       "ticker": "GKOS",
