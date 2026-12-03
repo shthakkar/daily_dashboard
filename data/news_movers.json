@@ -1,51 +1,201 @@
 {
   "date": "2026-12-03",
-  "updated_at": "2026-12-03T14:11:43.283887+00:00",
+  "updated_at": "2026-12-03T21:09:29.988441+00:00",
   "stocks": [
     {
-      "ticker": "MSTR",
-      "price": "$72.66",
-      "change": "-13.47%",
-      "volume": "18.0M",
-      "avg_volume": "21.6M",
-      "rel_volume": "16.7x",
-      "high_dollar_volume": true
-    },
-    {
-      "ticker": "IONQ",
-      "price": "$31.02",
-      "change": "+7.74%",
-      "volume": "9.1M",
-      "avg_volume": "23.6M",
-      "rel_volume": "7.8x",
+      "ticker": "ISPC",
+      "price": "$2.93",
+      "change": "+6.16%",
+      "volume": "5.5M",
+      "avg_volume": "171.1K",
+      "rel_volume": "31.9x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "QBTS",
-      "price": "$10.10",
-      "change": "+7.68%",
-      "volume": "5.7M",
-      "avg_volume": "16.2M",
-      "rel_volume": "7.0x",
+      "ticker": "QCLS",
+      "price": "$0.45",
+      "change": "+58.71%",
+      "volume": "64.3M",
+      "avg_volume": "5.1M",
+      "rel_volume": "12.6x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "BLBD",
+      "price": "$43.78",
+      "change": "-24.22%",
+      "volume": "6.3M",
+      "avg_volume": "532.0K",
+      "rel_volume": "11.9x",
+      "high_dollar_volume": false,
+      "earnings_date": "2026-12-02"
+    },
+    {
+      "ticker": "JEM",
+      "price": "$2.02",
+      "change": "-93.68%",
+      "volume": "14.9M",
+      "avg_volume": "2.0M",
+      "rel_volume": "7.5x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "VSXY",
+      "price": "$69.30",
+      "change": "-28.28%",
+      "volume": "13.0M",
+      "avg_volume": "1.7M",
+      "rel_volume": "7.5x",
+      "high_dollar_volume": true,
+      "earnings_date": "2026-12-03"
+    },
+    {
+      "ticker": "AI",
+      "price": "$7.18",
+      "change": "-34.53%",
+      "volume": "32.4M",
+      "avg_volume": "4.8M",
+      "rel_volume": "6.8x",
+      "high_dollar_volume": false,
+      "earnings_date": "2026-12-02"
+    },
+    {
+      "ticker": "RKT",
+      "price": "$14.93",
+      "change": "-4.17%",
+      "volume": "249.9M",
+      "avg_volume": "38.6M",
+      "rel_volume": "6.5x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "QNT",
+      "price": "$56.15",
+      "change": "+27.64%",
+      "volume": "12.1M",
+      "avg_volume": "2.4M",
+      "rel_volume": "5.1x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "BIIB",
+      "price": "$308.25",
+      "change": "+18.71%",
+      "volume": "5.8M",
+      "avg_volume": "1.2M",
+      "rel_volume": "5.0x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "LSCC",
+      "price": "$143.97",
+      "change": "+18.09%",
+      "volume": "11.1M",
+      "avg_volume": "2.3M",
+      "rel_volume": "4.9x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "MSTR",
+      "price": "$70.96",
+      "change": "-15.49%",
+      "volume": "93.3M",
+      "avg_volume": "21.6M",
+      "rel_volume": "4.3x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "HRL",
+      "price": "$19.51",
+      "change": "-11.60%",
+      "volume": "22.4M",
+      "avg_volume": "5.2M",
+      "rel_volume": "4.3x",
+      "high_dollar_volume": true,
+      "earnings_date": "2026-12-03"
+    },
+    {
+      "ticker": "DXCM",
+      "price": "$71.54",
+      "change": "-15.92%",
+      "volume": "17.4M",
+      "avg_volume": "4.2M",
+      "rel_volume": "4.1x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "NTSK",
+      "price": "$37.03",
+      "change": "+30.76%",
+      "volume": "28.2M",
+      "avg_volume": "7.1M",
+      "rel_volume": "4.0x",
+      "high_dollar_volume": true,
+      "earnings_date": "2026-12-02"
+    },
+    {
+      "ticker": "QUBT",
+      "price": "$6.21",
+      "change": "+11.89%",
+      "volume": "28.0M",
+      "avg_volume": "7.3M",
+      "rel_volume": "3.8x",
       "high_dollar_volume": false
     },
     {
       "ticker": "RGTI",
-      "price": "$11.16",
-      "change": "+7.71%",
-      "volume": "5.7M",
+      "price": "$12.03",
+      "change": "+16.12%",
+      "volume": "60.5M",
       "avg_volume": "16.8M",
-      "rel_volume": "6.8x",
+      "rel_volume": "3.6x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "QBTS",
+      "price": "$10.64",
+      "change": "+13.43%",
+      "volume": "57.4M",
+      "avg_volume": "16.2M",
+      "rel_volume": "3.5x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "BIAF",
+      "price": "$2.50",
+      "change": "+15.74%",
+      "volume": "10.6M",
+      "avg_volume": "3.0M",
+      "rel_volume": "3.5x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "BMNR",
-      "price": "$13.11",
-      "change": "-6.62%",
-      "volume": "8.0M",
-      "avg_volume": "35.3M",
-      "rel_volume": "4.5x",
-      "high_dollar_volume": false
+      "ticker": "IONQ",
+      "price": "$34.64",
+      "change": "+20.32%",
+      "volume": "81.4M",
+      "avg_volume": "23.6M",
+      "rel_volume": "3.5x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "SNOW",
+      "price": "$283.64",
+      "change": "-5.06%",
+      "volume": "16.6M",
+      "avg_volume": "4.9M",
+      "rel_volume": "3.4x",
+      "high_dollar_volume": true,
+      "earnings_date": "2026-12-02"
+    },
+    {
+      "ticker": "ASST",
+      "price": "$11.73",
+      "change": "-19.88%",
+      "volume": "27.8M",
+      "avg_volume": "8.4M",
+      "rel_volume": "3.3x",
+      "high_dollar_volume": true
     }
   ]
 }
