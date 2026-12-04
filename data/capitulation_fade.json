@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-03",
-  "updated_at": "2026-12-03T21:09:23.691374+00:00",
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T14:11:09.367585+00:00",
   "stocks": [
     {
       "ticker": "VSXY",
       "setup": "Fade Long",
       "direction": "long",
       "score": "6/6",
-      "close": 69.3,
+      "close": 69.26,
       "stretch": "-30.5%",
-      "rvol": "6.0x",
+      "rvol": "6.2x",
       "roc3": "-32.8%",
       "earnings_date": "2026-12-03",
-      "earnings_move_pct": -28.28,
+      "earnings_move_pct": -28.32,
       "sessions_since_earnings": 0,
       "analyst_tape": {
         "status": "ok",
@@ -120,7 +120,7 @@
       "score": "4/6",
       "close": 71.54,
       "stretch": "-12.6%",
-      "rvol": "3.9x",
+      "rvol": "4.0x",
       "roc3": "-13.3%",
       "analyst_tape": {
         "status": "ok",
@@ -156,7 +156,7 @@
         "tape_net": 0,
         "latest": []
       },
-      "corporate_flags": []
+      "corporate_flags": null
     },
     {
       "ticker": "SMMT",
@@ -181,9 +181,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 739.27,
-    "chg_3d_pct": 0.87,
-    "chg_5d_pct": 3.15,
-    "vs_sma20_pct": 0.67
+    "last_close": 739.18,
+    "chg_3d_pct": 0.85,
+    "chg_5d_pct": 3.14,
+    "vs_sma20_pct": 0.66
   }
 }
