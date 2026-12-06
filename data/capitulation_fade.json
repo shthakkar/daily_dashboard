@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "updated_at": "2026-12-04T21:09:11.779417+00:00",
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06T14:11:10.525467+00:00",
   "stocks": [
     {
       "ticker": "DOCU",
@@ -48,34 +48,13 @@
       "corporate_flags": []
     },
     {
-      "ticker": "STRC",
-      "setup": "Fade Long",
-      "direction": "long",
-      "score": "4/6",
-      "close": 87.06,
-      "stretch": "-10.4%",
-      "rvol": "1.9x",
-      "roc3": "-11.7%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
       "ticker": "S",
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
       "close": 31.89,
       "stretch": "+31.7%",
-      "rvol": "3.1x",
+      "rvol": "3.2x",
       "roc3": "+22.8%",
       "earnings_date": "2026-12-03",
       "earnings_move_pct": 19.98,
@@ -97,9 +76,9 @@
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 102.48,
+      "close": 102.49,
       "stretch": "+17.6%",
-      "rvol": "1.9x",
+      "rvol": "2.2x",
       "roc3": "+17.7%",
       "analyst_tape": {
         "status": "ok",
@@ -120,7 +99,7 @@
       "score": "4/6",
       "close": 144.03,
       "stretch": "+26.1%",
-      "rvol": "2.3x",
+      "rvol": "2.4x",
       "roc3": "+18.2%",
       "analyst_tape": {
         "status": "ok",
@@ -139,10 +118,10 @@
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 262.61,
+      "close": 262.71,
       "stretch": "+13.4%",
-      "rvol": "0.5x",
-      "roc3": "+9.2%",
+      "rvol": "0.6x",
+      "roc3": "+9.3%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -160,9 +139,9 @@
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 25.71,
+      "close": 25.7,
       "stretch": "+12.6%",
-      "rvol": "0.9x",
+      "rvol": "1.1x",
       "roc3": "+7.2%",
       "analyst_tape": {
         "status": "ok",
@@ -204,7 +183,7 @@
       "score": "4/6",
       "close": 138.81,
       "stretch": "-11.5%",
-      "rvol": "0.8x",
+      "rvol": "0.9x",
       "roc3": "-11.3%",
       "analyst_tape": {
         "status": "ok",

@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-04",
-  "updated_at": "2026-12-04T21:09:17.905362+00:00",
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06T14:11:18.296864+00:00",
   "stocks": [
     {
       "ticker": "RBRK",
       "tightness": 6.4,
       "rating": "Tight",
-      "close": 122.56,
-      "avg_rank": 0.9619,
+      "close": 122.65,
+      "avg_rank": 0.9613,
       "earnings_date": "2026-11-30"
     },
     {
@@ -15,36 +15,36 @@
       "tightness": 4.9,
       "rating": "Medium",
       "close": 88.28,
-      "avg_rank": 0.9579,
+      "avg_rank": 0.9572,
       "earnings_date": "2026-12-03"
     },
     {
       "ticker": "CRL",
       "tightness": 3.8,
       "rating": "Wide",
-      "close": 363.3,
-      "avg_rank": 0.9358
+      "close": 363.49,
+      "avg_rank": 0.9349
     },
     {
       "ticker": "CRWD",
       "tightness": 3.6,
       "rating": "Wide",
       "close": 267.31,
-      "avg_rank": 0.9659
+      "avg_rank": 0.9654
     },
     {
       "ticker": "NET",
       "tightness": 3.3,
       "rating": "Wide",
-      "close": 384.54,
-      "avg_rank": 0.9518
+      "close": 384.01,
+      "avg_rank": 0.9515
     },
     {
       "ticker": "OKTA",
       "tightness": 3.2,
       "rating": "Wide",
       "close": 228.41,
-      "avg_rank": 0.9823,
+      "avg_rank": 0.9821,
       "earnings_date": "2026-12-01"
     },
     {
@@ -52,14 +52,14 @@
       "tightness": 2.6,
       "rating": "Wide",
       "close": 466.61,
-      "avg_rank": 0.9839
+      "avg_rank": 0.9837
     },
     {
       "ticker": "S",
       "tightness": 2.1,
       "rating": "Wide",
       "close": 31.89,
-      "avg_rank": 0.9884,
+      "avg_rank": 0.9882,
       "earnings_date": "2026-12-03"
     },
     {
@@ -67,35 +67,35 @@
       "tightness": 1.0,
       "rating": "Wide",
       "close": 301.54,
-      "avg_rank": 0.9547
+      "avg_rank": 0.954
     },
     {
       "ticker": "CDW",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 183.99,
-      "avg_rank": 0.937
+      "avg_rank": 0.9361
     },
     {
       "ticker": "FROG",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 120.1,
-      "avg_rank": 0.9679
+      "avg_rank": 0.9674
     },
     {
       "ticker": "GKOS",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 266.52,
-      "avg_rank": 0.9799
+      "close": 266.37,
+      "avg_rank": 0.9792
     },
     {
       "ticker": "KYMR",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 172.34,
-      "avg_rank": 0.9831
+      "avg_rank": 0.9829
     },
     {
       "ticker": "NTSK",
@@ -110,35 +110,35 @@
       "tightness": 1.0,
       "rating": "Wide",
       "close": 26.27,
-      "avg_rank": 0.9699
+      "avg_rank": 0.9695
     },
     {
       "ticker": "SMMT",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 29.05,
-      "avg_rank": 0.9872
+      "avg_rank": 0.987
     },
     {
       "ticker": "SN",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 262.61,
-      "avg_rank": 0.9775
+      "close": 262.71,
+      "avg_rank": 0.9776
     },
     {
       "ticker": "TGTX",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 70.48,
-      "avg_rank": 0.9603
+      "avg_rank": 0.9589
     },
     {
       "ticker": "ZS",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 296.94,
-      "avg_rank": 0.9892
+      "avg_rank": 0.989
     }
   ]
 }
