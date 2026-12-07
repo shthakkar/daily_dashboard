@@ -1,19 +1,16 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T14:11:16.493950+00:00",
+  "updated_at": "2026-12-07T21:09:30.642952+00:00",
   "stocks": [
     {
-      "ticker": "DOCU",
-      "setup": "Fade Short",
-      "direction": "short",
+      "ticker": "BHF",
+      "setup": "Fade Long",
+      "direction": "long",
       "score": "5/6",
-      "close": 88.28,
-      "stretch": "+12.0%",
-      "rvol": "3.5x",
-      "roc3": "+13.4%",
-      "earnings_date": "2026-12-03",
-      "earnings_move_pct": 15.07,
-      "sessions_since_earnings": 1,
+      "close": 35.76,
+      "stretch": "-15.9%",
+      "rvol": "6.8x",
+      "roc3": "-18.2%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -27,14 +24,14 @@
       "corporate_flags": []
     },
     {
-      "ticker": "ATRC",
+      "ticker": "CELH",
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 66.02,
-      "stretch": "+17.4%",
-      "rvol": "3.2x",
-      "roc3": "+19.5%",
+      "close": 35.69,
+      "stretch": "+12.7%",
+      "rvol": "1.2x",
+      "roc3": "+15.4%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -48,122 +45,14 @@
       "corporate_flags": []
     },
     {
-      "ticker": "S",
+      "ticker": "ATEN",
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 31.89,
-      "stretch": "+31.7%",
-      "rvol": "3.2x",
-      "roc3": "+22.8%",
-      "earnings_date": "2026-12-03",
-      "earnings_move_pct": 19.98,
-      "sessions_since_earnings": 1,
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "BAH",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 102.49,
-      "stretch": "+17.6%",
-      "rvol": "2.2x",
-      "roc3": "+17.7%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "LSCC",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 144.03,
-      "stretch": "+26.1%",
-      "rvol": "2.4x",
-      "roc3": "+18.2%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "SN",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 262.71,
-      "stretch": "+13.4%",
-      "rvol": "0.6x",
-      "roc3": "+9.3%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "AMTM",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 25.7,
-      "stretch": "+12.6%",
-      "rvol": "1.1x",
-      "roc3": "+7.2%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "PTRN",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 22.73,
-      "stretch": "+11.5%",
-      "rvol": "3.7x",
-      "roc3": "+6.4%",
+      "close": 36.66,
+      "stretch": "+16.5%",
+      "rvol": "2.0x",
+      "roc3": "+6.8%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -181,10 +70,10 @@
       "setup": "Fade Long",
       "direction": "long",
       "score": "4/6",
-      "close": 138.81,
-      "stretch": "-11.5%",
-      "rvol": "0.9x",
-      "roc3": "-11.3%",
+      "close": 130.87,
+      "stretch": "-15.1%",
+      "rvol": "0.8x",
+      "roc3": "-13.7%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -199,9 +88,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 728.08,
-    "chg_3d_pct": -1.48,
-    "chg_5d_pct": -0.03,
-    "vs_sma20_pct": -0.82
+    "last_close": 721.19,
+    "chg_3d_pct": -2.39,
+    "chg_5d_pct": -1.6,
+    "vs_sma20_pct": -1.66
   }
 }
