@@ -1,15 +1,42 @@
 {
-  "date": "2026-12-06",
-  "updated_at": "2026-12-06T14:11:18.292447+00:00",
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07T14:11:24.460248+00:00",
   "stocks": [
     {
+      "ticker": "CHGA",
+      "price": "$0.82",
+      "change": "+30.30%",
+      "volume": "9.5M",
+      "avg_volume": "576.4K",
+      "rel_volume": "330.7x",
+      "high_dollar_volume": false
+    },
+    {
       "ticker": "MSTR",
-      "price": "$64.40",
-      "change": "-9.24%",
-      "volume": "67.9M",
-      "avg_volume": "22.4M",
-      "rel_volume": "3.0x",
+      "price": "$63.70",
+      "change": "-1.09%",
+      "volume": "6.7M",
+      "avg_volume": "23.1M",
+      "rel_volume": "5.8x",
       "high_dollar_volume": true
+    },
+    {
+      "ticker": "TSLA",
+      "price": "$373.58",
+      "change": "-9.03%",
+      "volume": "7.8M",
+      "avg_volume": "35.9M",
+      "rel_volume": "4.3x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "IONQ",
+      "price": "$31.81",
+      "change": "+2.64%",
+      "volume": "5.1M",
+      "avg_volume": "25.7M",
+      "rel_volume": "4.0x",
+      "high_dollar_volume": false
     }
   ]
 }
