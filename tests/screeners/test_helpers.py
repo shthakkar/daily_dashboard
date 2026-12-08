@@ -49,9 +49,10 @@ def _page_html(tickers, total):
 
 
 class _FakeResponse:
-    def __init__(self, text, status_code=200):
+    def __init__(self, text, status_code=200, headers=None):
         self.text = text
         self.status_code = status_code
+        self.headers = headers or {}
 
     def raise_for_status(self):
         if self.status_code >= 400:
@@ -72,7 +73,7 @@ class _FakeSession:
 def _patch_session(monkeypatch, pages):
     import screeners.helpers as h
     fake = _FakeSession(pages)
-    monkeypatch.setattr(h.requests, "Session", lambda: fake)
+    monkeypatch.setattr(h, "_new_finviz_session", lambda: fake)
     monkeypatch.setattr(h.time, "sleep", lambda s: None)
     return fake
 
@@ -147,10 +148,10 @@ def test_fetch_with_retry_succeeds_after_transient_failures(monkeypatch):
 def test_fetch_with_retry_raises_after_exhausting_attempts(monkeypatch):
     import screeners.helpers as h
     monkeypatch.setattr(h.time, "sleep", lambda s: None)
-    session = _FlakySession([requests.ConnectionError("down")] * 5)
+    session = _FlakySession([requests.ConnectionError("down")] * 6)
     with pytest.raises(requests.ConnectionError):
         _fetch_with_retry(session, "https://example.com", params={})
-    assert session.calls == 4  # 1 initial + 3 retries
+    assert session.calls == 5  # 1 initial + 4 retries (~8 min window)
 
 
 def test_fetch_with_retry_retries_403_then_succeeds(monkeypatch):
@@ -181,11 +182,57 @@ def test_get_finviz_tickers_retries_failed_first_page(monkeypatch):
         _FakeResponse(pages[1]),
     ])
     import screeners.helpers as h
-    monkeypatch.setattr(h.requests, "Session", lambda: flaky)
+    monkeypatch.setattr(h, "_new_finviz_session", lambda: flaky)
     monkeypatch.setattr(h.time, "sleep", lambda s: None)
     result = get_finviz_tickers({"Country": "USA"})
     assert result == ["AAPL", "MSFT"]
     assert flaky.calls == 2
+
+
+# --- curl_cffi impersonation + Cloudflare diagnostics (Dec 2026 fix) ---
+
+def test_new_finviz_session_impersonates_chrome():
+    import screeners.helpers as h
+    session = h._new_finviz_session()
+    assert session.impersonate == "chrome"
+    assert session.headers.get("Referer") == "https://finviz.com/"
+    # No explicit User-Agent: impersonation supplies its own, consistent
+    # with the Chrome TLS handshake it presents.
+    assert "User-Agent" not in session.headers
+
+
+def test_fetch_with_retry_retries_curl_cffi_errors(monkeypatch):
+    import screeners.helpers as h
+    from curl_cffi.requests.exceptions import ConnectionError as CurlConnectionError
+    monkeypatch.setattr(h.time, "sleep", lambda s: None)
+    session = _FlakySession([
+        CurlConnectionError("connection reset"),
+        CurlConnectionError("connection reset"),
+        _FakeResponse("ok"),
+    ])
+    resp = _fetch_with_retry(session, "https://example.com", params={})
+    assert resp.text == "ok"
+    assert session.calls == 3
+
+
+def test_fetch_with_retry_surfaces_cloudflare_detail(monkeypatch):
+    import screeners.helpers as h
+    monkeypatch.setattr(h.time, "sleep", lambda s: None)
+    body = "<html><body>Error code: 1010<br>What happened?</body></html>"
+    session = _FlakySession([
+        _FakeResponse(body, status_code=403, headers={"cf-ray": "abc123-IAD"})
+    ] * 6)
+    with pytest.raises(requests.HTTPError) as excinfo:
+        _fetch_with_retry(session, "https://example.com", params={})
+    assert "1010" in str(excinfo.value)
+    assert "abc123-IAD" in str(excinfo.value)
+    assert session.calls == 5
+
+
+def test_retry_window_spans_about_eight_minutes():
+    import screeners.helpers as h
+    assert h._FINVIZ_RETRY_DELAYS == (30, 60, 120, 240)
+    assert sum(h._FINVIZ_RETRY_DELAYS) == 450  # ~7.5 min of sleeps + requests
 
 
 def _make_price_df(tickers, n_days=200):
