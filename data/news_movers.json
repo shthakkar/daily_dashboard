@@ -1,51 +1,88 @@
 {
-  "date": "2026-12-07",
-  "updated_at": "2026-12-07T21:09:34.485668+00:00",
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08T16:18:50.380172+00:00",
   "stocks": [
     {
-      "ticker": "CHGA",
-      "price": "$1.16",
-      "change": "+85.30%",
-      "volume": "58.4M",
-      "avg_volume": "576.4K",
-      "rel_volume": "101.2x",
+      "ticker": "MYSE",
+      "price": "$0.96",
+      "change": "+42.45%",
+      "volume": "22.5M",
+      "avg_volume": "72.6K",
+      "rel_volume": "990.5x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "NTHI",
-      "price": "$1.92",
-      "change": "-3.52%",
-      "volume": "11.3M",
-      "avg_volume": "208.3K",
-      "rel_volume": "54.1x",
+      "ticker": "AUID",
+      "price": "$0.61",
+      "change": "+170.48%",
+      "volume": "452.2M",
+      "avg_volume": "7.9M",
+      "rel_volume": "181.9x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "BHF",
-      "price": "$35.76",
-      "change": "-18.32%",
-      "volume": "8.3M",
-      "avg_volume": "919.4K",
-      "rel_volume": "9.1x",
+      "ticker": "IMUX",
+      "price": "$1.19",
+      "change": "-84.55%",
+      "volume": "18.7M",
+      "avg_volume": "378.7K",
+      "rel_volume": "158.0x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "BKV",
-      "price": "$11.44",
-      "change": "-35.77%",
-      "volume": "14.3M",
-      "avg_volume": "2.0M",
-      "rel_volume": "7.1x",
+      "ticker": "CISO",
+      "price": "$0.15",
+      "change": "+22.74%",
+      "volume": "13.5M",
+      "avg_volume": "500.4K",
+      "rel_volume": "86.4x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "MOD",
-      "price": "$188.94",
-      "change": "+32.51%",
-      "volume": "9.5M",
-      "avg_volume": "2.0M",
-      "rel_volume": "4.9x",
+      "ticker": "TOON",
+      "price": "$0.52",
+      "change": "+18.88%",
+      "volume": "6.9M",
+      "avg_volume": "270.5K",
+      "rel_volume": "81.0x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "GXAI",
+      "price": "$0.36",
+      "change": "+9.09%",
+      "volume": "7.3M",
+      "avg_volume": "376.0K",
+      "rel_volume": "61.7x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "COGT",
+      "price": "$26.99",
+      "change": "-29.83%",
+      "volume": "14.2M",
+      "avg_volume": "2.5M",
+      "rel_volume": "18.4x",
       "high_dollar_volume": true
+    },
+    {
+      "ticker": "GDDY",
+      "price": "$100.36",
+      "change": "-0.11%",
+      "volume": "9.6M",
+      "avg_volume": "1.9M",
+      "rel_volume": "15.9x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "SAIL",
+      "price": "$26.30",
+      "change": "+11.56%",
+      "volume": "11.3M",
+      "avg_volume": "5.2M",
+      "rel_volume": "6.9x",
+      "high_dollar_volume": false,
+      "earnings_date": "2026-12-08"
     }
   ]
 }

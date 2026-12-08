@@ -1,37 +1,16 @@
 {
-  "date": "2026-12-07",
-  "updated_at": "2026-12-07T21:09:30.642952+00:00",
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08T16:18:46.962997+00:00",
   "stocks": [
     {
       "ticker": "BHF",
       "setup": "Fade Long",
       "direction": "long",
-      "score": "5/6",
-      "close": 35.76,
-      "stretch": "-15.9%",
-      "rvol": "6.8x",
-      "roc3": "-18.2%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "CELH",
-      "setup": "Fade Short",
-      "direction": "short",
       "score": "4/6",
-      "close": 35.69,
-      "stretch": "+12.7%",
-      "rvol": "1.2x",
-      "roc3": "+15.4%",
+      "close": 35.28,
+      "stretch": "-16.1%",
+      "rvol": "0.7x",
+      "roc3": "-21.3%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -49,10 +28,10 @@
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 36.66,
-      "stretch": "+16.5%",
-      "rvol": "2.0x",
-      "roc3": "+6.8%",
+      "close": 39.32,
+      "stretch": "+22.6%",
+      "rvol": "0.8x",
+      "roc3": "+14.5%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -70,10 +49,52 @@
       "setup": "Fade Long",
       "direction": "long",
       "score": "4/6",
-      "close": 130.87,
-      "stretch": "-15.1%",
-      "rvol": "0.8x",
-      "roc3": "-13.7%",
+      "close": 129.26,
+      "stretch": "-14.8%",
+      "rvol": "0.2x",
+      "roc3": "-14.2%",
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": []
+    },
+    {
+      "ticker": "TSLA",
+      "setup": "Fade Long",
+      "direction": "long",
+      "score": "4/6",
+      "close": 355.96,
+      "stretch": "-8.7%",
+      "rvol": "0.5x",
+      "roc3": "-16.2%",
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": []
+    },
+    {
+      "ticker": "COGT",
+      "setup": "Fade Long",
+      "direction": "long",
+      "score": "4/6",
+      "close": 27.06,
+      "stretch": "-16.7%",
+      "rvol": "3.8x",
+      "roc3": "-30.8%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -88,9 +109,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 721.19,
-    "chg_3d_pct": -2.39,
-    "chg_5d_pct": -1.6,
-    "vs_sma20_pct": -1.66
+    "last_close": 720.46,
+    "chg_3d_pct": -2.53,
+    "chg_5d_pct": -2.52,
+    "vs_sma20_pct": -1.54
   }
 }
