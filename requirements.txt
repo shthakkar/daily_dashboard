@@ -2,3 +2,4 @@ yfinance==1.4.1
 finvizfinance
 requests
 beautifulsoup4
+curl-cffi==0.16.3
