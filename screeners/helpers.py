@@ -1,4 +1,7 @@
+import os
 import re
+import site
+import sys
 import time
 import urllib.parse
 import urllib.request
@@ -6,9 +9,22 @@ import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
+# yfinance lives in the user site-packages dir, which this runtime hides
+# (PYTHONNOUSERSITE=1, so site-packages is not on sys.path). Add it
+# explicitly so the import below works. (2026-11-23: the EOD's VIX
+# recording failed with "No module named 'yfinance'" until this fix.)
+_usr_site = site.getusersitepackages()
+if _usr_site and _usr_site not in sys.path:
+    sys.path.insert(0, _usr_site)
+
 import pandas as pd
 import requests
 import yfinance as yf
+from curl_cffi.requests import Session as _CurlSession
+from curl_cffi.requests.exceptions import (
+    HTTPError as _CurlHTTPError,
+    RequestException as _CurlRequestException,
+)
 
 _FINVIZ_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -36,24 +52,72 @@ _CHUNK_SIZE = 40
 _CHUNK_DELAY_SECONDS = 2
 _MAX_RETRIES = 3
 _RETRY_DELAY_SECONDS = 15
-# Retries for a single Finviz/Yahoo HTTP request: 4 attempts with
-# 15/30/60s pauses (~2 min span). Both sources drop connections
+# Retries for a single Finviz/Yahoo HTTP request: 5 attempts with
+# 30/60/120/240s pauses (~8 min span). Both sources drop connections
 # intermittently (Yahoo "Response ended prematurely" Oct 19, Finviz 403
 # Nov 17, RemoteDisconnected Nov 19, 2026) — a single failed request used
 # to kill the whole run; every one of those recovered on a re-run minutes
 # later, so riding it out in-process is cheaper than a dead dashboard.
-_FINVIZ_RETRY_DELAYS = (15, 30, 60)
+# Dec 2026: the 403s started outlasting the old 15/30/60s window (Nov 24,
+# Dec 2, Dec 8) — but a retry from the same runner IP can't fix an
+# IP-reputation block, so the longer window only covers the rate-limit
+# case; the real fix is the curl_cffi impersonation below.
+_FINVIZ_RETRY_DELAYS = (30, 60, 120, 240)
 _FINVIZ_RETRYABLE_STATUS = frozenset({403, 429, 500, 502, 503, 504})
+
+# curl_cffi's exceptions do NOT subclass requests' — both families must be
+# caught wherever a Finviz request can fail.
+_HTTP_ERRORS = (requests.HTTPError, _CurlHTTPError)
+_REQUEST_EXCEPTIONS = (requests.RequestException, _CurlRequestException)
+
+
+def _new_finviz_session():
+    """Finviz session that looks like a real Chrome to Cloudflare.
+
+    Finviz sits behind Cloudflare Bot Management, which scores requests on
+    IP reputation, TLS/JA3 fingerprint, header consistency and behavior.
+    Plain `requests` sends a Python TLS handshake while claiming to be
+    Chrome via the User-Agent — a contradiction Cloudflare scores down —
+    and GitHub Actions runners get fresh Azure datacenter IPs, some of
+    which are already flagged. curl_cffi with impersonate="chrome"
+    reproduces a real Chrome TLS handshake (cipher suites, extension order,
+    GREASE, HTTP/2) byte-for-byte, so the claimed browser and the handshake
+    agree. No explicit User-Agent is set: impersonation supplies its own,
+    consistent with the handshake.
+    """
+    session = _CurlSession(impersonate="chrome")
+    session.headers.update({"Referer": "https://finviz.com/"})
+    return session
+
+
+def _cloudflare_detail(resp) -> str:
+    """Cloudflare's 403 page names the rule that fired (Error code: 1010
+    browser signature, 1020 WAF rule, 1005 ASN banned, 1015 rate limited)
+    and the cf-ray header identifies the request. Surface both so the next
+    failure is diagnosable instead of guessed at."""
+    try:
+        headers = getattr(resp, "headers", None) or {}
+        ray = headers.get("cf-ray")
+        body = (resp.text or "")[:2000]
+    except Exception:  # noqa: BLE001 - diagnostics must never break the fetch
+        return ""
+    m = re.search(r"Error code:\s*(\d+)", body)
+    parts = []
+    if m:
+        parts.append(f"Cloudflare error {m.group(1)}")
+    if ray:
+        parts.append(f"cf-ray {ray}")
+    return f" ({', '.join(parts)})" if parts else ""
 
 
 def _is_retryable_request_error(exc: Exception) -> bool:
     """True for dropped connections/timeouts and for HTTP statuses that
     have been observed transient (403/429/5xx). Other HTTP errors (400,
     404, ...) fail immediately — retrying them never helps."""
-    if isinstance(exc, requests.HTTPError):
+    if isinstance(exc, _HTTP_ERRORS):
         resp = exc.response
         return resp is not None and resp.status_code in _FINVIZ_RETRYABLE_STATUS
-    return isinstance(exc, requests.RequestException)
+    return isinstance(exc, _REQUEST_EXCEPTIONS)
 
 
 def _fetch_with_retry(session, url: str, params: dict, timeout: int = 30):
@@ -64,12 +128,14 @@ def _fetch_with_retry(session, url: str, params: dict, timeout: int = 30):
         try:
             resp = session.get(url, params=params, timeout=timeout)
             if resp.status_code in _FINVIZ_RETRYABLE_STATUS:
+                detail = _cloudflare_detail(resp)
                 raise requests.HTTPError(
-                    f"{resp.status_code} Client Error for url: {url}", response=resp
+                    f"{resp.status_code} Client Error for url: {url}{detail}",
+                    response=resp,
                 )
             resp.raise_for_status()
             return resp
-        except requests.RequestException as e:
+        except _REQUEST_EXCEPTIONS as e:
             if not _is_retryable_request_error(e):
                 raise
             last_exc = e
@@ -144,8 +210,7 @@ def get_finviz_tickers(filters: dict) -> list[str]:
     tickers: list[str] = []
     total = None
     r = 1
-    session = requests.Session()
-    session.headers.update({"User-Agent": _FINVIZ_UA})
+    session = _new_finviz_session()
     while True:
         resp = _fetch_with_retry(
             session,
