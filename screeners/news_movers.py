@@ -4,13 +4,12 @@ import time
 from datetime import date
 
 import pandas as pd
-import requests
 from bs4 import BeautifulSoup
 
 from .helpers import (
-    _FINVIZ_UA,
     _fetch_with_retry,
     _finviz_filter_param,
+    _new_finviz_session,
     fix_finviz_tickers,
     now_utc_iso,
 )
@@ -175,8 +174,7 @@ def _fetch() -> pd.DataFrame:
     screener URL directly and parses the new grid markup.
     """
     f = _finviz_filter_param(_FILTERS) + "," + _NEWS_FILTER_CODE
-    session = requests.Session()
-    session.headers.update({"User-Agent": _FINVIZ_UA})
+    session = _new_finviz_session()
     records: list[dict] = []
     total = None
     r = 1
