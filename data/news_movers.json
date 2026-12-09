@@ -1,134 +1,51 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08T21:09:36.259994+00:00",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T14:10:37.719632+00:00",
   "stocks": [
     {
-      "ticker": "MYSE",
-      "price": "$1.34",
-      "change": "+97.95%",
-      "volume": "68.4M",
-      "avg_volume": "72.6K",
-      "rel_volume": "942.9x",
+      "ticker": "MOBX",
+      "price": "$1.64",
+      "change": "+75.33%",
+      "volume": "57.2M",
+      "avg_volume": "564.5K",
+      "rel_volume": "2027.2x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "CISO",
-      "price": "$0.13",
-      "change": "+8.53%",
-      "volume": "41.0M",
-      "avg_volume": "500.4K",
-      "rel_volume": "82.0x",
+      "ticker": "FFAI",
+      "price": "$0.10",
+      "change": "+5.03%",
+      "volume": "126.7M",
+      "avg_volume": "8.0M",
+      "rel_volume": "318.7x",
       "high_dollar_volume": false
     },
     {
       "ticker": "AUID",
-      "price": "$0.40",
-      "change": "+75.64%",
-      "volume": "622.9M",
-      "avg_volume": "7.9M",
-      "rel_volume": "78.4x",
+      "price": "$0.54",
+      "change": "+36.62%",
+      "volume": "114.9M",
+      "avg_volume": "18.5M",
+      "rel_volume": "124.3x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "IMUX",
-      "price": "$1.08",
-      "change": "-85.97%",
-      "volume": "28.5M",
-      "avg_volume": "378.7K",
-      "rel_volume": "75.2x",
-      "high_dollar_volume": false
-    },
-    {
-      "ticker": "TOON",
-      "price": "$0.49",
-      "change": "+11.98%",
-      "volume": "9.3M",
-      "avg_volume": "270.5K",
-      "rel_volume": "34.6x",
-      "high_dollar_volume": false
-    },
-    {
-      "ticker": "GXAI",
-      "price": "$0.33",
-      "change": "+0.06%",
-      "volume": "8.5M",
-      "avg_volume": "376.0K",
-      "rel_volume": "22.5x",
-      "high_dollar_volume": false
-    },
-    {
-      "ticker": "GDDY",
-      "price": "$100.33",
-      "change": "-0.14%",
-      "volume": "18.2M",
-      "avg_volume": "1.9M",
-      "rel_volume": "9.4x",
-      "high_dollar_volume": true
-    },
-    {
-      "ticker": "COGT",
-      "price": "$26.20",
-      "change": "-31.89%",
-      "volume": "21.9M",
-      "avg_volume": "2.5M",
-      "rel_volume": "8.9x",
-      "high_dollar_volume": true
-    },
-    {
-      "ticker": "UAVS",
-      "price": "$0.32",
-      "change": "+12.80%",
-      "volume": "6.2M",
-      "avg_volume": "852.3K",
-      "rel_volume": "7.2x",
-      "high_dollar_volume": false
-    },
-    {
-      "ticker": "SAIL",
-      "price": "$26.19",
-      "change": "+11.12%",
-      "volume": "25.6M",
-      "avg_volume": "5.2M",
-      "rel_volume": "4.9x",
-      "high_dollar_volume": true,
-      "earnings_date": "2026-12-08"
-    },
-    {
-      "ticker": "BKV",
-      "price": "$11.75",
-      "change": "+2.71%",
-      "volume": "10.6M",
+      "ticker": "MOD",
+      "price": "$252.98",
+      "change": "+23.66%",
+      "volume": "5.3M",
       "avg_volume": "2.2M",
-      "rel_volume": "4.8x",
+      "rel_volume": "49.4x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "OLOX",
+      "price": "$0.10",
+      "change": "-4.72%",
+      "volume": "5.9M",
+      "avg_volume": "6.4M",
+      "rel_volume": "18.3x",
       "high_dollar_volume": false
-    },
-    {
-      "ticker": "LTH",
-      "price": "$47.27",
-      "change": "-4.39%",
-      "volume": "12.9M",
-      "avg_volume": "3.2M",
-      "rel_volume": "4.0x",
-      "high_dollar_volume": true
-    },
-    {
-      "ticker": "ASO",
-      "price": "$60.19",
-      "change": "-2.97%",
-      "volume": "5.1M",
-      "avg_volume": "1.7M",
-      "rel_volume": "3.0x",
-      "high_dollar_volume": true,
-      "earnings_date": "2026-12-08"
-    },
-    {
-      "ticker": "CYTK",
-      "price": "$52.24",
-      "change": "-13.27%",
-      "volume": "6.1M",
-      "avg_volume": "2.0M",
-      "rel_volume": "3.0x",
-      "high_dollar_volume": true
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08T21:09:32.493059+00:00",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T14:10:35.371192+00:00",
   "stocks": [
     {
       "ticker": "LPG",
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 51.27,
+      "close": 51.29,
       "stretch": "+10.1%",
-      "rvol": "1.0x",
+      "rvol": "1.2x",
       "roc3": "+11.0%",
       "analyst_tape": {
         "status": "ok",
@@ -28,10 +28,10 @@
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 40.18,
-      "stretch": "+25.1%",
-      "rvol": "1.8x",
-      "roc3": "+17.0%",
+      "close": 40.22,
+      "stretch": "+25.2%",
+      "rvol": "1.9x",
+      "roc3": "+17.1%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -88,7 +88,7 @@
     }
   ],
   "spy_context": {
-    "last_close": 724.37,
+    "last_close": 724.36,
     "chg_3d_pct": -2.0,
     "chg_5d_pct": -1.99,
     "vs_sma20_pct": -1.04

@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08T21:09:36.269475+00:00",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T14:10:37.724487+00:00",
   "stocks": [
     {
       "ticker": "PAYC",
       "tightness": 6.6,
       "rating": "Tight",
-      "close": 262.1,
+      "close": 261.98,
       "avg_rank": 0.9391
     },
     {
       "ticker": "RBRK",
       "tightness": 5.9,
       "rating": "Tight",
-      "close": 119.77,
+      "close": 119.79,
       "avg_rank": 0.9617,
       "earnings_date": "2026-11-30"
     },
@@ -49,16 +49,16 @@
     },
     {
       "ticker": "KYMR",
-      "tightness": 1.7,
+      "tightness": 1.8,
       "rating": "Wide",
-      "close": 164.15,
+      "close": 164.24,
       "avg_rank": 0.975
     },
     {
       "ticker": "GKOS",
       "tightness": 1.5,
       "rating": "Wide",
-      "close": 265.29,
+      "close": 265.27,
       "avg_rank": 0.9802
     },
     {
@@ -79,7 +79,7 @@
       "ticker": "SN",
       "tightness": 1.1,
       "rating": "Wide",
-      "close": 254.83,
+      "close": 254.95,
       "avg_rank": 0.977
     },
     {
@@ -122,7 +122,7 @@
       "ticker": "S",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 33.67,
+      "close": 33.68,
       "avg_rank": 0.9919,
       "earnings_date": "2026-12-03"
     },
