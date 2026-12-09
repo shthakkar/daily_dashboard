@@ -1,51 +1,156 @@
 {
   "date": "2026-12-09",
-  "updated_at": "2026-12-09T14:10:37.719632+00:00",
+  "updated_at": "2026-12-09T21:08:46.106300+00:00",
   "stocks": [
     {
+      "ticker": "CODX",
+      "price": "$1.36",
+      "change": "+18.26%",
+      "volume": "68.9M",
+      "avg_volume": "169.2K",
+      "rel_volume": "407.0x",
+      "high_dollar_volume": false
+    },
+    {
       "ticker": "MOBX",
-      "price": "$1.64",
-      "change": "+75.33%",
-      "volume": "57.2M",
+      "price": "$1.75",
+      "change": "+87.09%",
+      "volume": "138.9M",
       "avg_volume": "564.5K",
-      "rel_volume": "2027.2x",
+      "rel_volume": "246.0x",
       "high_dollar_volume": false
     },
     {
       "ticker": "FFAI",
-      "price": "$0.10",
-      "change": "+5.03%",
-      "volume": "126.7M",
+      "price": "$0.15",
+      "change": "+58.69%",
+      "volume": "709.9M",
       "avg_volume": "8.0M",
-      "rel_volume": "318.7x",
+      "rel_volume": "89.3x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "AUID",
-      "price": "$0.54",
-      "change": "+36.62%",
-      "volume": "114.9M",
-      "avg_volume": "18.5M",
-      "rel_volume": "124.3x",
+      "ticker": "NUS",
+      "price": "$5.15",
+      "change": "+42.66%",
+      "volume": "16.7M",
+      "avg_volume": "565.5K",
+      "rel_volume": "29.5x",
       "high_dollar_volume": false
     },
     {
       "ticker": "MOD",
-      "price": "$252.98",
-      "change": "+23.66%",
-      "volume": "5.3M",
+      "price": "$251.16",
+      "change": "+22.77%",
+      "volume": "30.9M",
       "avg_volume": "2.2M",
-      "rel_volume": "49.4x",
+      "rel_volume": "14.3x",
       "high_dollar_volume": true
     },
     {
-      "ticker": "OLOX",
-      "price": "$0.10",
-      "change": "-4.72%",
-      "volume": "5.9M",
-      "avg_volume": "6.4M",
-      "rel_volume": "18.3x",
+      "ticker": "MBX",
+      "price": "$80.38",
+      "change": "+64.07%",
+      "volume": "7.7M",
+      "avg_volume": "563.9K",
+      "rel_volume": "13.7x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "AUID",
+      "price": "$0.44",
+      "change": "+9.33%",
+      "volume": "227.5M",
+      "avg_volume": "18.5M",
+      "rel_volume": "12.3x",
       "high_dollar_volume": false
+    },
+    {
+      "ticker": "ARXS",
+      "price": "$53.03",
+      "change": "-1.16%",
+      "volume": "12.2M",
+      "avg_volume": "995.7K",
+      "rel_volume": "12.2x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "PLAB",
+      "price": "$19.50",
+      "change": "-22.92%",
+      "volume": "7.9M",
+      "avg_volume": "894.2K",
+      "rel_volume": "8.8x",
+      "high_dollar_volume": false,
+      "earnings_date": "2026-12-09"
+    },
+    {
+      "ticker": "ASPN",
+      "price": "$4.48",
+      "change": "-9.50%",
+      "volume": "8.2M",
+      "avg_volume": "1.1M",
+      "rel_volume": "7.6x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "WOOF",
+      "price": "$1.79",
+      "change": "-24.26%",
+      "volume": "20.6M",
+      "avg_volume": "3.0M",
+      "rel_volume": "6.8x",
+      "high_dollar_volume": false,
+      "earnings_date": "2026-12-08"
+    },
+    {
+      "ticker": "CHWY",
+      "price": "$26.38",
+      "change": "+28.25%",
+      "volume": "48.7M",
+      "avg_volume": "8.4M",
+      "rel_volume": "5.8x",
+      "high_dollar_volume": true,
+      "earnings_date": "2026-12-09"
+    },
+    {
+      "ticker": "AVAV",
+      "price": "$140.05",
+      "change": "+33.84%",
+      "volume": "8.6M",
+      "avg_volume": "1.6M",
+      "rel_volume": "5.2x",
+      "high_dollar_volume": true,
+      "earnings_date": "2026-12-08"
+    },
+    {
+      "ticker": "HE",
+      "price": "$8.17",
+      "change": "+4.21%",
+      "volume": "16.5M",
+      "avg_volume": "3.5M",
+      "rel_volume": "4.7x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "SAIL",
+      "price": "$23.94",
+      "change": "-8.59%",
+      "volume": "21.8M",
+      "avg_volume": "5.5M",
+      "rel_volume": "3.9x",
+      "high_dollar_volume": true,
+      "earnings_date": "2026-12-08"
+    },
+    {
+      "ticker": "NAVN",
+      "price": "$33.84",
+      "change": "+17.70%",
+      "volume": "12.4M",
+      "avg_volume": "3.3M",
+      "rel_volume": "3.8x",
+      "high_dollar_volume": true,
+      "earnings_date": "2026-12-08"
     }
   ]
 }
