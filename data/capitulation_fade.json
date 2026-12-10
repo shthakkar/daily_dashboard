@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-09",
-  "updated_at": "2026-12-09T21:08:42.003007+00:00",
+  "date": "2026-12-10",
+  "updated_at": "2026-12-10T14:11:20.823774+00:00",
   "stocks": [
     {
       "ticker": "MOD",
       "setup": "Fade Short",
       "direction": "short",
       "score": "6/6",
-      "close": 251.16,
-      "stretch": "+72.1%",
-      "rvol": "6.8x",
-      "roc3": "+76.1%",
+      "close": 251.0,
+      "stretch": "+72.0%",
+      "rvol": "7.0x",
+      "roc3": "+76.0%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -49,12 +49,12 @@
       "setup": "Fade Short",
       "direction": "short",
       "score": "5/6",
-      "close": 26.39,
+      "close": 26.38,
       "stretch": "+26.2%",
-      "rvol": "5.0x",
-      "roc3": "+30.6%",
+      "rvol": "5.2x",
+      "roc3": "+30.5%",
       "earnings_date": "2026-12-09",
-      "earnings_move_pct": 28.29,
+      "earnings_move_pct": 28.25,
       "sessions_since_earnings": 0,
       "analyst_tape": {
         "status": "ok",
@@ -75,7 +75,7 @@
       "score": "4/6",
       "close": 33.84,
       "stretch": "+23.1%",
-      "rvol": "3.7x",
+      "rvol": "3.8x",
       "roc3": "+13.8%",
       "earnings_date": "2026-12-08",
       "earnings_move_pct": 17.7,
@@ -141,7 +141,7 @@
       "score": "4/6",
       "close": 349.02,
       "stretch": "-10.2%",
-      "rvol": "1.0x",
+      "rvol": "1.1x",
       "roc3": "-15.0%",
       "analyst_tape": {
         "status": "ok",
@@ -174,13 +174,13 @@
         "tape_net": 0,
         "latest": []
       },
-      "corporate_flags": []
+      "corporate_flags": null
     }
   ],
   "spy_context": {
-    "last_close": 724.69,
-    "chg_3d_pct": -0.47,
-    "chg_5d_pct": -1.92,
-    "vs_sma20_pct": -0.82
+    "last_close": 724.75,
+    "chg_3d_pct": -0.46,
+    "chg_5d_pct": -1.91,
+    "vs_sma20_pct": -0.81
   }
 }
