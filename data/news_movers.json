@@ -1,42 +1,136 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T14:11:28.558231+00:00",
+  "updated_at": "2026-12-10T21:08:49.790665+00:00",
   "stocks": [
     {
       "ticker": "OLOX",
-      "price": "$0.17",
-      "change": "+68.59%",
-      "volume": "184.8M",
+      "price": "$0.23",
+      "change": "+125.44%",
+      "volume": "648.7M",
       "avg_volume": "6.6M",
-      "rel_volume": "563.5x",
+      "rel_volume": "98.9x",
       "high_dollar_volume": false
     },
     {
+      "ticker": "RANI",
+      "price": "$0.62",
+      "change": "+9.24%",
+      "volume": "18.0M",
+      "avg_volume": "530.5K",
+      "rel_volume": "33.9x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "LOVE",
+      "price": "$5.83",
+      "change": "-50.26%",
+      "volume": "6.0M",
+      "avg_volume": "238.7K",
+      "rel_volume": "25.3x",
+      "high_dollar_volume": false,
+      "earnings_date": "2026-12-10"
+    },
+    {
+      "ticker": "VNDA",
+      "price": "$5.61",
+      "change": "+31.50%",
+      "volume": "26.4M",
+      "avg_volume": "1.2M",
+      "rel_volume": "21.5x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "MEI",
+      "price": "$4.32",
+      "change": "-57.52%",
+      "volume": "13.5M",
+      "avg_volume": "638.1K",
+      "rel_volume": "21.1x",
+      "high_dollar_volume": false,
+      "earnings_date": "2026-12-09"
+    },
+    {
       "ticker": "NXL",
-      "price": "$1.31",
-      "change": "+7.25%",
-      "volume": "10.9M",
+      "price": "$1.74",
+      "change": "+42.62%",
+      "volume": "17.4M",
       "avg_volume": "1.0M",
-      "rel_volume": "210.9x",
+      "rel_volume": "16.8x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "PLBY",
+      "price": "$0.83",
+      "change": "-38.83%",
+      "volume": "18.4M",
+      "avg_volume": "1.1M",
+      "rel_volume": "16.7x",
       "high_dollar_volume": false
     },
     {
       "ticker": "MOBX",
-      "price": "$2.03",
-      "change": "+15.99%",
-      "volume": "23.9M",
+      "price": "$2.10",
+      "change": "+20.00%",
+      "volume": "39.7M",
       "avg_volume": "2.8M",
-      "rel_volume": "170.6x",
+      "rel_volume": "14.1x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "VNDA",
-      "price": "$6.11",
-      "change": "+43.09%",
-      "volume": "8.1M",
-      "avg_volume": "1.2M",
-      "rel_volume": "132.8x",
+      "ticker": "NMRA",
+      "price": "$0.28",
+      "change": "-7.67%",
+      "volume": "13.0M",
+      "avg_volume": "1.9M",
+      "rel_volume": "6.7x",
       "high_dollar_volume": false
+    },
+    {
+      "ticker": "FULC",
+      "price": "$3.88",
+      "change": "-1.27%",
+      "volume": "5.7M",
+      "avg_volume": "1.5M",
+      "rel_volume": "3.9x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "SYM",
+      "price": "$31.97",
+      "change": "-10.17%",
+      "volume": "6.9M",
+      "avg_volume": "1.8M",
+      "rel_volume": "3.8x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "MOD",
+      "price": "$252.91",
+      "change": "+0.76%",
+      "volume": "9.0M",
+      "avg_volume": "2.6M",
+      "rel_volume": "3.4x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "PL",
+      "price": "$12.40",
+      "change": "+4.91%",
+      "volume": "30.2M",
+      "avg_volume": "8.8M",
+      "rel_volume": "3.4x",
+      "high_dollar_volume": true,
+      "earnings_date": "2026-12-10"
+    },
+    {
+      "ticker": "ADBE",
+      "price": "$204.01",
+      "change": "-1.96%",
+      "volume": "15.4M",
+      "avg_volume": "4.6M",
+      "rel_volume": "3.3x",
+      "high_dollar_volume": true,
+      "earnings_date": "2026-12-09"
     }
   ]
 }

@@ -1,129 +1,114 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T14:11:28.562422+00:00",
+  "updated_at": "2026-12-10T21:08:49.798337+00:00",
   "stocks": [
     {
-      "ticker": "PAYC",
-      "tightness": 6.4,
-      "rating": "Tight",
-      "close": 261.33,
-      "avg_rank": 0.9315
-    },
-    {
-      "ticker": "P",
-      "tightness": 4.4,
-      "rating": "Medium",
-      "close": 113.28,
-      "avg_rank": 0.9259
-    },
-    {
-      "ticker": "DOCU",
-      "tightness": 3.8,
+      "ticker": "MRNA",
+      "tightness": 2.4,
       "rating": "Wide",
-      "close": 84.32,
-      "avg_rank": 0.925,
-      "earnings_date": "2026-12-03"
-    },
-    {
-      "ticker": "SN",
-      "tightness": 2.0,
-      "rating": "Wide",
-      "close": 248.93,
-      "avg_rank": 0.9757
-    },
-    {
-      "ticker": "KYMR",
-      "tightness": 1.9,
-      "rating": "Wide",
-      "close": 164.55,
-      "avg_rank": 0.9818
-    },
-    {
-      "ticker": "SAIL",
-      "tightness": 1.5,
-      "rating": "Wide",
-      "close": 23.94,
-      "avg_rank": 0.9392,
-      "earnings_date": "2026-12-08"
+      "close": 238.7,
+      "avg_rank": 0.9632
     },
     {
       "ticker": "TGTX",
-      "tightness": 1.5,
+      "tightness": 2.3,
       "rating": "Wide",
-      "close": 69.73,
-      "avg_rank": 0.9327
+      "close": 67.52,
+      "avg_rank": 0.9346
+    },
+    {
+      "ticker": "PANW",
+      "tightness": 1.9,
+      "rating": "Wide",
+      "close": 439.12,
+      "avg_rank": 0.9559
+    },
+    {
+      "ticker": "SN",
+      "tightness": 1.8,
+      "rating": "Wide",
+      "close": 246.76,
+      "avg_rank": 0.9804
+    },
+    {
+      "ticker": "U",
+      "tightness": 1.6,
+      "rating": "Wide",
+      "close": 52.48,
+      "avg_rank": 0.9538
+    },
+    {
+      "ticker": "GKOS",
+      "tightness": 1.4,
+      "rating": "Wide",
+      "close": 254.82,
+      "avg_rank": 0.9612
+    },
+    {
+      "ticker": "REGN",
+      "tightness": 1.4,
+      "rating": "Wide",
+      "close": 1035.6,
+      "avg_rank": 0.9363
+    },
+    {
+      "ticker": "ZS",
+      "tightness": 1.4,
+      "rating": "Wide",
+      "close": 262.33,
+      "avg_rank": 0.9767
     },
     {
       "ticker": "BAH",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 107.71,
-      "avg_rank": 0.9408
+      "close": 109.76,
+      "avg_rank": 0.9469
     },
     {
       "ticker": "BIIB",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 302.15,
-      "avg_rank": 0.9623
+      "close": 301.41,
+      "avg_rank": 0.9661
     },
     {
-      "ticker": "GKOS",
+      "ticker": "KYMR",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 250.89,
-      "avg_rank": 0.9226
+      "close": 159.17,
+      "avg_rank": 0.9796
     },
     {
       "ticker": "NTSK",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 34.33,
+      "close": 34.44,
       "avg_rank": 0.9984,
       "earnings_date": "2026-12-02"
-    },
-    {
-      "ticker": "PANW",
-      "tightness": 1.0,
-      "rating": "Wide",
-      "close": 455.87,
-      "avg_rank": 0.9647
-    },
-    {
-      "ticker": "REGN",
-      "tightness": 1.0,
-      "rating": "Wide",
-      "close": 1052.01,
-      "avg_rank": 0.9303
     },
     {
       "ticker": "S",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 32.11,
-      "avg_rank": 0.9882,
+      "close": 31.92,
+      "avg_rank": 0.9869,
       "earnings_date": "2026-12-03"
+    },
+    {
+      "ticker": "SAIL",
+      "tightness": 1.0,
+      "rating": "Wide",
+      "close": 23.38,
+      "avg_rank": 0.942,
+      "earnings_date": "2026-12-08"
     },
     {
       "ticker": "SMMT",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 25.7,
-      "avg_rank": 0.9733
-    },
-    {
-      "ticker": "U",
-      "tightness": 1.0,
-      "rating": "Wide",
-      "close": 54.15,
-      "avg_rank": 0.9635
-    },
-    {
-      "ticker": "ZS",
-      "tightness": 1.0,
-      "rating": "Wide",
-      "close": 275.07,
-      "avg_rank": 0.9834
+      "close": 24.77,
+      "avg_rank": 0.9755
     }
   ]
 }
