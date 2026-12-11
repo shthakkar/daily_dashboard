@@ -1,33 +1,191 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11T14:11:13.621593+00:00",
+  "updated_at": "2026-12-11T21:09:00.048873+00:00",
   "stocks": [
     {
       "ticker": "GNLN",
-      "price": "$1.18",
-      "change": "+143.01%",
-      "volume": "30.7M",
+      "price": "$1.15",
+      "change": "+137.11%",
+      "volume": "100.5M",
       "avg_volume": "672.0K",
-      "rel_volume": "914.1x",
+      "rel_volume": "149.5x",
       "high_dollar_volume": false
     },
     {
       "ticker": "SLNH",
-      "price": "$0.46",
-      "change": "+45.34%",
-      "volume": "53.1M",
+      "price": "$0.29",
+      "change": "-9.45%",
+      "volume": "209.5M",
       "avg_volume": "9.1M",
-      "rel_volume": "116.3x",
+      "rel_volume": "22.9x",
       "high_dollar_volume": false
     },
     {
       "ticker": "OLOX",
-      "price": "$0.23",
-      "change": "+1.56%",
-      "volume": "23.8M",
+      "price": "$0.28",
+      "change": "+23.70%",
+      "volume": "297.3M",
       "avg_volume": "16.9M",
-      "rel_volume": "28.1x",
+      "rel_volume": "17.6x",
       "high_dollar_volume": false
+    },
+    {
+      "ticker": "ARTV",
+      "price": "$4.62",
+      "change": "+17.56%",
+      "volume": "10.6M",
+      "avg_volume": "894.8K",
+      "rel_volume": "11.9x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "SFIX",
+      "price": "$3.45",
+      "change": "+55.41%",
+      "volume": "26.8M",
+      "avg_volume": "2.7M",
+      "rel_volume": "9.8x",
+      "high_dollar_volume": false,
+      "earnings_date": "2026-12-10"
+    },
+    {
+      "ticker": "ANGX",
+      "price": "$4.32",
+      "change": "-1.48%",
+      "volume": "17.4M",
+      "avg_volume": "2.0M",
+      "rel_volume": "8.9x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "PS",
+      "price": "$32.19",
+      "change": "+2.24%",
+      "volume": "5.5M",
+      "avg_volume": "618.8K",
+      "rel_volume": "8.8x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "RH",
+      "price": "$64.36",
+      "change": "-22.73%",
+      "volume": "7.6M",
+      "avg_volume": "914.5K",
+      "rel_volume": "8.3x",
+      "high_dollar_volume": true,
+      "earnings_date": "2026-12-10"
+    },
+    {
+      "ticker": "NET",
+      "price": "$309.62",
+      "change": "-6.42%",
+      "volume": "20.6M",
+      "avg_volume": "3.8M",
+      "rel_volume": "5.4x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "ALM",
+      "price": "$7.21",
+      "change": "-0.83%",
+      "volume": "30.6M",
+      "avg_volume": "6.4M",
+      "rel_volume": "4.8x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "HBAN",
+      "price": "$12.64",
+      "change": "-6.65%",
+      "volume": "117.2M",
+      "avg_volume": "24.5M",
+      "rel_volume": "4.8x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "WU",
+      "price": "$5.84",
+      "change": "-4.42%",
+      "volume": "43.0M",
+      "avg_volume": "9.3M",
+      "rel_volume": "4.6x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "LIFE",
+      "price": "$38.32",
+      "change": "+7.91%",
+      "volume": "7.2M",
+      "avg_volume": "1.6M",
+      "rel_volume": "4.5x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "VNDA",
+      "price": "$5.82",
+      "change": "+3.65%",
+      "volume": "7.0M",
+      "avg_volume": "1.6M",
+      "rel_volume": "4.3x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "PFG",
+      "price": "$89.64",
+      "change": "-8.63%",
+      "volume": "5.4M",
+      "avg_volume": "1.3M",
+      "rel_volume": "4.3x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "GME",
+      "price": "$20.81",
+      "change": "-17.52%",
+      "volume": "35.6M",
+      "avg_volume": "8.6M",
+      "rel_volume": "4.1x",
+      "high_dollar_volume": true,
+      "earnings_date": "2026-12-08"
+    },
+    {
+      "ticker": "PL",
+      "price": "$11.85",
+      "change": "-4.17%",
+      "volume": "35.8M",
+      "avg_volume": "9.2M",
+      "rel_volume": "3.9x",
+      "high_dollar_volume": true,
+      "earnings_date": "2026-12-10"
+    },
+    {
+      "ticker": "RCL",
+      "price": "$330.96",
+      "change": "+1.38%",
+      "volume": "8.0M",
+      "avg_volume": "2.3M",
+      "rel_volume": "3.5x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "ALMS",
+      "price": "$4.19",
+      "change": "+27.36%",
+      "volume": "7.1M",
+      "avg_volume": "2.2M",
+      "rel_volume": "3.2x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "CIEN",
+      "price": "$242.91",
+      "change": "+4.00%",
+      "volume": "9.7M",
+      "avg_volume": "3.1M",
+      "rel_volume": "3.2x",
+      "high_dollar_volume": true,
+      "earnings_date": "2026-12-10"
     }
   ]
 }
