@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-10",
-  "updated_at": "2026-12-10T21:08:49.798337+00:00",
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T14:11:13.628949+00:00",
   "stocks": [
     {
       "ticker": "MRNA",
       "tightness": 2.4,
       "rating": "Wide",
       "close": 238.7,
-      "avg_rank": 0.9632
+      "avg_rank": 0.9636
     },
     {
       "ticker": "TGTX",
       "tightness": 2.3,
       "rating": "Wide",
       "close": 67.52,
-      "avg_rank": 0.9346
+      "avg_rank": 0.935
     },
     {
       "ticker": "PANW",
       "tightness": 1.9,
       "rating": "Wide",
       "close": 439.12,
-      "avg_rank": 0.9559
+      "avg_rank": 0.9563
     },
     {
       "ticker": "SN",
       "tightness": 1.8,
       "rating": "Wide",
-      "close": 246.76,
-      "avg_rank": 0.9804
+      "close": 246.83,
+      "avg_rank": 0.9808
     },
     {
       "ticker": "U",
       "tightness": 1.6,
       "rating": "Wide",
-      "close": 52.48,
-      "avg_rank": 0.9538
+      "close": 52.49,
+      "avg_rank": 0.9547
     },
     {
       "ticker": "GKOS",
       "tightness": 1.4,
       "rating": "Wide",
-      "close": 254.82,
-      "avg_rank": 0.9612
+      "close": 254.74,
+      "avg_rank": 0.9616
     },
     {
       "ticker": "REGN",
       "tightness": 1.4,
       "rating": "Wide",
       "close": 1035.6,
-      "avg_rank": 0.9363
+      "avg_rank": 0.9375
     },
     {
       "ticker": "ZS",
@@ -63,7 +63,7 @@
       "tightness": 1.0,
       "rating": "Wide",
       "close": 109.76,
-      "avg_rank": 0.9469
+      "avg_rank": 0.9473
     },
     {
       "ticker": "BIIB",
@@ -100,7 +100,7 @@
       "tightness": 1.0,
       "rating": "Wide",
       "close": 23.38,
-      "avg_rank": 0.942,
+      "avg_rank": 0.9428,
       "earnings_date": "2026-12-08"
     },
     {

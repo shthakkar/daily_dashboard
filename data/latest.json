@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-10",
-  "updated_at": "2026-12-10T21:08:40.519373+00:00",
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T14:11:03.277958+00:00",
   "spy_ema": "bearish",
-  "spy_10ema": 723.66,
-  "spy_20ema": 729.7,
-  "spy_last_close": 703.72,
+  "spy_10ema": 723.62,
+  "spy_20ema": 729.68,
+  "spy_last_close": 703.5,
   "spy_52w_high": 781.62,
-  "spy_pct_off_high": -9.97,
+  "spy_pct_off_high": -9.99,
   "spy_off_high_level": "mild-off",
-  "vix": 25.88,
+  "vix": 26.23,
   "vix_level": "elevated"
 }
