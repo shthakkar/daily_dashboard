@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "updated_at": "2026-12-12T14:11:40.055422+00:00",
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13T14:11:04.533037+00:00",
   "stocks": [
     {
       "ticker": "GME",
@@ -87,7 +87,7 @@
         "tape_net": 0,
         "latest": []
       },
-      "corporate_flags": []
+      "corporate_flags": null
     },
     {
       "ticker": "MET",
@@ -129,7 +129,7 @@
         "tape_net": 0,
         "latest": []
       },
-      "corporate_flags": null
+      "corporate_flags": []
     },
     {
       "ticker": "BLLN",

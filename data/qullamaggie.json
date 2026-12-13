@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "updated_at": "2026-12-12T14:11:47.678938+00:00",
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13T14:11:10.884327+00:00",
   "stocks": [
     {
       "ticker": "MRNA",
@@ -35,8 +35,7 @@
       "tightness": 1.4,
       "rating": "Wide",
       "close": 33.51,
-      "avg_rank": 0.9988,
-      "earnings_date": "2026-12-02"
+      "avg_rank": 0.9988
     },
     {
       "ticker": "REGN",
