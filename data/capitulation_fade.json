@@ -1,61 +1,16 @@
 {
   "date": "2026-12-14",
-  "updated_at": "2026-12-14T14:10:53.245521+00:00",
+  "updated_at": "2026-12-14T21:08:52.082975+00:00",
   "stocks": [
     {
-      "ticker": "GME",
-      "setup": "Fade Long",
-      "direction": "long",
-      "score": "5/6",
-      "close": 20.8,
-      "stretch": "-19.2%",
-      "rvol": "4.1x",
-      "roc3": "-18.1%",
-      "earnings_date": "2026-12-08",
-      "earnings_move_pct": -1.13,
-      "sessions_since_earnings": 3,
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "PFG",
-      "setup": "Fade Long",
-      "direction": "long",
-      "score": "5/6",
-      "close": 89.64,
-      "stretch": "-16.4%",
-      "rvol": "3.9x",
-      "roc3": "-17.3%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "HAL",
+      "ticker": "AFL",
       "setup": "Fade Long",
       "direction": "long",
       "score": "4/6",
-      "close": 27.82,
-      "stretch": "-11.5%",
-      "rvol": "2.0x",
-      "roc3": "-11.8%",
+      "close": 112.2,
+      "stretch": "-9.6%",
+      "rvol": "1.6x",
+      "roc3": "-9.9%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -69,98 +24,14 @@
       "corporate_flags": []
     },
     {
-      "ticker": "CNO",
+      "ticker": "BMY",
       "setup": "Fade Long",
       "direction": "long",
       "score": "4/6",
-      "close": 50.48,
-      "stretch": "-8.8%",
-      "rvol": "1.5x",
-      "roc3": "-8.8%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "MET",
-      "setup": "Fade Long",
-      "direction": "long",
-      "score": "4/6",
-      "close": 88.72,
-      "stretch": "-10.2%",
-      "rvol": "1.7x",
-      "roc3": "-10.9%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "TWST",
-      "setup": "Fade Long",
-      "direction": "long",
-      "score": "4/6",
-      "close": 98.44,
-      "stretch": "-10.9%",
-      "rvol": "5.6x",
-      "roc3": "-13.8%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "BLLN",
-      "setup": "Fade Long",
-      "direction": "long",
-      "score": "4/6",
-      "close": 87.55,
-      "stretch": "-10.6%",
-      "rvol": "5.2x",
-      "roc3": "-15.7%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "SYM",
-      "setup": "Fade Long",
-      "direction": "long",
-      "score": "4/6",
-      "close": 31.48,
-      "stretch": "-13.2%",
-      "rvol": "3.0x",
-      "roc3": "-13.9%",
+      "close": 54.86,
+      "stretch": "-10.5%",
+      "rvol": "3.1x",
+      "roc3": "-12.0%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -175,9 +46,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 705.29,
-    "chg_3d_pct": -2.63,
-    "chg_5d_pct": -3.13,
-    "vs_sma20_pct": -2.76
+    "last_close": 697.37,
+    "chg_3d_pct": -3.78,
+    "chg_5d_pct": -3.3,
+    "vs_sma20_pct": -3.47
   }
 }
