@@ -1,16 +1,16 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T14:10:59.895799+00:00",
+  "updated_at": "2026-12-15T21:09:03.529497+00:00",
   "stocks": [
     {
-      "ticker": "AFL",
+      "ticker": "GRAL",
       "setup": "Fade Long",
       "direction": "long",
-      "score": "4/6",
-      "close": 112.19,
-      "stretch": "-9.6%",
-      "rvol": "1.9x",
-      "roc3": "-9.9%",
+      "score": "5/6",
+      "close": 87.0,
+      "stretch": "-16.8%",
+      "rvol": "4.7x",
+      "roc3": "-13.5%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -24,14 +24,98 @@
       "corporate_flags": []
     },
     {
-      "ticker": "BMY",
+      "ticker": "TTEK",
       "setup": "Fade Long",
       "direction": "long",
       "score": "4/6",
-      "close": 54.87,
-      "stretch": "-10.4%",
-      "rvol": "3.4x",
-      "roc3": "-12.0%",
+      "close": 33.99,
+      "stretch": "-8.7%",
+      "rvol": "1.3x",
+      "roc3": "-7.8%",
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": []
+    },
+    {
+      "ticker": "HGV",
+      "setup": "Fade Long",
+      "direction": "long",
+      "score": "4/6",
+      "close": 38.71,
+      "stretch": "-12.0%",
+      "rvol": "1.4x",
+      "roc3": "-10.6%",
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": []
+    },
+    {
+      "ticker": "VIRT",
+      "setup": "Fade Long",
+      "direction": "long",
+      "score": "4/6",
+      "close": 49.65,
+      "stretch": "-14.0%",
+      "rvol": "2.0x",
+      "roc3": "-16.0%",
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": []
+    },
+    {
+      "ticker": "RLAY",
+      "setup": "Fade Short",
+      "direction": "short",
+      "score": "4/6",
+      "close": 22.81,
+      "stretch": "+22.7%",
+      "rvol": "3.6x",
+      "roc3": "+20.7%",
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": []
+    },
+    {
+      "ticker": "KOD",
+      "setup": "Fade Short",
+      "direction": "short",
+      "score": "4/6",
+      "close": 123.09,
+      "stretch": "+9.3%",
+      "rvol": "4.0x",
+      "roc3": "+5.4%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -46,9 +130,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 697.43,
-    "chg_3d_pct": -3.77,
-    "chg_5d_pct": -3.29,
-    "vs_sma20_pct": -3.46
+    "last_close": 688.69,
+    "chg_3d_pct": -2.11,
+    "chg_5d_pct": -4.92,
+    "vs_sma20_pct": -4.33
   }
 }

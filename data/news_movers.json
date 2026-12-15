@@ -1,70 +1,143 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T14:11:01.279422+00:00",
+  "updated_at": "2026-12-15T21:09:07.604529+00:00",
   "stocks": [
     {
+      "ticker": "BZAI",
+      "price": "$0.21",
+      "change": "+155.97%",
+      "volume": "988.0M",
+      "avg_volume": "2.6M",
+      "rel_volume": "375.6x",
+      "high_dollar_volume": false
+    },
+    {
       "ticker": "AUUD",
-      "price": "$2.87",
-      "change": "+125.98%",
-      "volume": "31.9M",
+      "price": "$1.92",
+      "change": "+51.18%",
+      "volume": "67.0M",
       "avg_volume": "213.5K",
-      "rel_volume": "2989.2x",
+      "rel_volume": "313.7x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "IACQ",
+      "price": "$10.22",
+      "change": "+2.30%",
+      "volume": "12.6M",
+      "avg_volume": "46.7K",
+      "rel_volume": "270.4x",
       "high_dollar_volume": false
     },
     {
       "ticker": "SCNX",
-      "price": "$1.82",
-      "change": "+2.25%",
-      "volume": "9.6M",
+      "price": "$1.65",
+      "change": "-7.30%",
+      "volume": "11.3M",
       "avg_volume": "152.6K",
-      "rel_volume": "1256.5x",
-      "high_dollar_volume": false
-    },
-    {
-      "ticker": "CWD",
-      "price": "$0.23",
-      "change": "-10.68%",
-      "volume": "20.7M",
-      "avg_volume": "1.8M",
-      "rel_volume": "228.1x",
-      "high_dollar_volume": false
-    },
-    {
-      "ticker": "AIB",
-      "price": "$0.33",
-      "change": "+8.94%",
-      "volume": "17.8M",
-      "avg_volume": "1.6M",
-      "rel_volume": "223.1x",
+      "rel_volume": "74.3x",
       "high_dollar_volume": false
     },
     {
       "ticker": "TRUG",
-      "price": "$0.54",
-      "change": "+1.21%",
-      "volume": "12.1M",
+      "price": "$0.88",
+      "change": "+64.42%",
+      "volume": "63.4M",
       "avg_volume": "1.3M",
-      "rel_volume": "188.0x",
+      "rel_volume": "49.1x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "SPWH",
+      "price": "$2.68",
+      "change": "+92.81%",
+      "volume": "18.9M",
+      "avg_volume": "400.8K",
+      "rel_volume": "47.2x",
+      "high_dollar_volume": false,
+      "earnings_date": "2026-12-09"
+    },
+    {
+      "ticker": "AIB",
+      "price": "$0.34",
+      "change": "+9.66%",
+      "volume": "41.6M",
+      "avg_volume": "1.6M",
+      "rel_volume": "26.1x",
       "high_dollar_volume": false
     },
     {
       "ticker": "ABSI",
-      "price": "$6.68",
-      "change": "-35.02%",
-      "volume": "30.2M",
+      "price": "$6.86",
+      "change": "-33.32%",
+      "volume": "86.6M",
       "avg_volume": "4.5M",
-      "rel_volume": "135.3x",
+      "rel_volume": "19.4x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "RYTM",
+      "price": "$127.58",
+      "change": "-0.13%",
+      "volume": "22.1M",
+      "avg_volume": "1.2M",
+      "rel_volume": "17.7x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "CWD",
+      "price": "$0.23",
+      "change": "-11.26%",
+      "volume": "23.3M",
+      "avg_volume": "1.8M",
+      "rel_volume": "12.8x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "ORCL",
-      "price": "$103.09",
-      "change": "+4.55%",
-      "volume": "7.6M",
-      "avg_volume": "35.0M",
-      "rel_volume": "4.3x",
-      "high_dollar_volume": true,
+      "ticker": "CABA",
+      "price": "$0.30",
+      "change": "+13.15%",
+      "volume": "60.0M",
+      "avg_volume": "7.3M",
+      "rel_volume": "8.2x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "KODK",
+      "price": "$8.90",
+      "change": "-2.89%",
+      "volume": "5.1M",
+      "avg_volume": "979.7K",
+      "rel_volume": "5.2x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "RLAY",
+      "price": "$22.81",
+      "change": "+16.50%",
+      "volume": "13.3M",
+      "avg_volume": "3.0M",
+      "rel_volume": "4.4x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "PLAY",
+      "price": "$6.05",
+      "change": "+18.63%",
+      "volume": "8.2M",
+      "avg_volume": "2.2M",
+      "rel_volume": "3.8x",
+      "high_dollar_volume": false,
       "earnings_date": "2026-12-14"
+    },
+    {
+      "ticker": "PFE",
+      "price": "$26.60",
+      "change": "-4.86%",
+      "volume": "99.0M",
+      "avg_volume": "32.9M",
+      "rel_volume": "3.0x",
+      "high_dollar_volume": true
     }
   ]
 }
