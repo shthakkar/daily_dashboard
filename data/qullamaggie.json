@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "updated_at": "2026-12-14T21:08:53.926664+00:00",
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15T14:11:01.286551+00:00",
   "stocks": [
     {
       "ticker": "MRNA",
@@ -28,7 +28,7 @@
       "tightness": 1.9,
       "rating": "Wide",
       "close": 430.13,
-      "avg_rank": 0.941
+      "avg_rank": 0.9406
     },
     {
       "ticker": "SAIL",
@@ -64,7 +64,7 @@
       "tightness": 1.1,
       "rating": "Wide",
       "close": 300.32,
-      "avg_rank": 0.9638
+      "avg_rank": 0.9642
     },
     {
       "ticker": "SMMT",
@@ -77,14 +77,14 @@
       "ticker": "SN",
       "tightness": 1.1,
       "rating": "Wide",
-      "close": 239.25,
+      "close": 239.26,
       "avg_rank": 0.9691
     },
     {
       "ticker": "BAH",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 106.06,
+      "close": 106.08,
       "avg_rank": 0.9353
     },
     {
@@ -99,7 +99,7 @@
       "tightness": 1.0,
       "rating": "Wide",
       "close": 253.71,
-      "avg_rank": 0.9715
+      "avg_rank": 0.9719
     }
   ]
 }

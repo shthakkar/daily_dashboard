@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-14",
-  "updated_at": "2026-12-14T21:08:52.082975+00:00",
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15T14:10:59.895799+00:00",
   "stocks": [
     {
       "ticker": "AFL",
       "setup": "Fade Long",
       "direction": "long",
       "score": "4/6",
-      "close": 112.2,
+      "close": 112.19,
       "stretch": "-9.6%",
-      "rvol": "1.6x",
+      "rvol": "1.9x",
       "roc3": "-9.9%",
       "analyst_tape": {
         "status": "ok",
@@ -28,9 +28,9 @@
       "setup": "Fade Long",
       "direction": "long",
       "score": "4/6",
-      "close": 54.86,
-      "stretch": "-10.5%",
-      "rvol": "3.1x",
+      "close": 54.87,
+      "stretch": "-10.4%",
+      "rvol": "3.4x",
       "roc3": "-12.0%",
       "analyst_tape": {
         "status": "ok",
@@ -46,9 +46,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 697.37,
-    "chg_3d_pct": -3.78,
-    "chg_5d_pct": -3.3,
-    "vs_sma20_pct": -3.47
+    "last_close": 697.43,
+    "chg_3d_pct": -3.77,
+    "chg_5d_pct": -3.29,
+    "vs_sma20_pct": -3.46
   }
 }
