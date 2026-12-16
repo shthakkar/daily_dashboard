@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-15",
-  "updated_at": "2026-12-15T21:09:07.610987+00:00",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T14:11:38.607448+00:00",
   "stocks": [
     {
       "ticker": "OKTA",
       "tightness": 8.7,
       "rating": "Extremely Tight",
       "close": 206.54,
-      "avg_rank": 0.9387
+      "avg_rank": 0.9392
     },
     {
       "ticker": "MRNA",
       "tightness": 5.4,
       "rating": "Medium",
       "close": 218.63,
-      "avg_rank": 0.9694
+      "avg_rank": 0.969
     },
     {
       "ticker": "GKOS",
       "tightness": 2.4,
       "rating": "Wide",
-      "close": 261.38,
-      "avg_rank": 0.9739
+      "close": 261.39,
+      "avg_rank": 0.9743
     },
     {
       "ticker": "SN",
       "tightness": 2.4,
       "rating": "Wide",
-      "close": 243.37,
-      "avg_rank": 0.9735
+      "close": 243.33,
+      "avg_rank": 0.9731
     },
     {
       "ticker": "SAIL",
       "tightness": 2.0,
       "rating": "Wide",
       "close": 24.22,
-      "avg_rank": 0.9652,
+      "avg_rank": 0.9661,
       "earnings_date": "2026-12-08"
     },
     {
@@ -47,9 +47,9 @@
     },
     {
       "ticker": "BAH",
-      "tightness": 1.7,
+      "tightness": 1.6,
       "rating": "Wide",
-      "close": 103.88,
+      "close": 103.9,
       "avg_rank": 0.9375
     },
     {
@@ -57,21 +57,21 @@
       "tightness": 1.5,
       "rating": "Wide",
       "close": 439.64,
-      "avg_rank": 0.9685
+      "avg_rank": 0.969
     },
     {
       "ticker": "ZS",
       "tightness": 1.5,
       "rating": "Wide",
       "close": 258.48,
-      "avg_rank": 0.9764
+      "avg_rank": 0.976
     },
     {
       "ticker": "KYMR",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 152.56,
-      "avg_rank": 0.9669
+      "avg_rank": 0.9673
     },
     {
       "ticker": "NTSK",
@@ -84,22 +84,22 @@
       "ticker": "RBLX",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 71.61,
+      "close": 71.65,
       "avg_rank": 0.93
     },
     {
       "ticker": "S",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 31.85,
-      "avg_rank": 0.9897
+      "close": 31.83,
+      "avg_rank": 0.9892
     },
     {
       "ticker": "SMMT",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 22.6,
-      "avg_rank": 0.9532
+      "avg_rank": 0.9536
     }
   ]
 }
