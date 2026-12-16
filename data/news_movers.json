@@ -1,59 +1,131 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T14:11:38.600437+00:00",
+  "updated_at": "2026-12-16T21:09:49.744026+00:00",
   "stocks": [
     {
       "ticker": "LIDR",
-      "price": "$1.09",
-      "change": "+86.01%",
-      "volume": "108.9M",
+      "price": "$1.07",
+      "change": "+82.56%",
+      "volume": "195.1M",
       "avg_volume": "504.3K",
-      "rel_volume": "4319.9x",
+      "rel_volume": "386.8x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "JTAI",
-      "price": "$0.29",
-      "change": "-20.25%",
-      "volume": "6.8M",
-      "avg_volume": "960.7K",
-      "rel_volume": "141.9x",
+      "ticker": "CSAI",
+      "price": "$0.82",
+      "change": "+115.84%",
+      "volume": "116.2M",
+      "avg_volume": "542.8K",
+      "rel_volume": "214.1x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "EVRL",
-      "price": "$0.36",
-      "change": "+14.96%",
-      "volume": "30.4M",
-      "avg_volume": "4.6M",
-      "rel_volume": "132.5x",
+      "ticker": "SEGG",
+      "price": "$0.79",
+      "change": "+58.40%",
+      "volume": "47.1M",
+      "avg_volume": "1.3M",
+      "rel_volume": "35.8x",
       "high_dollar_volume": false
     },
     {
       "ticker": "OLB",
-      "price": "$0.26",
-      "change": "+107.97%",
-      "volume": "161.0M",
+      "price": "$0.22",
+      "change": "+78.65%",
+      "volume": "464.6M",
       "avg_volume": "24.7M",
-      "rel_volume": "130.6x",
+      "rel_volume": "18.8x",
       "high_dollar_volume": false
     },
     {
       "ticker": "BZAI",
-      "price": "$0.23",
-      "change": "+9.26%",
-      "volume": "61.4M",
+      "price": "$0.30",
+      "change": "+39.92%",
+      "volume": "254.5M",
       "avg_volume": "18.7M",
-      "rel_volume": "65.6x",
+      "rel_volume": "13.6x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "OLOX",
-      "price": "$0.24",
-      "change": "+11.51%",
-      "volume": "6.5M",
-      "avg_volume": "23.2M",
-      "rel_volume": "5.6x",
+      "ticker": "IRDM",
+      "price": "$48.46",
+      "change": "+0.77%",
+      "volume": "12.1M",
+      "avg_volume": "965.1K",
+      "rel_volume": "12.6x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "NXL",
+      "price": "$1.03",
+      "change": "-34.39%",
+      "volume": "20.7M",
+      "avg_volume": "1.8M",
+      "rel_volume": "11.7x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "GANX",
+      "price": "$0.87",
+      "change": "+0.32%",
+      "volume": "6.4M",
+      "avg_volume": "586.0K",
+      "rel_volume": "10.8x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "JTAI",
+      "price": "$0.27",
+      "change": "-25.75%",
+      "volume": "9.9M",
+      "avg_volume": "960.7K",
+      "rel_volume": "10.3x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "EVRL",
+      "price": "$0.40",
+      "change": "+25.35%",
+      "volume": "44.5M",
+      "avg_volume": "4.6M",
+      "rel_volume": "9.7x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "AUUD",
+      "price": "$1.17",
+      "change": "-39.06%",
+      "volume": "6.9M",
+      "avg_volume": "1.3M",
+      "rel_volume": "5.5x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "ABSI",
+      "price": "$7.87",
+      "change": "+14.81%",
+      "volume": "23.8M",
+      "avg_volume": "5.8M",
+      "rel_volume": "4.1x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "BKV",
+      "price": "$9.48",
+      "change": "-12.19%",
+      "volume": "8.2M",
+      "avg_volume": "2.1M",
+      "rel_volume": "3.8x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "FLG",
+      "price": "$9.15",
+      "change": "-0.16%",
+      "volume": "20.0M",
+      "avg_volume": "6.6M",
+      "rel_volume": "3.0x",
       "high_dollar_volume": false
     }
   ]
