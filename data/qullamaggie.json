@@ -1,111 +1,111 @@
 {
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16T21:09:49.749072+00:00",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T14:10:55.506131+00:00",
   "stocks": [
     {
       "ticker": "DOCU",
       "tightness": 7.4,
       "rating": "Very Tight",
       "close": 80.9,
-      "avg_rank": 0.9253
+      "avg_rank": 0.9252
     },
     {
       "ticker": "MRNA",
       "tightness": 6.8,
       "rating": "Tight",
       "close": 220.83,
-      "avg_rank": 0.9719
+      "avg_rank": 0.972
+    },
+    {
+      "ticker": "HNGE",
+      "tightness": 5.3,
+      "rating": "Medium",
+      "close": 121.73,
+      "avg_rank": 0.9556
     },
     {
       "ticker": "SN",
       "tightness": 2.9,
       "rating": "Wide",
-      "close": 242.64,
-      "avg_rank": 0.955
-    },
-    {
-      "ticker": "REGN",
-      "tightness": 2.5,
-      "rating": "Wide",
-      "close": 1022.52,
-      "avg_rank": 0.9204
+      "close": 242.65,
+      "avg_rank": 0.9548
     },
     {
       "ticker": "KYMR",
       "tightness": 2.4,
       "rating": "Wide",
       "close": 155.21,
-      "avg_rank": 0.9711
-    },
-    {
-      "ticker": "BAH",
-      "tightness": 2.0,
-      "rating": "Wide",
-      "close": 102.68,
-      "avg_rank": 0.9332
+      "avg_rank": 0.9704
     },
     {
       "ticker": "ZS",
       "tightness": 2.0,
       "rating": "Wide",
       "close": 262.15,
-      "avg_rank": 0.9748
+      "avg_rank": 0.9741
+    },
+    {
+      "ticker": "BAH",
+      "tightness": 1.9,
+      "rating": "Wide",
+      "close": 102.67,
+      "avg_rank": 0.933
+    },
+    {
+      "ticker": "GKOS",
+      "tightness": 1.8,
+      "rating": "Wide",
+      "close": 267.82,
+      "avg_rank": 0.9827
     },
     {
       "ticker": "SAIL",
       "tightness": 1.8,
       "rating": "Wide",
       "close": 23.87,
-      "avg_rank": 0.9356,
+      "avg_rank": 0.9363,
       "earnings_date": "2026-12-08"
-    },
-    {
-      "ticker": "GKOS",
-      "tightness": 1.7,
-      "rating": "Wide",
-      "close": 267.89,
-      "avg_rank": 0.9827
     },
     {
       "ticker": "BIIB",
       "tightness": 1.4,
       "rating": "Wide",
       "close": 298.86,
-      "avg_rank": 0.9575
+      "avg_rank": 0.9572
     },
     {
       "ticker": "LSCC",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 170.5,
-      "avg_rank": 0.9241
+      "avg_rank": 0.9239
     },
     {
       "ticker": "NTSK",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 35.68,
-      "avg_rank": 0.9983
+      "avg_rank": 0.9984
     },
     {
       "ticker": "PANW",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 455.27,
-      "avg_rank": 0.9711
+      "avg_rank": 0.9704
     },
     {
       "ticker": "RBLX",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 69.45,
-      "avg_rank": 0.9216
+      "close": 69.46,
+      "avg_rank": 0.9215
     },
     {
       "ticker": "S",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 31.84,
+      "close": 31.85,
       "avg_rank": 0.9864
     },
     {
@@ -113,7 +113,7 @@
       "tightness": 1.0,
       "rating": "Wide",
       "close": 22.61,
-      "avg_rank": 0.9554
+      "avg_rank": 0.9544
     }
   ]
 }
