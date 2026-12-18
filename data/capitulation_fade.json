@@ -1,16 +1,37 @@
 {
-  "date": "2026-12-17",
-  "updated_at": "2026-12-17T21:09:10.419289+00:00",
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T14:11:49.122096+00:00",
   "stocks": [
     {
       "ticker": "JBL",
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 308.26,
-      "stretch": "+25.5%",
-      "rvol": "1.7x",
-      "roc3": "+32.0%",
+      "close": 308.0,
+      "stretch": "+25.4%",
+      "rvol": "2.1x",
+      "roc3": "+31.9%",
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": null
+    },
+    {
+      "ticker": "LEN",
+      "setup": "Fade Long",
+      "direction": "long",
+      "score": "4/6",
+      "close": 66.09,
+      "stretch": "-15.7%",
+      "rvol": "3.4x",
+      "roc3": "-9.3%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -63,17 +84,24 @@
         "tape_net": 0,
         "latest": []
       },
-      "corporate_flags": []
+      "corporate_flags": [
+        {
+          "date": "2026-12-17",
+          "title": "Kodiak Sciences Prices Offering of 3,478,261 Shares at $126 - StockTitan",
+          "kind": "financing",
+          "sessions_since": 0
+        }
+      ]
     },
     {
       "ticker": "ATEN",
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 40.53,
-      "stretch": "+14.9%",
-      "rvol": "1.2x",
-      "roc3": "+8.7%",
+      "close": 40.51,
+      "stretch": "+14.8%",
+      "rvol": "1.5x",
+      "roc3": "+8.6%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -93,7 +121,7 @@
       "score": "4/6",
       "close": 441.85,
       "stretch": "+20.1%",
-      "rvol": "1.1x",
+      "rvol": "1.2x",
       "roc3": "+12.1%",
       "analyst_tape": {
         "status": "ok",
@@ -135,7 +163,7 @@
       "score": "4/6",
       "close": 36.04,
       "stretch": "+15.0%",
-      "rvol": "1.0x",
+      "rvol": "1.1x",
       "roc3": "+9.8%",
       "analyst_tape": {
         "status": "ok",
@@ -151,9 +179,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 719.05,
-    "chg_3d_pct": 3.1,
-    "chg_5d_pct": 2.21,
-    "vs_sma20_pct": 0.22
+    "last_close": 719.14,
+    "chg_3d_pct": 3.11,
+    "chg_5d_pct": 2.22,
+    "vs_sma20_pct": 0.23
   }
 }
