@@ -1,16 +1,16 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T14:11:49.122096+00:00",
+  "updated_at": "2026-12-18T21:09:13.386390+00:00",
   "stocks": [
     {
-      "ticker": "JBL",
+      "ticker": "KMX",
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 308.0,
-      "stretch": "+25.4%",
-      "rvol": "2.1x",
-      "roc3": "+31.9%",
+      "close": 60.27,
+      "stretch": "+17.6%",
+      "rvol": "1.7x",
+      "roc3": "+25.4%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -21,17 +21,17 @@
         "tape_net": 0,
         "latest": []
       },
-      "corporate_flags": null
+      "corporate_flags": []
     },
     {
-      "ticker": "LEN",
-      "setup": "Fade Long",
-      "direction": "long",
+      "ticker": "ATEN",
+      "setup": "Fade Short",
+      "direction": "short",
       "score": "4/6",
-      "close": 66.09,
-      "stretch": "-15.7%",
-      "rvol": "3.4x",
-      "roc3": "-9.3%",
+      "close": 44.18,
+      "stretch": "+23.2%",
+      "rvol": "1.6x",
+      "roc3": "+16.4%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -49,10 +49,10 @@
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 181.36,
-      "stretch": "+37.5%",
-      "rvol": "1.3x",
-      "roc3": "+18.0%",
+      "close": 185.09,
+      "stretch": "+36.5%",
+      "rvol": "1.5x",
+      "roc3": "+17.8%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -66,42 +66,14 @@
       "corporate_flags": []
     },
     {
-      "ticker": "KOD",
+      "ticker": "CSCO",
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 134.4,
-      "stretch": "+15.6%",
-      "rvol": "3.0x",
-      "roc3": "+12.9%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": [
-        {
-          "date": "2026-12-17",
-          "title": "Kodiak Sciences Prices Offering of 3,478,261 Shares at $126 - StockTitan",
-          "kind": "financing",
-          "sessions_since": 0
-        }
-      ]
-    },
-    {
-      "ticker": "ATEN",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 40.51,
-      "stretch": "+14.8%",
-      "rvol": "1.5x",
-      "roc3": "+8.6%",
+      "close": 130.97,
+      "stretch": "+19.7%",
+      "rvol": "2.1x",
+      "roc3": "+10.6%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -119,31 +91,10 @@
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 441.85,
-      "stretch": "+20.1%",
-      "rvol": "1.2x",
-      "roc3": "+12.1%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "DNTH",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 105.11,
-      "stretch": "+11.3%",
-      "rvol": "0.5x",
-      "roc3": "+6.2%",
+      "close": 453.9,
+      "stretch": "+21.1%",
+      "rvol": "2.1x",
+      "roc3": "+10.5%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -161,10 +112,10 @@
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 36.04,
-      "stretch": "+15.0%",
-      "rvol": "1.1x",
-      "roc3": "+9.8%",
+      "close": 39.29,
+      "stretch": "+22.6%",
+      "rvol": "1.6x",
+      "roc3": "+15.4%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -179,9 +130,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 719.14,
-    "chg_3d_pct": 3.11,
-    "chg_5d_pct": 2.22,
-    "vs_sma20_pct": 0.23
+    "last_close": 727.33,
+    "chg_3d_pct": 5.63,
+    "chg_5d_pct": 3.12,
+    "vs_sma20_pct": 1.29
   }
 }
