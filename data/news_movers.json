@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-19",
-  "updated_at": "2026-12-19T14:11:26.662389+00:00",
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T14:11:21.011192+00:00",
   "stocks": [
     {
-      "ticker": "SPCX",
-      "price": "$154.00",
-      "change": "+1.04%",
-      "volume": "383.9M",
-      "avg_volume": "103.1M",
-      "rel_volume": "3.7x",
+      "ticker": "CSCO",
+      "price": "$130.97",
+      "change": "+4.59%",
+      "volume": "84.0M",
+      "avg_volume": "22.1M",
+      "rel_volume": "3.8x",
       "high_dollar_volume": true
     },
     {
-      "ticker": "FTNT",
-      "price": "$189.82",
-      "change": "+5.76%",
-      "volume": "19.1M",
-      "avg_volume": "5.4M",
-      "rel_volume": "3.5x",
+      "ticker": "AVGO",
+      "price": "$391.05",
+      "change": "+0.51%",
+      "volume": "100.4M",
+      "avg_volume": "28.0M",
+      "rel_volume": "3.6x",
       "high_dollar_volume": true
     },
     {
-      "ticker": "IBM",
-      "price": "$276.58",
-      "change": "+2.13%",
-      "volume": "17.9M",
-      "avg_volume": "5.7M",
-      "rel_volume": "3.1x",
+      "ticker": "AAPL",
+      "price": "$337.76",
+      "change": "+2.75%",
+      "volume": "146.2M",
+      "avg_volume": "43.4M",
+      "rel_volume": "3.4x",
       "high_dollar_volume": true
     }
   ]
