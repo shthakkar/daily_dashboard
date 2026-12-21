@@ -1,32 +1,167 @@
 {
-  "date": "2026-12-20",
-  "updated_at": "2026-12-20T14:11:21.011192+00:00",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T21:09:50.772930+00:00",
   "stocks": [
     {
-      "ticker": "CSCO",
-      "price": "$130.97",
-      "change": "+4.59%",
-      "volume": "84.0M",
-      "avg_volume": "22.1M",
+      "ticker": "CSBR",
+      "price": "$13.10",
+      "change": "+94.07%",
+      "volume": "28.8M",
+      "avg_volume": "8.6K",
+      "rel_volume": "3367.7x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "CLDI",
+      "price": "$1.07",
+      "change": "+12.63%",
+      "volume": "44.5M",
+      "avg_volume": "133.3K",
+      "rel_volume": "334.0x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "MYND",
+      "price": "$1.23",
+      "change": "+59.72%",
+      "volume": "99.2M",
+      "avg_volume": "968.5K",
+      "rel_volume": "102.5x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "FBLG",
+      "price": "$0.04",
+      "change": "+3.07%",
+      "volume": "105.4M",
+      "avg_volume": "4.5M",
+      "rel_volume": "23.2x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "DH",
+      "price": "$1.15",
+      "change": "-19.01%",
+      "volume": "9.2M",
+      "avg_volume": "571.3K",
+      "rel_volume": "16.0x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "CARS",
+      "price": "$16.95",
+      "change": "+32.11%",
+      "volume": "11.5M",
+      "avg_volume": "826.3K",
+      "rel_volume": "13.9x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "SSNC",
+      "price": "$81.28",
+      "change": "-1.20%",
+      "volume": "28.7M",
+      "avg_volume": "2.1M",
+      "rel_volume": "13.4x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "MIAX",
+      "price": "$38.66",
+      "change": "+0.81%",
+      "volume": "13.4M",
+      "avg_volume": "1.4M",
+      "rel_volume": "9.3x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "CSAI",
+      "price": "$1.49",
+      "change": "+49.12%",
+      "volume": "24.0M",
+      "avg_volume": "2.8M",
+      "rel_volume": "8.6x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "IPDN",
+      "price": "$1.06",
+      "change": "+19.11%",
+      "volume": "13.5M",
+      "avg_volume": "1.9M",
+      "rel_volume": "6.9x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "VBIO",
+      "price": "$1.45",
+      "change": "-13.69%",
+      "volume": "9.2M",
+      "avg_volume": "1.4M",
+      "rel_volume": "6.4x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "MLYS",
+      "price": "$13.68",
+      "change": "+8.23%",
+      "volume": "9.6M",
+      "avg_volume": "1.6M",
+      "rel_volume": "5.9x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "ALT",
+      "price": "$1.51",
+      "change": "+7.86%",
+      "volume": "19.4M",
+      "avg_volume": "4.2M",
+      "rel_volume": "4.6x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "SANA",
+      "price": "$2.98",
+      "change": "+31.86%",
+      "volume": "13.0M",
+      "avg_volume": "3.5M",
       "rel_volume": "3.8x",
-      "high_dollar_volume": true
+      "high_dollar_volume": false
     },
     {
-      "ticker": "AVGO",
-      "price": "$391.05",
-      "change": "+0.51%",
-      "volume": "100.4M",
-      "avg_volume": "28.0M",
+      "ticker": "XE",
+      "price": "$10.39",
+      "change": "+9.25%",
+      "volume": "24.6M",
+      "avg_volume": "6.8M",
       "rel_volume": "3.6x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "ASTS",
+      "price": "$32.83",
+      "change": "+16.75%",
+      "volume": "54.3M",
+      "avg_volume": "16.7M",
+      "rel_volume": "3.2x",
       "high_dollar_volume": true
     },
     {
-      "ticker": "AAPL",
-      "price": "$337.76",
-      "change": "+2.75%",
-      "volume": "146.2M",
-      "avg_volume": "43.4M",
-      "rel_volume": "3.4x",
+      "ticker": "JUNS",
+      "price": "$2.15",
+      "change": "-32.81%",
+      "volume": "8.0M",
+      "avg_volume": "2.5M",
+      "rel_volume": "3.1x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "VKTX",
+      "price": "$28.03",
+      "change": "-27.72%",
+      "volume": "18.8M",
+      "avg_volume": "6.2M",
+      "rel_volume": "3.0x",
       "high_dollar_volume": true
     }
   ]

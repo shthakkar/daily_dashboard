@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-20",
-  "updated_at": "2026-12-20T14:11:16.749689+00:00",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T21:09:45.075558+00:00",
   "stocks": [
+    {
+      "ticker": "GM",
+      "setup": "Fade Short",
+      "direction": "short",
+      "score": "4/6",
+      "close": 91.43,
+      "stretch": "+9.3%",
+      "rvol": "1.2x",
+      "roc3": "+10.8%",
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": []
+    },
+    {
+      "ticker": "HRMY",
+      "setup": "Fade Short",
+      "direction": "short",
+      "score": "4/6",
+      "close": 41.21,
+      "stretch": "+15.1%",
+      "rvol": "1.6x",
+      "roc3": "+16.4%",
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": []
+    },
+    {
+      "ticker": "SAIL",
+      "setup": "Fade Short",
+      "direction": "short",
+      "score": "4/6",
+      "close": 28.73,
+      "stretch": "+17.1%",
+      "rvol": "0.8x",
+      "roc3": "+20.4%",
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": []
+    },
+    {
+      "ticker": "ASTS",
+      "setup": "Fade Short",
+      "direction": "short",
+      "score": "4/6",
+      "close": 32.83,
+      "stretch": "+22.8%",
+      "rvol": "3.1x",
+      "roc3": "+42.6%",
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": []
+    },
     {
       "ticker": "ATEN",
       "setup": "Fade Short",
       "direction": "short",
-      "score": "5/6",
-      "close": 44.19,
-      "stretch": "+23.2%",
-      "rvol": "3.5x",
-      "roc3": "+16.5%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "KMX",
-      "setup": "Fade Short",
-      "direction": "short",
       "score": "4/6",
-      "close": 60.25,
-      "stretch": "+17.5%",
-      "rvol": "2.3x",
-      "roc3": "+25.4%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "CCL",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 31.25,
-      "stretch": "+8.3%",
-      "rvol": "3.9x",
-      "roc3": "+10.4%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "WBI",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 30.98,
-      "stretch": "+12.9%",
-      "rvol": "3.6x",
-      "roc3": "+15.1%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "NTCT",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 39.36,
-      "stretch": "+12.9%",
-      "rvol": "3.4x",
-      "roc3": "+12.4%",
+      "close": 45.74,
+      "stretch": "+24.9%",
+      "rvol": "0.8x",
+      "roc3": "+15.2%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -112,10 +112,10 @@
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 185.09,
-      "stretch": "+36.5%",
-      "rvol": "1.6x",
-      "roc3": "+17.8%",
+      "close": 190.08,
+      "stretch": "+35.6%",
+      "rvol": "0.8x",
+      "roc3": "+11.5%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -129,14 +129,14 @@
       "corporate_flags": []
     },
     {
-      "ticker": "CSCO",
+      "ticker": "FTNT",
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 130.97,
-      "stretch": "+19.7%",
-      "rvol": "2.8x",
-      "roc3": "+10.6%",
+      "close": 195.13,
+      "stretch": "+19.3%",
+      "rvol": "0.8x",
+      "roc3": "+12.1%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -150,14 +150,14 @@
       "corporate_flags": []
     },
     {
-      "ticker": "FFIV",
+      "ticker": "CHWY",
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 453.9,
-      "stretch": "+21.1%",
-      "rvol": "2.2x",
-      "roc3": "+10.5%",
+      "close": 28.12,
+      "stretch": "+22.5%",
+      "rvol": "0.8x",
+      "roc3": "+10.1%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -171,14 +171,14 @@
       "corporate_flags": []
     },
     {
-      "ticker": "NTSK",
-      "setup": "Fade Short",
-      "direction": "short",
+      "ticker": "VKTX",
+      "setup": "Fade Long",
+      "direction": "long",
       "score": "4/6",
-      "close": 39.29,
-      "stretch": "+22.6%",
-      "rvol": "2.0x",
-      "roc3": "+15.4%",
+      "close": 28.03,
+      "stretch": "-18.9%",
+      "rvol": "3.2x",
+      "roc3": "-28.4%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -193,9 +193,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 727.39,
-    "chg_3d_pct": 5.98,
-    "chg_5d_pct": 3.47,
-    "vs_sma20_pct": 1.61
+    "last_close": 731.53,
+    "chg_3d_pct": 5.42,
+    "chg_5d_pct": 5.23,
+    "vs_sma20_pct": 1.87
   }
 }
