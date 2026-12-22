@@ -1,42 +1,105 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T14:12:35.802875+00:00",
+  "updated_at": "2026-12-22T21:09:55.640249+00:00",
   "stocks": [
     {
-      "ticker": "DCOY",
-      "price": "$0.46",
-      "change": "-2.04%",
-      "volume": "28.0M",
-      "avg_volume": "2.2M",
-      "rel_volume": "257.3x",
+      "ticker": "CELU",
+      "price": "$0.73",
+      "change": "+45.15%",
+      "volume": "7.4M",
+      "avg_volume": "158.9K",
+      "rel_volume": "46.7x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "WYY",
+      "price": "$10.27",
+      "change": "+17.37%",
+      "volume": "8.3M",
+      "avg_volume": "233.5K",
+      "rel_volume": "35.7x",
       "high_dollar_volume": false
     },
     {
       "ticker": "SRFM",
-      "price": "$0.58",
-      "change": "+29.41%",
-      "volume": "51.4M",
+      "price": "$0.52",
+      "change": "+16.99%",
+      "volume": "107.0M",
       "avg_volume": "4.7M",
-      "rel_volume": "218.5x",
+      "rel_volume": "22.8x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "OLOX",
-      "price": "$0.14",
-      "change": "-2.09%",
-      "volume": "27.8M",
-      "avg_volume": "23.2M",
-      "rel_volume": "23.9x",
+      "ticker": "DCOY",
+      "price": "$0.45",
+      "change": "-4.16%",
+      "volume": "32.5M",
+      "avg_volume": "2.2M",
+      "rel_volume": "15.0x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "FRGT",
+      "price": "$1.13",
+      "change": "+13.84%",
+      "volume": "5.6M",
+      "avg_volume": "485.3K",
+      "rel_volume": "11.6x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "SOC",
+      "price": "$0.64",
+      "change": "+39.24%",
+      "volume": "191.7M",
+      "avg_volume": "17.6M",
+      "rel_volume": "10.9x",
       "high_dollar_volume": false
     },
     {
       "ticker": "XRX",
-      "price": "$1.21",
-      "change": "+12.99%",
-      "volume": "5.8M",
+      "price": "$1.25",
+      "change": "+16.82%",
+      "volume": "73.3M",
       "avg_volume": "8.5M",
-      "rel_volume": "13.8x",
+      "rel_volume": "8.6x",
       "high_dollar_volume": false
+    },
+    {
+      "ticker": "BIOA",
+      "price": "$4.94",
+      "change": "-26.60%",
+      "volume": "5.7M",
+      "avg_volume": "954.8K",
+      "rel_volume": "5.9x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "MP",
+      "price": "$40.85",
+      "change": "+14.01%",
+      "volume": "33.9M",
+      "avg_volume": "6.3M",
+      "rel_volume": "5.4x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "DJT",
+      "price": "$2.42",
+      "change": "-10.37%",
+      "volume": "30.6M",
+      "avg_volume": "6.6M",
+      "rel_volume": "4.7x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "USAR",
+      "price": "$5.58",
+      "change": "+7.31%",
+      "volume": "60.2M",
+      "avg_volume": "17.7M",
+      "rel_volume": "3.4x",
+      "high_dollar_volume": true
     }
   ]
 }
