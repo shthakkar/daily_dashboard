@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "updated_at": "2026-12-21T21:09:45.075558+00:00",
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T14:12:29.771382+00:00",
   "stocks": [
     {
       "ticker": "GM",
@@ -9,7 +9,7 @@
       "score": "4/6",
       "close": 91.43,
       "stretch": "+9.3%",
-      "rvol": "1.2x",
+      "rvol": "1.3x",
       "roc3": "+10.8%",
       "analyst_tape": {
         "status": "ok",
@@ -72,7 +72,7 @@
       "score": "4/6",
       "close": 32.83,
       "stretch": "+22.8%",
-      "rvol": "3.1x",
+      "rvol": "3.2x",
       "roc3": "+42.6%",
       "analyst_tape": {
         "status": "ok",
@@ -91,10 +91,10 @@
       "setup": "Fade Short",
       "direction": "short",
       "score": "4/6",
-      "close": 45.74,
-      "stretch": "+24.9%",
-      "rvol": "0.8x",
-      "roc3": "+15.2%",
+      "close": 45.69,
+      "stretch": "+24.8%",
+      "rvol": "0.9x",
+      "roc3": "+15.1%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -150,27 +150,6 @@
       "corporate_flags": []
     },
     {
-      "ticker": "CHWY",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 28.12,
-      "stretch": "+22.5%",
-      "rvol": "0.8x",
-      "roc3": "+10.1%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
       "ticker": "VKTX",
       "setup": "Fade Long",
       "direction": "long",
@@ -193,9 +172,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 731.53,
+    "last_close": 731.48,
     "chg_3d_pct": 5.42,
-    "chg_5d_pct": 5.23,
+    "chg_5d_pct": 5.22,
     "vs_sma20_pct": 1.87
   }
 }
