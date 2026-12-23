@@ -1,68 +1,122 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T14:11:34.538604+00:00",
+  "updated_at": "2026-12-23T21:10:07.690677+00:00",
   "stocks": [
     {
       "ticker": "CLRB",
-      "price": "$0.43",
-      "change": "-3.22%",
-      "volume": "15.0M",
+      "price": "$0.58",
+      "change": "+29.96%",
+      "volume": "23.7M",
       "avg_volume": "116.2K",
-      "rel_volume": "2580.6x",
+      "rel_volume": "204.1x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "CJMB",
-      "price": "$0.31",
-      "change": "+32.19%",
-      "volume": "51.4M",
-      "avg_volume": "4.7M",
-      "rel_volume": "217.4x",
-      "high_dollar_volume": false
-    },
-    {
-      "ticker": "KIDZ",
-      "price": "$0.43",
-      "change": "-0.23%",
-      "volume": "5.6M",
-      "avg_volume": "552.9K",
-      "rel_volume": "201.6x",
+      "ticker": "MNOV",
+      "price": "$0.56",
+      "change": "-60.38%",
+      "volume": "16.1M",
+      "avg_volume": "134.6K",
+      "rel_volume": "119.8x",
       "high_dollar_volume": false
     },
     {
       "ticker": "DDC",
-      "price": "$0.97",
-      "change": "+47.94%",
-      "volume": "11.5M",
+      "price": "$0.89",
+      "change": "+35.76%",
+      "volume": "56.1M",
       "avg_volume": "1.6M",
-      "rel_volume": "142.3x",
+      "rel_volume": "34.8x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "AMOD",
-      "price": "$0.08",
-      "change": "+14.36%",
-      "volume": "143.8M",
-      "avg_volume": "42.3M",
-      "rel_volume": "68.1x",
+      "ticker": "CJMB",
+      "price": "$0.26",
+      "change": "+11.40%",
+      "volume": "108.2M",
+      "avg_volume": "4.7M",
+      "rel_volume": "22.9x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "NUAI",
-      "price": "$6.23",
-      "change": "+21.92%",
-      "volume": "5.9M",
-      "avg_volume": "11.5M",
-      "rel_volume": "10.2x",
+      "ticker": "KIDZ",
+      "price": "$0.41",
+      "change": "-6.21%",
+      "volume": "7.4M",
+      "avg_volume": "552.9K",
+      "rel_volume": "13.3x",
       "high_dollar_volume": false
     },
     {
       "ticker": "USAR",
-      "price": "$6.08",
-      "change": "+8.95%",
-      "volume": "7.7M",
+      "price": "$5.82",
+      "change": "+4.30%",
+      "volume": "153.9M",
       "avg_volume": "18.4M",
-      "rel_volume": "8.4x",
+      "rel_volume": "8.3x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "MP",
+      "price": "$40.08",
+      "change": "-1.84%",
+      "volume": "47.4M",
+      "avg_volume": "6.7M",
+      "rel_volume": "7.0x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "HUBG",
+      "price": "$18.16",
+      "change": "-11.59%",
+      "volume": "6.6M",
+      "avg_volume": "1.2M",
+      "rel_volume": "5.6x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "AMOD",
+      "price": "$0.09",
+      "change": "+19.02%",
+      "volume": "209.1M",
+      "avg_volume": "42.3M",
+      "rel_volume": "5.0x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "XRX",
+      "price": "$1.16",
+      "change": "-6.80%",
+      "volume": "41.0M",
+      "avg_volume": "9.7M",
+      "rel_volume": "4.2x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "FFR",
+      "price": "$0.65",
+      "change": "+15.31%",
+      "volume": "7.2M",
+      "avg_volume": "1.8M",
+      "rel_volume": "4.0x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "NUAI",
+      "price": "$5.72",
+      "change": "+11.94%",
+      "volume": "41.2M",
+      "avg_volume": "11.5M",
+      "rel_volume": "3.6x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "CLRO",
+      "price": "$5.44",
+      "change": "+37.03%",
+      "volume": "15.0M",
+      "avg_volume": "4.4M",
+      "rel_volume": "3.4x",
       "high_dollar_volume": false
     }
   ]
