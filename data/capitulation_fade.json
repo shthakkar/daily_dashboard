@@ -1,58 +1,16 @@
 {
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23T21:10:04.402510+00:00",
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24T10:25:34.155682+00:00",
   "stocks": [
     {
-      "ticker": "VSNT",
-      "setup": "Fade Short",
-      "direction": "short",
+      "ticker": "BNAI",
+      "setup": "Fade Long",
+      "direction": "long",
       "score": "4/6",
-      "close": 41.2,
-      "stretch": "+13.1%",
-      "rvol": "1.1x",
-      "roc3": "+13.2%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "ATEN",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 46.51,
-      "stretch": "+24.5%",
-      "rvol": "0.5x",
-      "roc3": "+14.8%",
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    },
-    {
-      "ticker": "MP",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 40.08,
-      "stretch": "+9.2%",
-      "rvol": "5.2x",
-      "roc3": "+20.7%",
+      "close": 9.55,
+      "stretch": "-29.1%",
+      "rvol": "0.2x",
+      "roc3": "-30.4%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -67,9 +25,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 734.46,
-    "chg_3d_pct": 2.46,
-    "chg_5d_pct": 7.01,
-    "vs_sma20_pct": 2.18
+    "last_close": 734.44,
+    "chg_3d_pct": 0.97,
+    "chg_5d_pct": 5.84,
+    "vs_sma20_pct": 2.09
   }
 }

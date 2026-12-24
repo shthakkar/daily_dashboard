@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23T21:10:07.694030+00:00",
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24T10:25:35.131110+00:00",
   "stocks": [
     {
       "ticker": "MRNA",
-      "tightness": 5.1,
+      "tightness": 4.8,
       "rating": "Medium",
       "close": 252.12,
-      "avg_rank": 0.9541
+      "avg_rank": 0.9533
     },
     {
       "ticker": "RBRK",
-      "tightness": 2.8,
+      "tightness": 2.2,
       "rating": "Wide",
-      "close": 141.2,
+      "close": 141.25,
       "avg_rank": 0.9589
     },
     {
       "ticker": "HNGE",
-      "tightness": 1.9,
+      "tightness": 2.1,
       "rating": "Wide",
-      "close": 131.13,
+      "close": 131.14,
       "avg_rank": 0.9601
     },
     {
       "ticker": "BAH",
-      "tightness": 1.4,
+      "tightness": 1.6,
       "rating": "Wide",
-      "close": 106.31,
+      "close": 106.32,
       "avg_rank": 0.9324
     },
     {
       "ticker": "GKOS",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 279.25,
+      "close": 279.45,
       "avg_rank": 0.9404
     },
     {
@@ -56,20 +56,20 @@
       "tightness": 1.0,
       "rating": "Wide",
       "close": 496.6,
-      "avg_rank": 0.9614
+      "avg_rank": 0.961
     },
     {
       "ticker": "RBLX",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 76.74,
+      "close": 76.75,
       "avg_rank": 0.9312
     },
     {
       "ticker": "S",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 34.33,
+      "close": 34.32,
       "avg_rank": 0.9911
     },
     {
@@ -77,14 +77,14 @@
       "tightness": 1.0,
       "rating": "Wide",
       "close": 27.76,
-      "avg_rank": 0.9585
+      "avg_rank": 0.9589
     },
     {
       "ticker": "ZS",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 287.24,
-      "avg_rank": 0.9694
+      "avg_rank": 0.969
     }
   ]
 }
