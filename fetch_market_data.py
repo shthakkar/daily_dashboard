@@ -88,10 +88,12 @@ def get_vix_data(vix: pd.DataFrame) -> dict:
 
 
 def main() -> None:
-    # --- Single batched yfinance call: large+mid-cap universe + SPY + VIX ---
+    # --- Single batched yfinance call: fade universe + SPY + VIX ---
     # Combined into one request so the run stays under Yahoo's rate limit
     # instead of issuing separate SPY/VIX/universe calls. The capitulation
-    # fade screener covers mid caps too (framework targets $2B+), while the
+    # fade screener covers large+mid+small+micro (Marios universe, Dec 24,
+    # 2026: no cap floor in principle, dollar-volume gate in the screener;
+    # nano <$50M skipped as a practical liquidity floor), while the
     # momentum screeners below keep the original large-cap-only universe so
     # their outputs don't change.
     _LARGE_CAP_FILTERS = {
@@ -106,10 +108,33 @@ def main() -> None:
         "Average Volume": "Over 500K",
         "Country": "USA",
     }
+    _SMALL_CAP_FILTERS = {
+        "Market Cap.": "Small ($300mln to $2bln)",
+        "Price": "Over $5",
+        "Average Volume": "Over 500K",
+        "Country": "USA",
+    }
+    _MICRO_CAP_FILTERS = {
+        "Market Cap.": "Micro ($50mln to $300mln)",
+        "Price": "Over $5",
+        "Average Volume": "Over 500K",
+        "Country": "USA",
+    }
     try:
-        large_tickers = helpers.get_finviz_tickers(_LARGE_CAP_FILTERS)
-        mid_tickers = helpers.get_finviz_tickers(_MID_CAP_FILTERS)
-        tickers = list(dict.fromkeys(large_tickers + mid_tickers))
+        tier_lists = {
+            "large": helpers.get_finviz_tickers(_LARGE_CAP_FILTERS),
+            "mid": helpers.get_finviz_tickers(_MID_CAP_FILTERS),
+            "small": helpers.get_finviz_tickers(_SMALL_CAP_FILTERS),
+            "micro": helpers.get_finviz_tickers(_MICRO_CAP_FILTERS),
+        }
+        large_tickers = tier_lists["large"]
+        cap_tiers: dict[str, str] = {}
+        for tier, names in tier_lists.items():
+            for t in names:
+                cap_tiers.setdefault(t, tier)
+        tickers = list(cap_tiers)
+        print("Fade universe by tier: " + ", ".join(
+            f"{tier}={len(names)}" for tier, names in tier_lists.items()))
         price_data, extras, ohlcv = helpers.download_prices(
             tickers, extra_tickers=["SPY", "^VIX"], include_ohlcv=True
         )
@@ -153,9 +178,9 @@ def main() -> None:
     except Exception as e:
         print(f"Skipping market indicators update: {e}")
 
-    # --- Capitulation Fade (needs OHLCV; screens the large+mid universe) ---
+    # --- Capitulation Fade (needs OHLCV; screens large+mid+small+micro) ---
     try:
-        result = capitulation_fade.run(ohlcv)
+        result = capitulation_fade.run(ohlcv, cap_tiers=cap_tiers)
         n_earn = helpers.annotate_earnings(result, earnings, ohlcv)
         # Pre-trade context (Sakshar's ask, 2026-11-11): analyst tape and
         # corporate flags per candidate, for the 6:22 drop check. Best-effort

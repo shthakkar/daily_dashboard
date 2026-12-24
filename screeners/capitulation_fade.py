@@ -31,6 +31,16 @@ MIN_RVOL = 3.0       # volume vs 20-day average
 MIN_ROC3 = 5.0       # percent move over 3 days
 MIN_ATR_RATIO = 1.3  # ATR(14) vs ATR(50)
 MIN_SCORE = 4        # candidate threshold
+# Marios liquidity gate proxy: he has no market-cap floor, only a
+# dollar-volume/liquidity requirement. Candidate rows (all tiers) need
+# 20-day average dollar volume >= $10M; large/mid pass trivially, this
+# mainly filters the small/micro tiers added Dec 24, 2026.
+MIN_DOLLAR_VOL = 10_000_000
+# Shadow "Marios-qualified" run bar (% gain from last base) by cap tier.
+# His true bars: < $10B -> 200, $10-100B -> 100, > $100B -> 50. Our
+# "large" tier spans $10B to $100B+ and we don't have exact cap, so 100
+# is the conservative proxy there. Unknown tier also defaults to 100.
+MARIOS_BAR_PCT = {"micro": 200, "small": 200, "mid": 100, "large": 100}
 
 
 def _atr(df: pd.DataFrame, n: int = 14) -> pd.Series:
@@ -84,6 +94,54 @@ def _metrics(ticker: str, df: pd.DataFrame) -> dict | None:
         "roc3": round(g(roc3), 2),
         "accel": round(g(accel), 3),
         "atr_ratio": round(g(atr_ratio), 2),
+        "avg_dollar_vol": float((c * v).rolling(20).mean().iloc[-1]),
+    }
+
+
+def _marios_metrics(df: pd.DataFrame, cap_tier: str | None) -> dict:
+    """Shadow Marios Stamatoudis parabolic-short fields for a SHORT row.
+
+    Informational only: does not affect score, sorting, or candidacy.
+    """
+    df = df.dropna(subset=["Close"])
+    c, v = df["Close"], df["Volume"]
+    n = len(df)
+    sma20 = c.rolling(20).mean()
+    # Run from last base: most recent close at/below the 20-day SMA within
+    # 60 sessions anchors the base; base price is the minimum close from
+    # there up to 5 sessions ago (excluding the final run days). No SMA
+    # touch in 60d -> minimum close of the last 60d excluding last 5.
+    start = max(0, n - 60)
+    touch = None
+    for i in range(n - 1, start - 1, -1):
+        if pd.notna(sma20.iloc[i]) and c.iloc[i] <= sma20.iloc[i]:
+            touch = i
+            break
+    base_start = touch if touch is not None else start
+    base_window = c.iloc[base_start:max(base_start, n - 5)]
+    if base_window.empty:
+        base_window = c.iloc[start:max(start, n - 5)]
+    base_px = float(base_window.min()) if not base_window.empty else float(c.iloc[-1])
+    run_pct = round((float(c.iloc[-1]) / base_px - 1) * 100, 1) if base_px > 0 else 0.0
+    # Big days: green sessions in the last 4 with range >= 2x ATR(50).
+    atr50 = float(_atr(df, 50).iloc[-1])
+    last4 = df.iloc[-4:]
+    big_days = int((
+        (last4["Close"] > last4["Open"])
+        & ((last4["High"] - last4["Low"]) >= 2 * atr50)
+    ).sum()) if pd.notna(atr50) else 0
+    # Volume extreme: latest volume at/above the max of the prior ~252
+    # sessions available in the downloaded 1y frame (min 60 prior bars).
+    prior_vol = v.iloc[-253:-1]
+    vol_1y_max = bool(len(prior_vol) >= 60 and v.iloc[-1] >= prior_vol.max())
+    bar = MARIOS_BAR_PCT.get(cap_tier or "", 100)
+    return {
+        "cap_tier": cap_tier,
+        "run_from_base_pct": run_pct,
+        "marios_bar_pct": bar,
+        "big_days_4": big_days,
+        "vol_1y_max": vol_1y_max,
+        "marios_qualified": bool(run_pct >= bar and big_days >= 2),
     }
 
 
@@ -115,8 +173,17 @@ def _fmt_pct(v: float) -> str:
     return f"{v:+.1f}%"
 
 
-def run(ohlcv: dict[str, pd.DataFrame]) -> dict:
-    """Screen the {ticker: OHLCV DataFrame} universe; returns the dashboard JSON."""
+def run(
+    ohlcv: dict[str, pd.DataFrame],
+    cap_tiers: dict[str, str] | None = None,
+) -> dict:
+    """Screen the {ticker: OHLCV DataFrame} universe; returns the dashboard JSON.
+
+    cap_tiers optionally maps ticker -> "large"/"mid"/"small"/"micro"
+    (which Finviz list it came from) for the shadow Marios fields on
+    SHORT rows. Default None keeps existing callers/tests working.
+    """
+    cap_tiers = cap_tiers or {}
     stocks = []
     for ticker, df in ohlcv.items():
         m = _metrics(ticker, df)
@@ -124,10 +191,12 @@ def run(ohlcv: dict[str, pd.DataFrame]) -> dict:
             pd.isna(m[k]) for k in ("ext_up", "dist_sma", "rvol", "roc3", "accel", "atr_ratio")
         ):
             continue
+        if not (m["avg_dollar_vol"] >= MIN_DOLLAR_VOL):
+            continue  # Marios liquidity gate (also catches NaN)
         for direction in ("short", "long"):
             s, _fired = _score(m, direction)
             if s >= MIN_SCORE:
-                stocks.append({
+                row = {
                     "ticker": ticker,
                     "setup": "Fade Short" if direction == "short" else "Fade Long",
                     "direction": direction,
@@ -137,7 +206,10 @@ def run(ohlcv: dict[str, pd.DataFrame]) -> dict:
                     "rvol": f"{m['rvol']:.1f}x",
                     "roc3": _fmt_pct(m["roc3"]),
                     "_sort": (s, m["ext_up"] if direction == "short" else m["ext_dn"]),
-                })
+                }
+                if direction == "short":
+                    row.update(_marios_metrics(df, cap_tiers.get(ticker)))
+                stocks.append(row)
     stocks.sort(key=lambda r: r["_sort"], reverse=True)
     for r in stocks:
         del r["_sort"]

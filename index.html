@@ -181,7 +181,7 @@
     .rs-grid     { grid-template-columns: 90px repeat(4, minmax(70px, 1fr)) 95px; min-width: 535px; }
     .para-grid   { grid-template-columns: 90px 1fr 1fr; }
     .movers-grid { grid-template-columns: 90px repeat(5, minmax(60px, 1fr)) 95px; min-width: 615px; }
-    .capit-grid   { grid-template-columns: 80px repeat(6, minmax(62px, 1fr)) 95px; min-width: 655px; }
+    .capit-grid   { grid-template-columns: 80px repeat(6, minmax(62px, 1fr)) minmax(120px, 1.4fr) 95px; min-width: 775px; }
     .s-cell      { font-size: 0.8rem; color: #888; white-space: nowrap; }
     .s-cell.dim  { color: #555; }
     .s-cell.earn { color: #eab308; font-weight: 600; }
@@ -390,7 +390,7 @@
         }
         var head = document.createElement('div');
         head.className = 's-head capit-grid';
-        ['Ticker', 'Setup', 'Score', 'Price', 'Stretch', 'RVOL', '3D', 'Earnings'].forEach(function(h) {
+        ['Ticker', 'Setup', 'Score', 'Price', 'Stretch', 'RVOL', '3D', 'Marios', 'Earnings'].forEach(function(h) {
           var c = document.createElement('span'); c.textContent = h; head.appendChild(c);
         });
         container.appendChild(head);
@@ -404,6 +404,18 @@
           [s.stretch, s.rvol, s.roc3].forEach(function(v) {
             var c = document.createElement('span'); c.className = 's-cell'; c.textContent = safe(v); row.appendChild(c);
           });
+          // Shadow Marios flag (short rows only; absent on long/old rows).
+          var mc = document.createElement('span'); mc.className = 's-cell';
+          if (s.run_from_base_pct != null) {
+            mc.textContent = (s.marios_qualified ? '★ ' : '')
+              + '+' + safe(String(s.run_from_base_pct)) + '%/' + safe(String(s.marios_bar_pct))
+              + '% · ' + safe(String(s.big_days_4)) + ' big'
+              + (s.vol_1y_max ? ' · vol max' : '');
+            if (s.marios_qualified) mc.style.color = '#e8b93e';
+          } else {
+            mc.textContent = '—';
+          }
+          row.appendChild(mc);
           row.appendChild(earnCell(s));
           container.appendChild(row);
         });

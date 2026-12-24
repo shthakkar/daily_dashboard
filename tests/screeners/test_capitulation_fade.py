@@ -1,7 +1,14 @@
 import numpy as np
 import pandas as pd
 
-from screeners.capitulation_fade import MIN_SCORE, _metrics, _score, run
+from screeners.capitulation_fade import (
+    MARIOS_BAR_PCT,
+    MIN_SCORE,
+    _marios_metrics,
+    _metrics,
+    _score,
+    run,
+)
 
 
 def _frame(close, volume):
@@ -87,3 +94,65 @@ def test_run_sorted_by_score_then_extension():
     result = run({"AAA": strong, "BBB": weaker})
     scores = [int(s["score"].split("/")[0]) for s in result["stocks"]]
     assert scores == sorted(scores, reverse=True)
+
+
+# --- Shadow Marios fields + dollar-volume gate (Dec 24, 2026) ---
+
+def _climax_frame(n=80):
+    """Flat $10 base, then 4 huge-range green days to $90 (textbook shape)."""
+    close = np.full(n, 10.0)
+    close[-4:] = [18.0, 32.0, 55.0, 90.0]
+    volume = np.full(n, 2_000_000.0)
+    volume[-4:] = [5_000_000.0, 8_000_000.0, 12_000_000.0, 20_000_000.0]
+    return _frame(close, volume)
+
+
+def _ants_frame(n=80):
+    """Many small green days: +1.5%/day for 40 sessions, tiny ranges."""
+    close = np.full(n, 50.0)
+    for i in range(n - 40, n):
+        close[i] = close[i - 1] * 1.015
+    volume = np.full(n, 1_000_000.0)
+    return _frame(close, volume)
+
+
+def test_marios_climax_qualifies_small_tier():
+    result = run({"AAA": _climax_frame()}, cap_tiers={"AAA": "small"})
+    assert len(result["stocks"]) == 1
+    s = result["stocks"][0]
+    assert s["direction"] == "short"
+    assert s["cap_tier"] == "small"
+    assert s["marios_bar_pct"] == 200
+    assert s["run_from_base_pct"] >= 200
+    assert s["big_days_4"] >= 2
+    assert s["vol_1y_max"] is True
+    assert s["marios_qualified"] is True
+
+
+def test_marios_ants_shape_does_not_qualify():
+    m = _marios_metrics(_ants_frame(), "small")
+    assert m["big_days_4"] == 0
+    assert m["marios_qualified"] is False
+
+
+def test_marios_tier_bar_mapping():
+    assert MARIOS_BAR_PCT == {"micro": 200, "small": 200, "mid": 100, "large": 100}
+    # Same ~134% run: clears the mid bar, not the small bar.
+    mid = run({"AAA": _parabolic_frame()}, cap_tiers={"AAA": "mid"})["stocks"][0]
+    small = run({"AAA": _parabolic_frame()}, cap_tiers={"AAA": "small"})["stocks"][0]
+    assert 100 <= mid["run_from_base_pct"] < 200
+    assert mid["marios_qualified"] is True
+    assert small["marios_qualified"] is False
+    # Unknown/no tier defaults to the 100 bar, fields still emitted.
+    none = run({"AAA": _parabolic_frame()})["stocks"][0]
+    assert none["marios_bar_pct"] == 100
+    assert none["cap_tier"] is None
+
+
+def test_dollar_volume_gate_rejects_illiquid_candidate():
+    # Parabolic shape at $10 with only 100K shares/day: ~$1M/day dollar
+    # volume, under the $10M Marios liquidity gate -> no candidate.
+    frame = _parabolic_frame(base=10.0)
+    frame["Volume"] = 100_000.0
+    result = run({"AAA": frame}, cap_tiers={"AAA": "micro"})
+    assert result["stocks"] == []

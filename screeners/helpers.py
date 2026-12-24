@@ -39,9 +39,14 @@ _FINVIZ_FILTER_CODES = {
         "option": {
             "+Large (over $10bln)": "largeover",
             "Mid ($2bln to $10bln)": "mid",
+            "Small ($300mln to $2bln)": "small",
+            "Micro ($50mln to $300mln)": "micro",
+            # Nano (<$50mln) deliberately skipped: practical liquidity floor
+            # for the fade universe (Marios has no cap floor in principle,
+            # but nano names are mostly unborrowable/illiquid at our size).
         },
     },
-    "Price": {"prefix": "sh_price", "option": {"Over $20": "o20"}},
+    "Price": {"prefix": "sh_price", "option": {"Over $20": "o20", "Over $5": "o5"}},
     "Average Volume": {"prefix": "sh_avgvol", "option": {"Over 500K": "o500"}},
     "Country": {"prefix": "geo", "option": {"USA": "usa"}},
     "Relative Volume": {"prefix": "sh_relvol", "option": {"Over 3": "o3"}},
