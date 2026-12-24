@@ -1,13 +1,13 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T10:25:35.131110+00:00",
+  "updated_at": "2026-12-24T14:14:48.042725+00:00",
   "stocks": [
     {
       "ticker": "MRNA",
       "tightness": 4.8,
       "rating": "Medium",
       "close": 252.12,
-      "avg_rank": 0.9533
+      "avg_rank": 0.9532
     },
     {
       "ticker": "RBRK",
@@ -28,21 +28,21 @@
       "tightness": 1.6,
       "rating": "Wide",
       "close": 106.32,
-      "avg_rank": 0.9324
+      "avg_rank": 0.9323
     },
     {
       "ticker": "GKOS",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 279.45,
-      "avg_rank": 0.9404
+      "avg_rank": 0.9403
     },
     {
       "ticker": "LSCC",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 183.9,
-      "avg_rank": 0.9304
+      "avg_rank": 0.9302
     },
     {
       "ticker": "NTSK",
@@ -56,14 +56,14 @@
       "tightness": 1.0,
       "rating": "Wide",
       "close": 496.6,
-      "avg_rank": 0.961
+      "avg_rank": 0.9609
     },
     {
       "ticker": "RBLX",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 76.75,
-      "avg_rank": 0.9312
+      "avg_rank": 0.931
     },
     {
       "ticker": "S",
