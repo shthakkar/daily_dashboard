@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-24",
-  "updated_at": "2026-12-24T14:14:46.814754+00:00",
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T14:14:00.870276+00:00",
   "stocks": [
     {
-      "ticker": "BNAI",
+      "ticker": "BYND",
       "setup": "Fade Long",
       "direction": "long",
       "score": "4/6",
-      "close": 9.55,
-      "stretch": "-29.1%",
-      "rvol": "0.2x",
-      "roc3": "-30.4%",
+      "close": 6.37,
+      "stretch": "-11.2%",
+      "rvol": "0.3x",
+      "roc3": "-15.3%",
       "analyst_tape": {
         "status": "ok",
         "upgrades": 0,
@@ -25,9 +25,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 734.44,
-    "chg_3d_pct": 0.97,
-    "chg_5d_pct": 5.84,
-    "vs_sma20_pct": 2.09
+    "last_close": 740.23,
+    "chg_3d_pct": 1.2,
+    "chg_5d_pct": 3.27,
+    "vs_sma20_pct": 2.71
   }
 }
