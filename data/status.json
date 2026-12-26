@@ -1,6 +1,6 @@
 {
-  "status": "failed",
-  "run_at": "2026-12-25T21:13:20.911802+00:00",
-  "date": "2026-12-25",
-  "error": "403 Client Error for url: https://finviz.com/screener.ashx (cf-ray a6fad961ac12b248-PDX)"
+  "status": "ok",
+  "run_at": "2026-12-26T14:13:15.336925+00:00",
+  "date": "2026-12-26",
+  "error": null
 }
