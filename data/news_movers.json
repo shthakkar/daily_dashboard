@@ -1,77 +1,122 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T14:13:15.547097+00:00",
+  "updated_at": "2026-12-28T21:11:11.961209+00:00",
   "stocks": [
     {
-      "ticker": "RFL",
-      "price": "$0.86",
-      "change": "-3.06%",
-      "volume": "17.9M",
-      "avg_volume": "125.1K",
-      "rel_volume": "2863.2x",
+      "ticker": "NSPR",
+      "price": "$0.51",
+      "change": "+21.19%",
+      "volume": "63.3M",
+      "avg_volume": "326.5K",
+      "rel_volume": "194.0x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "NSPR",
-      "price": "$0.53",
-      "change": "+25.86%",
-      "volume": "31.5M",
-      "avg_volume": "326.5K",
-      "rel_volume": "1926.6x",
+      "ticker": "RFL",
+      "price": "$1.20",
+      "change": "+35.87%",
+      "volume": "22.8M",
+      "avg_volume": "125.1K",
+      "rel_volume": "182.1x",
       "high_dollar_volume": false
     },
     {
       "ticker": "AZIO",
-      "price": "$0.30",
-      "change": "-3.83%",
-      "volume": "20.0M",
+      "price": "$0.27",
+      "change": "-11.86%",
+      "volume": "28.6M",
       "avg_volume": "675.2K",
-      "rel_volume": "593.7x",
-      "high_dollar_volume": false
-    },
-    {
-      "ticker": "RIME",
-      "price": "$0.08",
-      "change": "-24.24%",
-      "volume": "51.8M",
-      "avg_volume": "2.6M",
-      "rel_volume": "395.8x",
+      "rel_volume": "42.4x",
       "high_dollar_volume": false
     },
     {
       "ticker": "EVRL",
-      "price": "$0.51",
-      "change": "+47.76%",
-      "volume": "93.7M",
+      "price": "$0.33",
+      "change": "-5.03%",
+      "volume": "167.2M",
       "avg_volume": "5.2M",
-      "rel_volume": "357.4x",
+      "rel_volume": "31.9x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "FFAI",
-      "price": "$0.06",
-      "change": "+0.36%",
-      "volume": "26.4M",
-      "avg_volume": "28.7M",
-      "rel_volume": "18.4x",
+      "ticker": "RIME",
+      "price": "$0.07",
+      "change": "-36.27%",
+      "volume": "76.2M",
+      "avg_volume": "2.6M",
+      "rel_volume": "29.1x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "GPRO",
+      "price": "$0.90",
+      "change": "+25.86%",
+      "volume": "283.5M",
+      "avg_volume": "12.2M",
+      "rel_volume": "23.2x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "ZEO",
+      "price": "$0.23",
+      "change": "+9.99%",
+      "volume": "13.4M",
+      "avg_volume": "1.2M",
+      "rel_volume": "10.7x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "CNDT",
+      "price": "$0.96",
+      "change": "+24.79%",
+      "volume": "13.2M",
+      "avg_volume": "1.5M",
+      "rel_volume": "8.6x",
       "high_dollar_volume": false
     },
     {
       "ticker": "USAR",
-      "price": "$6.57",
-      "change": "+7.78%",
-      "volume": "14.9M",
+      "price": "$6.89",
+      "change": "+13.13%",
+      "volume": "142.9M",
       "avg_volume": "21.4M",
-      "rel_volume": "13.9x",
+      "rel_volume": "6.7x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "ONCY",
+      "price": "$0.18",
+      "change": "-22.35%",
+      "volume": "6.9M",
+      "avg_volume": "1.4M",
+      "rel_volume": "4.8x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "AMOD",
-      "price": "$0.09",
-      "change": "-0.12%",
-      "volume": "27.5M",
-      "avg_volume": "48.3M",
-      "rel_volume": "11.4x",
+      "ticker": "MP",
+      "price": "$42.10",
+      "change": "+1.30%",
+      "volume": "30.7M",
+      "avg_volume": "7.7M",
+      "rel_volume": "4.0x",
+      "high_dollar_volume": true
+    },
+    {
+      "ticker": "XIFR",
+      "price": "$10.73",
+      "change": "-0.46%",
+      "volume": "8.7M",
+      "avg_volume": "2.4M",
+      "rel_volume": "3.6x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "DJT",
+      "price": "$1.88",
+      "change": "-9.18%",
+      "volume": "25.0M",
+      "avg_volume": "7.7M",
+      "rel_volume": "3.2x",
       "high_dollar_volume": false
     }
   ]
