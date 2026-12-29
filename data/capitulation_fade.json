@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "updated_at": "2026-12-28T21:11:10.134014+00:00",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T14:13:23.660231+00:00",
   "stocks": [
     {
       "ticker": "PLAY",
@@ -9,7 +9,7 @@
       "score": "4/6",
       "close": 10.03,
       "stretch": "+47.0%",
-      "rvol": "1.3x",
+      "rvol": "1.4x",
       "roc3": "+25.4%",
       "cap_tier": "small",
       "run_from_base_pct": 65.8,
@@ -27,7 +27,7 @@
         "tape_net": 0,
         "latest": []
       },
-      "corporate_flags": null
+      "corporate_flags": []
     },
     {
       "ticker": "BYND",
@@ -52,9 +52,9 @@
     }
   ],
   "spy_context": {
-    "last_close": 738.64,
+    "last_close": 738.58,
     "chg_3d_pct": 1.36,
-    "chg_5d_pct": 1.55,
-    "vs_sma20_pct": 2.4
+    "chg_5d_pct": 1.54,
+    "vs_sma20_pct": 2.39
   }
 }

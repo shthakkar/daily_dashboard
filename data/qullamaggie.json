@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-28",
-  "updated_at": "2026-12-28T21:11:11.964617+00:00",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T14:13:25.100836+00:00",
   "stocks": [
     {
       "ticker": "U",
       "tightness": 3.1,
       "rating": "Wide",
-      "close": 53.8,
-      "avg_rank": 0.9333
+      "close": 53.79,
+      "avg_rank": 0.9323
     },
     {
       "ticker": "HNGE",
       "tightness": 2.4,
       "rating": "Wide",
-      "close": 130.78,
-      "avg_rank": 0.9628
+      "close": 130.76,
+      "avg_rank": 0.9629
     },
     {
       "ticker": "BIIB",
       "tightness": 1.7,
       "rating": "Wide",
       "close": 303.62,
-      "avg_rank": 0.9365
+      "avg_rank": 0.9367
     },
     {
       "ticker": "BAH",
-      "tightness": 1.3,
+      "tightness": 1.4,
       "rating": "Wide",
-      "close": 107.96,
-      "avg_rank": 0.9312
+      "close": 107.92,
+      "avg_rank": 0.9306
     },
     {
       "ticker": "RBRK",
       "tightness": 1.3,
       "rating": "Wide",
-      "close": 143.78,
-      "avg_rank": 0.9628
+      "close": 143.73,
+      "avg_rank": 0.9625
     },
     {
       "ticker": "GKOS",
       "tightness": 1.2,
       "rating": "Wide",
-      "close": 278.34,
-      "avg_rank": 0.9353
+      "close": 278.36,
+      "avg_rank": 0.9347
     },
     {
       "ticker": "LSCC",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 180.11,
-      "avg_rank": 0.9591
+      "avg_rank": 0.9593
     },
     {
       "ticker": "NTSK",
@@ -63,14 +63,14 @@
       "tightness": 1.0,
       "rating": "Wide",
       "close": 500.11,
-      "avg_rank": 0.9604
+      "avg_rank": 0.9605
     },
     {
       "ticker": "RBLX",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 78.5,
-      "avg_rank": 0.9239
+      "close": 78.48,
+      "avg_rank": 0.9242
     },
     {
       "ticker": "S",
@@ -84,14 +84,14 @@
       "tightness": 1.0,
       "rating": "Wide",
       "close": 28.04,
-      "avg_rank": 0.968
+      "avg_rank": 0.9681
     },
     {
       "ticker": "ZS",
       "tightness": 1.0,
       "rating": "Wide",
       "close": 289.85,
-      "avg_rank": 0.9749
+      "avg_rank": 0.975
     }
   ]
 }
