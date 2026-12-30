@@ -1,15 +1,51 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T08:32:45.975504+00:00",
+  "updated_at": "2026-12-30T14:09:17.000878+00:00",
   "stocks": [
     {
-      "ticker": "USAR",
-      "price": "$7.24",
-      "change": "+5.00%",
-      "volume": "151.2M",
-      "avg_volume": "23.7M",
-      "rel_volume": "6.4x",
-      "high_dollar_volume": true
+      "ticker": "DFLI",
+      "price": "$1.84",
+      "change": "+26.03%",
+      "volume": "10.8M",
+      "avg_volume": "55.6K",
+      "rel_volume": "3896.4x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "OBAI",
+      "price": "$0.12",
+      "change": "-17.81%",
+      "volume": "53.3M",
+      "avg_volume": "1.1M",
+      "rel_volume": "930.3x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "CYCU",
+      "price": "$0.78",
+      "change": "-13.89%",
+      "volume": "12.3M",
+      "avg_volume": "963.1K",
+      "rel_volume": "255.0x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "MEDS",
+      "price": "$0.47",
+      "change": "-5.74%",
+      "volume": "10.2M",
+      "avg_volume": "5.8M",
+      "rel_volume": "35.2x",
+      "high_dollar_volume": false
+    },
+    {
+      "ticker": "GPUS",
+      "price": "$0.12",
+      "change": "+1.61%",
+      "volume": "11.6M",
+      "avg_volume": "29.6M",
+      "rel_volume": "7.8x",
+      "high_dollar_volume": false
     }
   ]
 }
