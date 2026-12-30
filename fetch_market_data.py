@@ -1,5 +1,7 @@
 import json
 import sys
+import threading
+import time
 from datetime import date
 from pathlib import Path
 
@@ -63,6 +65,40 @@ def write_status(status: str, error: str | None = None) -> None:
     )
 
 
+def _start_section(name: str, fn, outcomes: dict) -> threading.Thread:
+    """Run an independent section's fetch+compute in a daemon thread.
+
+    Martin Luk and News Movers don't depend on the universe download, so
+    they run alongside it (I/O-bound; Finviz load stays ~one paced stream
+    at a time since they overlap the Yahoo download, not the universe
+    Finviz fetch). The outcome -- (result, error, elapsed_seconds) -- is
+    stored in `outcomes[name]`; the main thread annotates and writes, so
+    failure isolation and file writes stay exactly as before. Daemon so a
+    fatal universe failure can still exit immediately.
+    """
+
+    def target() -> None:
+        start = time.monotonic()
+        try:
+            outcomes[name] = (fn(), None, time.monotonic() - start)
+        except Exception as e:  # surfaced by _section_result in main thread
+            outcomes[name] = (None, e, time.monotonic() - start)
+
+    thread = threading.Thread(target=target, name=name, daemon=True)
+    thread.start()
+    return thread
+
+
+def _section_result(name: str, thread: threading.Thread, outcomes: dict) -> dict:
+    """Join a section thread, log its elapsed time, re-raise its error."""
+    thread.join()
+    result, error, elapsed = outcomes[name]
+    print(f"Timing: {name} {elapsed:.1f}s")
+    if error is not None:
+        raise error
+    return result
+
+
 def get_spy_ema_signal(spy: pd.DataFrame) -> dict:
     close = spy["close"]
     if pd.isna(close.iloc[-1]):
@@ -95,6 +131,7 @@ def get_vix_data(vix: pd.DataFrame) -> dict:
 
 
 def main() -> None:
+    run_start = time.monotonic()
     # --- Single batched yfinance call: fade universe + SPY + VIX ---
     # Combined into one request so the run stays under Yahoo's rate limit
     # instead of issuing separate SPY/VIX/universe calls. The capitulation
@@ -127,13 +164,22 @@ def main() -> None:
         "Average Volume": "Over 500K",
         "Country": "USA",
     }
+    # Independent sections run in threads alongside the Yahoo download
+    # below (started once the universe Finviz fetch is done, so Finviz
+    # sees ~one paced stream at a time). Joined where their results are
+    # annotated and written.
+    section_outcomes: dict = {}
+    section_threads: dict = {}
     try:
+        phase_start = time.monotonic()
         tier_lists = {
             "large": helpers.get_finviz_tickers(_LARGE_CAP_FILTERS),
             "mid": helpers.get_finviz_tickers(_MID_CAP_FILTERS),
             "small": helpers.get_finviz_tickers(_SMALL_CAP_FILTERS),
             "micro": helpers.get_finviz_tickers(_MICRO_CAP_FILTERS),
         }
+        print(f"Timing: universe Finviz fetch "
+              f"{time.monotonic() - phase_start:.1f}s")
         large_tickers = tier_lists["large"]
         cap_tiers: dict[str, str] = {}
         for tier, names in tier_lists.items():
@@ -142,9 +188,16 @@ def main() -> None:
         tickers = list(cap_tiers)
         print("Fade universe by tier: " + ", ".join(
             f"{tier}={len(names)}" for tier, names in tier_lists.items()))
+        section_threads["martin_luk"] = _start_section(
+            "martin_luk", martin_luk.run, section_outcomes)
+        section_threads["news_movers"] = _start_section(
+            "news_movers", news_movers.run, section_outcomes)
+        phase_start = time.monotonic()
         price_data, extras, ohlcv = helpers.download_prices(
             tickers, extra_tickers=["SPY", "^VIX"], include_ohlcv=True
         )
+        print(f"Timing: universe Yahoo download "
+              f"{time.monotonic() - phase_start:.1f}s")
         large_cols = [t for t in large_tickers if t in price_data.columns]
         price_large = price_data[large_cols]
         momentum = helpers.compute_momentum(price_large)
@@ -223,9 +276,11 @@ def main() -> None:
         print(f"Skipping capitulation fade: {e}")
 
     # --- Martin Luk Leading/Mediocre (independent — own Finviz candidate
-    # fetch + Yahoo download for survivors, like News Movers) ---
+    # fetch + Yahoo download for survivors, like News Movers; ran in a
+    # thread alongside the universe download) ---
     try:
-        result = martin_luk.run()
+        result = _section_result(
+            "martin_luk", section_threads["martin_luk"], section_outcomes)
         n_earn = helpers.annotate_earnings(result, earnings)
         write_json(result, "data/martin_luk.json")
         n_lead = sum(1 for s in result["stocks"] if s["bucket"] == "leading")
@@ -235,9 +290,11 @@ def main() -> None:
     except Exception as e:
         print(f"Skipping Martin Luk: {e}")
 
-    # --- News Movers (independent — Finviz Custom screener only, no yfinance) ---
+    # --- News Movers (independent — Finviz Custom screener only, no
+    # yfinance; ran in a thread alongside the universe download) ---
     try:
-        result = news_movers.run()
+        result = _section_result(
+            "news_movers", section_threads["news_movers"], section_outcomes)
         n_earn = helpers.annotate_earnings(result, earnings)
         write_json(result, "data/news_movers.json")
         print(f"News movers: {len(result['stocks'])} stocks ({n_earn} earnings-flagged)")
@@ -263,6 +320,7 @@ def main() -> None:
         print(f"Skipping relative strength: {e}")
 
     write_status("ok")
+    print(f"Timing: total {time.monotonic() - run_start:.1f}s")
 
 
 if __name__ == "__main__":

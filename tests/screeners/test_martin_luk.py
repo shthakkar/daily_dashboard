@@ -122,3 +122,12 @@ def test_screen_sorted_by_change_descending_and_rs():
     )
     assert [r["ticker"] for r in rows] == ["BIG", "SMALL"]
     assert rows[0]["rs_1m"].startswith("+")
+
+
+def test_filters_include_volatility_prefilter():
+    # Finviz volatility-week > 3% pre-filter (Sakshar approved Dec 29,
+    # 2026) cuts candidates ~750 -> ~270; exact ATR(5) > 3.5% still
+    # applies locally in _screen.
+    from screeners.martin_luk import _FILTERS
+
+    assert "ta_volatility_wo3" in _FILTERS

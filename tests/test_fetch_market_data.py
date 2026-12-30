@@ -128,3 +128,42 @@ def test_get_vix_data_succeeds_with_valid_data():
     vix = _make_spy_df()
     result = get_vix_data(vix)
     assert result["vix"] == result["vix"]  # not NaN
+
+
+# --- _start_section / _section_result (parallel independent sections) ---
+
+def test_section_result_returns_value():
+    from fetch_market_data import _section_result, _start_section
+
+    outcomes = {}
+    thread = _start_section("demo", lambda: {"stocks": [1, 2]}, outcomes)
+    assert _section_result("demo", thread, outcomes) == {"stocks": [1, 2]}
+
+
+def test_section_result_reraises_error():
+    from fetch_market_data import _section_result, _start_section
+
+    def boom():
+        raise RuntimeError("finviz down")
+
+    outcomes = {}
+    thread = _start_section("demo", boom, outcomes)
+    with pytest.raises(RuntimeError, match="finviz down"):
+        _section_result("demo", thread, outcomes)
+
+
+def test_sections_run_concurrently():
+    import time
+
+    from fetch_market_data import _section_result, _start_section
+
+    outcomes = {}
+    start = time.monotonic()
+    threads = [
+        _start_section(name, lambda: time.sleep(0.4) or {"ok": True}, outcomes)
+        for name in ("a", "b")
+    ]
+    for name, thread in zip(("a", "b"), threads):
+        assert _section_result(name, thread, outcomes) == {"ok": True}
+    # Sequential would take >= 0.8s; overlapped should finish well under.
+    assert time.monotonic() - start < 0.7

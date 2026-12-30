@@ -18,13 +18,18 @@ requires price above the 50 EMA, and Luk's lagging list is built by
 tracking former leaders breaking down over time, not from one scan.
 
 Candidate fetch: a Finviz server-side pre-filter (cap > $50M, USA, avg
-volume > 500K, price above SMA20 + SMA50) narrows ~2,100 names to ~750;
-the exact > $100M cap and > $50M dollar-volume filters then apply
-locally, and Yahoo OHLCV is downloaded only for survivors. The SMA
-pre-filter approximates the EMA filters -- a name above its EMA50 but
-below its SMA50 would be missed, which is rare. Pacing is 2s/page: a
-107-page burst at 1s/page tripped a Cloudflare 403 from the VM on
-Dec 29, 2026, while 38 pages at 2s/page went through clean.
+volume > 500K, price above SMA20 + SMA50, volatility week > 3%) narrows
+~2,100 names to ~270; the exact > $100M cap and > $50M dollar-volume
+filters then apply locally, and Yahoo OHLCV is downloaded only for
+survivors. The SMA pre-filter approximates the EMA filters -- a name
+above its EMA50 but below its SMA50 would be missed, which is rare. The
+volatility pre-filter (added Dec 29, 2026 at Sakshar's approval to cut
+run time) approximates the ATR(5) > 3.5% filter with Finviz's own
+volatility-week measure at a looser 3% threshold -- a borderline name
+whose Finviz volatility reads <= 3% while its ATR(5) exceeds 3.5% would
+be missed. Pacing is 2s/page: a 107-page burst at 1s/page tripped a
+Cloudflare 403 from the VM on Dec 29, 2026, while 38 pages at 2s/page
+went through clean.
 """
 import re
 import time
@@ -42,7 +47,8 @@ from screeners.helpers import (
 )
 from screeners.news_movers import _fmt_pct, _fmt_price, _parse_number
 
-_FILTERS = "cap_microover,geo_usa,sh_avgvol_o500,ta_sma50_pa,ta_sma20_pa"
+_FILTERS = ("cap_microover,geo_usa,sh_avgvol_o500,ta_sma50_pa,ta_sma20_pa,"
+            "ta_volatility_wo3")
 _COLUMNS_PARAM = "0,1,6,65,66,67"  # row, ticker, marketCap, price, change, volume
 _PAGE_SIZE = 20
 _PAGE_DELAY_SECONDS = 2
