@@ -1,13 +1,13 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T14:13:11.399725+00:00",
+  "updated_at": "2026-12-30T21:12:18.901101+00:00",
   "spy_ema": "bullish",
-  "spy_10ema": 728.56,
-  "spy_20ema": 725.57,
-  "spy_last_close": 736.27,
+  "spy_10ema": 728.78,
+  "spy_20ema": 725.97,
+  "spy_last_close": 729.74,
   "spy_52w_high": 779.08,
-  "spy_pct_off_high": -5.49,
+  "spy_pct_off_high": -6.33,
   "spy_off_high_level": "mild-off",
-  "vix": 15.55,
+  "vix": 16.89,
   "vix_level": "normal"
 }
