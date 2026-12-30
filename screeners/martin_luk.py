@@ -49,7 +49,7 @@ from screeners.news_movers import _fmt_pct, _fmt_price, _parse_number
 
 _FILTERS = ("cap_microover,geo_usa,sh_avgvol_o500,ta_sma50_pa,ta_sma20_pa,"
             "ta_volatility_wo3")
-_COLUMNS_PARAM = "0,1,6,65,66,67"  # row, ticker, marketCap, price, change, volume
+_COLUMNS_PARAM = "0,1,6,65,66,67,63"  # row, ticker, marketCap, price, change, volume, averageVolume
 _PAGE_SIZE = 20
 _PAGE_DELAY_SECONDS = 2
 
@@ -102,6 +102,8 @@ def _parse_candidate_rows(html: str) -> list[dict]:
             row["Price"] = _parse_number(cell.get_text(strip=True))
         elif col == "volume":
             row["Volume"] = _parse_number(cell.get_text(strip=True))
+        elif col == "averageVolume":
+            row["AvgVolume"] = _parse_number(cell.get_text(strip=True))
     if row:
         records.append(row)
     text_idx = [i for i, r in enumerate(records) if r.pop("_from_text", False)]
@@ -138,14 +140,27 @@ def _fetch_candidates() -> list[dict]:
     return records
 
 
+def _dollar_volume(rec: dict) -> float:
+    """Typical daily dollar volume: price x average volume.
+
+    NOT price x current volume: the morning run is premarket, when
+    Finviz's volume column holds only premarket shares and every name
+    fails the $50M test (Dec 30, 2026: first morning run wrote an empty
+    section; afternoon verification runs had full-day volume and passed).
+    """
+    price = rec.get("Price") or 0
+    volume = rec.get("AvgVolume") or rec.get("Volume") or 0
+    return price * volume
+
+
 def _prefilter(records: list[dict]) -> dict[str, dict]:
     """Exact market-cap and dollar-volume filters on Finviz row data."""
     survivors = {}
     for rec in records:
-        cap, price, volume = rec.get("MarketCap"), rec.get("Price"), rec.get("Volume")
-        if not cap or not price or not volume:
+        cap, price = rec.get("MarketCap"), rec.get("Price")
+        if not cap or not price:
             continue
-        if cap > _MIN_MARKET_CAP and price * volume > _MIN_DOLLAR_VOLUME:
+        if cap > _MIN_MARKET_CAP and _dollar_volume(rec) > _MIN_DOLLAR_VOLUME:
             survivors[rec["Ticker"]] = rec
     return survivors
 
@@ -203,7 +218,7 @@ def _screen(ohlcv: dict, meta: dict[str, dict],
             "vs_ema21": _fmt_pct(vs_ema21),
             "near_ema": near_ema,
             "vol_1w": f"{vol_1w:.1f}%",
-            "dollar_volume": _fmt_dollar_volume(rec["Price"] * rec["Volume"]),
+            "dollar_volume": _fmt_dollar_volume(_dollar_volume(rec)),
             "rs_1m": _fmt_pct(rs_1m) if rs_1m is not None else None,
             "aligned": bool(ema9 > ema21 > ema50),
         })
@@ -218,6 +233,12 @@ def run() -> dict:
     meta = _prefilter(candidates)
     print(f"Martin Luk: {len(candidates)} candidates, "
           f"{len(meta)} after cap + dollar-volume")
+    if not meta:
+        # Zero survivors from hundreds of candidates means the Finviz
+        # data shape changed, not a quiet market. Raise so the caller
+        # keeps yesterday's section instead of writing an empty one.
+        raise RuntimeError(
+            f"Martin Luk prefilter kept 0 of {len(candidates)} candidates")
     universe, _extras, ohlcv = download_prices(
         list(meta) + ["SPY"], period="6mo", include_ohlcv=True
     )

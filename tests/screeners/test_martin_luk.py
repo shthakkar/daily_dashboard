@@ -26,7 +26,8 @@ def _uptrend(n=80, start=100.0, step=0.01):
     return closes
 
 
-_META = {"Price": 200.0, "Volume": 1_000_000.0, "MarketCap": 5e9}
+_META = {"Price": 200.0, "Volume": 1_000_000.0, "AvgVolume": 1_000_000.0,
+         "MarketCap": 5e9}
 
 
 def test_parse_candidate_rows():
@@ -37,6 +38,7 @@ def test_parse_candidate_rows():
     <div class="fv-table_cell" role="gridcell" data-column-id="price">250.10</div>
     <div class="fv-table_cell" role="gridcell" data-column-id="change">1.23%</div>
     <div class="fv-table_cell" role="gridcell" data-column-id="volume">40,000,000</div>
+    <div class="fv-table_cell" role="gridcell" data-column-id="averageVolume">55,000,000</div>
     <div class="fv-table_cell" role="gridcell" data-column-id="row">2</div>
     <div class="fv-table_cell" role="gridcell" data-column-id="ticker" data-ticker="XRX">XRX</div>
     <div class="fv-table_cell" role="gridcell" data-column-id="marketCap">210.00M</div>
@@ -49,16 +51,32 @@ def test_parse_candidate_rows():
     assert rows[0]["MarketCap"] == 3.50e12
     assert rows[1]["Price"] == 1.77
     assert rows[1]["Volume"] == 84_700_000
+    assert rows[0]["AvgVolume"] == 55_000_000
 
 
 def test_prefilter_cap_and_dollar_volume():
     records = [
-        {"Ticker": "KEEP", "MarketCap": 5e9, "Price": 100.0, "Volume": 1e6},
-        {"Ticker": "SMALLCAP", "MarketCap": 90e6, "Price": 100.0, "Volume": 1e6},
-        {"Ticker": "THIN", "MarketCap": 5e9, "Price": 10.0, "Volume": 1e6},  # $10M
-        {"Ticker": "NODATA", "MarketCap": None, "Price": 100.0, "Volume": 1e6},
+        {"Ticker": "KEEP", "MarketCap": 5e9, "Price": 100.0, "Volume": 1e6,
+         "AvgVolume": 1e6},
+        {"Ticker": "SMALLCAP", "MarketCap": 90e6, "Price": 100.0, "Volume": 1e6,
+         "AvgVolume": 1e6},
+        {"Ticker": "THIN", "MarketCap": 5e9, "Price": 10.0, "Volume": 1e6,
+         "AvgVolume": 1e6},  # $10M typical dollar volume
+        {"Ticker": "NODATA", "MarketCap": None, "Price": 100.0, "Volume": 1e6,
+         "AvgVolume": 1e6},
     ]
     assert list(_prefilter(records)) == ["KEEP"]
+
+
+def test_prefilter_premarket_volume_does_not_kill_liquid_names():
+    # Dec 30, 2026 morning run: premarket Finviz volume is near zero, so
+    # price x current volume failed every name and the section went
+    # empty. Dollar volume must use average volume (typical day).
+    records = [
+        {"Ticker": "LIQUID", "MarketCap": 5e9, "Price": 100.0,
+         "Volume": 2_000, "AvgVolume": 1e6},
+    ]
+    assert list(_prefilter(records)) == ["LIQUID"]
 
 
 def test_screen_leading_bucket():
