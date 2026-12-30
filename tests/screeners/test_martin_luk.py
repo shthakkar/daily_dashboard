@@ -131,3 +131,33 @@ def test_filters_include_volatility_prefilter():
     from screeners.martin_luk import _FILTERS
 
     assert "ta_volatility_wo3" in _FILTERS
+
+
+def test_screen_near_ema_flag_both():
+    # Flat base, small pop: close sits within 2% of both the 9 and 21 EMA.
+    closes = [100.0] * 79 + [101.0]
+    rows = _screen({"NEAR": _frame(closes, last_open=100.0)},
+                   {"NEAR": _META}, None)
+    assert len(rows) == 1
+    assert rows[0]["near_ema"] == ["9", "21"]
+    assert rows[0]["vs_ema9"].startswith("+0.")
+
+
+def test_screen_near_ema_flag_21_only():
+    # Uptrend then a pullback landing on the 21 EMA, well below the 9.
+    closes = _uptrend(79)
+    ema21_prev = float(pd.Series(closes).ewm(span=21, adjust=False).mean().iloc[-1])
+    final = ema21_prev * 1.005
+    closes.append(final)
+    rows = _screen({"PULL": _frame(closes, last_open=final / 1.01)},
+                   {"PULL": _META}, None)
+    assert len(rows) == 1
+    assert rows[0]["bucket"] == "mediocre"
+    assert rows[0]["near_ema"] == ["21"]
+
+
+def test_screen_near_ema_flag_none_when_extended():
+    closes = _uptrend()
+    closes[-1] = closes[-2] * 1.02
+    rows = _screen({"LEAD": _frame(closes)}, {"LEAD": _META}, None)
+    assert rows[0]["near_ema"] == []

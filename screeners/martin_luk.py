@@ -58,6 +58,10 @@ _MIN_DOLLAR_VOLUME = 50e6
 _MIN_VOL_1W_PCT = 3.5
 _MIN_ABS_CHG_OPEN_PCT = 0.5
 _MIN_BARS = 55  # EMA50 warmup + prior close for change %
+# Luk's entry is the first pullback into the rising 9/21 EMA; flag names
+# whose close sits within this distance of either EMA as in the pullback
+# zone (Sakshar's ask, Dec 30, 2026).
+_NEAR_EMA_PCT = 2.0
 
 
 def _fmt_dollar_volume(v: float) -> str:
@@ -183,6 +187,11 @@ def _screen(ohlcv: dict, meta: dict[str, dict],
         rs_1m = None
         if spy_1m is not None and len(close) > 22:
             rs_1m = (price / float(close.iloc[-22]) - 1) * 100 - spy_1m
+        vs_ema9 = (price / ema9 - 1) * 100
+        vs_ema21 = (price / ema21 - 1) * 100
+        near_ema = [label for label, dist in
+                    (("9", vs_ema9), ("21", vs_ema21))
+                    if abs(dist) <= _NEAR_EMA_PCT]
         rows.append({
             "ticker": ticker,
             "bucket": "leading" if price >= ema9 else "mediocre",
@@ -190,7 +199,9 @@ def _screen(ohlcv: dict, meta: dict[str, dict],
             "change": _fmt_pct(change_pct),
             "_change_pct": change_pct,  # sort key, stripped before return
             "chg_open": _fmt_pct(chg_open),
-            "vs_ema21": _fmt_pct((price / ema21 - 1) * 100),
+            "vs_ema9": _fmt_pct(vs_ema9),
+            "vs_ema21": _fmt_pct(vs_ema21),
+            "near_ema": near_ema,
             "vol_1w": f"{vol_1w:.1f}%",
             "dollar_volume": _fmt_dollar_volume(rec["Price"] * rec["Volume"]),
             "rs_1m": _fmt_pct(rs_1m) if rs_1m is not None else None,

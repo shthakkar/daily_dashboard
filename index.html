@@ -183,8 +183,9 @@
     .para-grid   { grid-template-columns: 90px 1fr 1fr; }
     .movers-grid { grid-template-columns: 90px repeat(5, minmax(60px, 1fr)) 95px; min-width: 615px; }
     .capit-grid   { grid-template-columns: 80px repeat(6, minmax(62px, 1fr)) minmax(120px, 1.4fr) 95px; min-width: 775px; }
-    .luk-grid     { grid-template-columns: 80px repeat(7, minmax(62px, 1fr)) 95px; min-width: 745px; }
+    .luk-grid     { grid-template-columns: 80px repeat(8, minmax(62px, 1fr)) 95px; min-width: 810px; }
     .s-cell      { font-size: 0.8rem; color: #888; white-space: nowrap; }
+    .s-cell.near { color: #2dd4bf; font-weight: 700; }
     .s-cell.dim  { color: #555; }
     .s-cell.earn { color: #eab308; font-weight: 600; }
     .scanner-na  { font-size: 0.8rem; color: #333; display: block; padding: 1rem 1.5rem; }
@@ -228,6 +229,7 @@
     <div class="scanner-section">
       <div class="scanner-title">Martin Luk — Leading / Mediocre</div>
       <div class="section-timestamp" id="luk-timestamp"></div>
+      <div class="section-timestamp" style="text-transform: none; letter-spacing: normal;">★ EMAs stacked 9&gt;21&gt;50 · <span style="color: #2dd4bf; font-weight: 700;">teal</span> = within 2% of 9/21 EMA (pullback zone)</div>
       <div class="scanner-band-title">Leading</div>
       <div class="scanner-table" id="luk-leading-rows">
         <span class="scanner-na">Loading...</span>
@@ -443,7 +445,8 @@
     // Martin Luk buckets: Leading (respecting the 9 EMA) vs Mediocre
     // (slipped below it). One JSON, split client-side by bucket; each
     // table keeps the screener's change-%-descending order. A star on
-    // RS 1M marks 9 > 21 > 50 EMA alignment.
+    // RS 1M marks 9 > 21 > 50 EMA alignment; a teal vs-EMA cell marks
+    // price within 2% of that EMA (Luk's pullback entry zone).
     function renderLukTable(containerId, stocks) {
       var container = document.getElementById(containerId);
       container.innerHTML = '';
@@ -453,7 +456,7 @@
       }
       var head = document.createElement('div');
       head.className = 's-head luk-grid';
-      ['Ticker', 'Price', 'Change', 'Chg Open', 'vs EMA21', 'Vol 1W', '$Vol', 'RS 1M', 'Earnings'].forEach(function(h) {
+      ['Ticker', 'Price', 'Change', 'Chg Open', 'vs EMA9', 'vs EMA21', 'Vol 1W', '$Vol', 'RS 1M', 'Earnings'].forEach(function(h) {
         var c = document.createElement('span'); c.textContent = h; head.appendChild(c);
       });
       container.appendChild(head);
@@ -463,9 +466,17 @@
         var c1 = document.createElement('div');
         c1.appendChild(makeTicker(s.ticker, s.bucket === 'leading' ? 'long' : 'mediocre'));
         row.appendChild(c1);
-        [s.price, s.change, s.chg_open, s.vs_ema21, s.vol_1w, s.dollar_volume,
-         (s.aligned ? '★ ' : '') + (s.rs_1m == null ? '—' : s.rs_1m)].forEach(function(v) {
-          var c = document.createElement('span'); c.className = 's-cell'; c.textContent = safe(v); row.appendChild(c);
+        var near = s.near_ema || [];
+        [[s.price], [s.change], [s.chg_open],
+         [s.vs_ema9 || '—', near.indexOf('9') >= 0],
+         [s.vs_ema21, near.indexOf('21') >= 0],
+         [s.vol_1w], [s.dollar_volume],
+         [(s.aligned ? '★ ' : '') + (s.rs_1m == null ? '—' : s.rs_1m)]
+        ].forEach(function(pair) {
+          var c = document.createElement('span');
+          c.className = 's-cell' + (pair[1] ? ' near' : '');
+          c.textContent = safe(pair[0]);
+          row.appendChild(c);
         });
         row.appendChild(earnCell(s));
         container.appendChild(row);
