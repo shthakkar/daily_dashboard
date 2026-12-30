@@ -5,7 +5,14 @@ from pathlib import Path
 
 import pandas as pd
 
-from screeners import capitulation_fade, helpers, news_movers, qullamaggie, relative_strength
+from screeners import (
+    capitulation_fade,
+    helpers,
+    martin_luk,
+    news_movers,
+    qullamaggie,
+    relative_strength,
+)
 
 
 def classify_ema_signal(ema10: float, ema20: float) -> str:
@@ -214,6 +221,19 @@ def main() -> None:
         print(f"Capitulation fade: {len(result['stocks'])} candidates ({n_earn} earnings-flagged)")
     except Exception as e:
         print(f"Skipping capitulation fade: {e}")
+
+    # --- Martin Luk Leading/Mediocre (independent — own Finviz candidate
+    # fetch + Yahoo download for survivors, like News Movers) ---
+    try:
+        result = martin_luk.run()
+        n_earn = helpers.annotate_earnings(result, earnings)
+        write_json(result, "data/martin_luk.json")
+        n_lead = sum(1 for s in result["stocks"] if s["bucket"] == "leading")
+        print(f"Martin Luk: {n_lead} leading, "
+              f"{len(result['stocks']) - n_lead} mediocre "
+              f"({n_earn} earnings-flagged)")
+    except Exception as e:
+        print(f"Skipping Martin Luk: {e}")
 
     # --- News Movers (independent — Finviz Custom screener only, no yfinance) ---
     try:

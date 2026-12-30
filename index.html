@@ -108,6 +108,7 @@
     .ticker:hover { opacity: 0.75; }
     .ticker.long  { background: #0d2e1a; color: #22c55e; border: 1px solid #22c55e33; }
     .ticker.short { background: #2e0d0d; color: #ef4444; border: 1px solid #ef444433; }
+    .ticker.mediocre { background: #2e230d; color: #eab308; border: 1px solid #eab30833; }
     #chart-popup {
       display: none;
       position: fixed;
@@ -182,6 +183,7 @@
     .para-grid   { grid-template-columns: 90px 1fr 1fr; }
     .movers-grid { grid-template-columns: 90px repeat(5, minmax(60px, 1fr)) 95px; min-width: 615px; }
     .capit-grid   { grid-template-columns: 80px repeat(6, minmax(62px, 1fr)) minmax(120px, 1.4fr) 95px; min-width: 775px; }
+    .luk-grid     { grid-template-columns: 80px repeat(7, minmax(62px, 1fr)) 95px; min-width: 745px; }
     .s-cell      { font-size: 0.8rem; color: #888; white-space: nowrap; }
     .s-cell.dim  { color: #555; }
     .s-cell.earn { color: #eab308; font-weight: 600; }
@@ -219,6 +221,19 @@
       <div class="scanner-title">Capitulation Fade</div>
       <div class="section-timestamp" id="capit-timestamp"></div>
       <div class="scanner-table" id="capit-rows">
+        <span class="scanner-na">Loading...</span>
+      </div>
+    </div>
+
+    <div class="scanner-section">
+      <div class="scanner-title">Martin Luk — Leading / Mediocre</div>
+      <div class="section-timestamp" id="luk-timestamp"></div>
+      <div class="scanner-band-title">Leading</div>
+      <div class="scanner-table" id="luk-leading-rows">
+        <span class="scanner-na">Loading...</span>
+      </div>
+      <div class="scanner-band-title" style="margin-top: 1rem;">Mediocre</div>
+      <div class="scanner-table" id="luk-mediocre-rows">
         <span class="scanner-na">Loading...</span>
       </div>
     </div>
@@ -423,6 +438,54 @@
       })
       .catch(function() {
         document.getElementById('capit-rows').innerHTML = '<span class="scanner-na">Data unavailable</span>';
+      });
+
+    // Martin Luk buckets: Leading (respecting the 9 EMA) vs Mediocre
+    // (slipped below it). One JSON, split client-side by bucket; each
+    // table keeps the screener's change-%-descending order. A star on
+    // RS 1M marks 9 > 21 > 50 EMA alignment.
+    function renderLukTable(containerId, stocks) {
+      var container = document.getElementById(containerId);
+      container.innerHTML = '';
+      if (!stocks.length) {
+        container.innerHTML = '<span class="scanner-na">No results</span>';
+        return;
+      }
+      var head = document.createElement('div');
+      head.className = 's-head luk-grid';
+      ['Ticker', 'Price', 'Change', 'Chg Open', 'vs EMA21', 'Vol 1W', '$Vol', 'RS 1M', 'Earnings'].forEach(function(h) {
+        var c = document.createElement('span'); c.textContent = h; head.appendChild(c);
+      });
+      container.appendChild(head);
+      stocks.forEach(function(s) {
+        var row = document.createElement('div');
+        row.className = 's-row luk-grid';
+        var c1 = document.createElement('div');
+        c1.appendChild(makeTicker(s.ticker, s.bucket === 'leading' ? 'long' : 'mediocre'));
+        row.appendChild(c1);
+        [s.price, s.change, s.chg_open, s.vs_ema21, s.vol_1w, s.dollar_volume,
+         (s.aligned ? '★ ' : '') + (s.rs_1m == null ? '—' : s.rs_1m)].forEach(function(v) {
+          var c = document.createElement('span'); c.className = 's-cell'; c.textContent = safe(v); row.appendChild(c);
+        });
+        row.appendChild(earnCell(s));
+        container.appendChild(row);
+      });
+    }
+
+    freshFetch('data/martin_luk.json')
+      .then(function(r) { return r.json(); })
+      .then(function(d) {
+        var ts = timestampOf(d);
+        if (ts) {
+          document.getElementById('luk-timestamp').textContent = 'Updated: ' + formatPSTTimestamp(ts);
+        }
+        renderLukTable('luk-leading-rows', d.stocks.filter(function(s) { return s.bucket === 'leading'; }));
+        renderLukTable('luk-mediocre-rows', d.stocks.filter(function(s) { return s.bucket === 'mediocre'; }));
+        attachScannerPopups();
+      })
+      .catch(function() {
+        document.getElementById('luk-leading-rows').innerHTML = '<span class="scanner-na">Data unavailable</span>';
+        document.getElementById('luk-mediocre-rows').innerHTML = '<span class="scanner-na">Data unavailable</span>';
       });
 
     freshFetch('data/qullamaggie.json')
