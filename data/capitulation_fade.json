@@ -1,11 +1,60 @@
 {
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29T21:12:05.938110+00:00",
-  "stocks": [],
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T02:37:01.026510+00:00",
+  "stocks": [
+    {
+      "ticker": "PLAY",
+      "setup": "Fade Short",
+      "direction": "short",
+      "score": "4/6",
+      "close": 10.03,
+      "stretch": "+47.0%",
+      "rvol": "1.4x",
+      "roc3": "+25.4%",
+      "cap_tier": "small",
+      "run_from_base_pct": 65.8,
+      "marios_bar_pct": 200,
+      "big_days_4": 0,
+      "vol_1y_max": false,
+      "marios_qualified": false,
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": null
+    },
+    {
+      "ticker": "BYND",
+      "setup": "Fade Long",
+      "direction": "long",
+      "score": "4/6",
+      "close": 6.0,
+      "stretch": "-17.1%",
+      "rvol": "0.4x",
+      "roc3": "-12.7%",
+      "analyst_tape": {
+        "status": "ok",
+        "upgrades": 0,
+        "downgrades": 0,
+        "raises": 0,
+        "lowers": 0,
+        "net": 0,
+        "tape_net": 0,
+        "latest": []
+      },
+      "corporate_flags": []
+    }
+  ],
   "spy_context": {
-    "last_close": 736.23,
-    "chg_3d_pct": 0.24,
-    "chg_5d_pct": 0.65,
-    "vs_sma20_pct": 2.03
+    "last_close": 738.58,
+    "chg_3d_pct": 1.36,
+    "chg_5d_pct": 1.54,
+    "vs_sma20_pct": 2.39
   }
 }
