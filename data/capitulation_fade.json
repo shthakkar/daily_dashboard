@@ -1,39 +1,11 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T14:13:27.437818+00:00",
-  "stocks": [
-    {
-      "ticker": "AVPT",
-      "setup": "Fade Short",
-      "direction": "short",
-      "score": "4/6",
-      "close": 22.04,
-      "stretch": "+17.8%",
-      "rvol": "3.1x",
-      "roc3": "+16.0%",
-      "cap_tier": "mid",
-      "run_from_base_pct": 27.0,
-      "marios_bar_pct": 100,
-      "big_days_4": 1,
-      "vol_1y_max": false,
-      "marios_qualified": false,
-      "analyst_tape": {
-        "status": "ok",
-        "upgrades": 0,
-        "downgrades": 0,
-        "raises": 0,
-        "lowers": 0,
-        "net": 0,
-        "tape_net": 0,
-        "latest": []
-      },
-      "corporate_flags": []
-    }
-  ],
+  "updated_at": "2026-12-31T21:11:32.058507+00:00",
+  "stocks": [],
   "spy_context": {
-    "last_close": 729.61,
-    "chg_3d_pct": -1.43,
-    "chg_5d_pct": 0.12,
-    "vs_sma20_pct": 1.16
+    "last_close": 723.37,
+    "chg_3d_pct": -2.06,
+    "chg_5d_pct": -1.51,
+    "vs_sma20_pct": 0.38
   }
 }
