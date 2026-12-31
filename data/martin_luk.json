@@ -1,20 +1,34 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30T21:08:18.554852+00:00",
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T14:09:46.436937+00:00",
   "session_date": "2026-12-30",
   "stocks": [
     {
+      "ticker": "AVPT",
+      "bucket": "leading",
+      "price": "$22.04",
+      "change": "+13.49%",
+      "chg_open": "+10.14%",
+      "vs_ema9": "+12.73%",
+      "vs_ema21": "+17.56%",
+      "near_ema": [],
+      "vol_1w": "4.3%",
+      "dollar_volume": "$65M",
+      "rs_1m": "+24.86%",
+      "aligned": true
+    },
+    {
       "ticker": "RBRK",
       "bucket": "leading",
-      "price": "$164.60",
-      "change": "+10.16%",
-      "chg_open": "+7.58%",
-      "vs_ema9": "+15.87%",
-      "vs_ema21": "+26.97%",
+      "price": "$164.62",
+      "change": "+10.17%",
+      "chg_open": "+7.59%",
+      "vs_ema9": "+15.88%",
+      "vs_ema21": "+26.98%",
       "near_ema": [],
       "vol_1w": "4.6%",
-      "dollar_volume": "$588M",
-      "rs_1m": "+41.11%",
+      "dollar_volume": "$627M",
+      "rs_1m": "+41.15%",
       "aligned": true
     },
     {
@@ -27,22 +41,22 @@
       "vs_ema21": "+23.31%",
       "near_ema": [],
       "vol_1w": "4.6%",
-      "dollar_volume": "$386M",
-      "rs_1m": "+56.81%",
+      "dollar_volume": "$392M",
+      "rs_1m": "+56.83%",
       "aligned": true
     },
     {
       "ticker": "S",
       "bucket": "leading",
-      "price": "$39.43",
-      "change": "+7.79%",
-      "chg_open": "+4.67%",
-      "vs_ema9": "+12.01%",
-      "vs_ema21": "+21.43%",
+      "price": "$39.41",
+      "change": "+7.74%",
+      "chg_open": "+4.62%",
+      "vs_ema9": "+11.97%",
+      "vs_ema21": "+21.38%",
       "near_ema": [],
       "vol_1w": "4.6%",
-      "dollar_volume": "$474M",
-      "rs_1m": "+52.41%",
+      "dollar_volume": "$491M",
+      "rs_1m": "+52.35%",
       "aligned": true
     },
     {
@@ -50,41 +64,41 @@
       "bucket": "leading",
       "price": "$21.67",
       "change": "+6.70%",
-      "chg_open": "+3.29%",
+      "chg_open": "+3.39%",
       "vs_ema9": "+6.03%",
       "vs_ema21": "+9.83%",
       "near_ema": [],
       "vol_1w": "4.7%",
-      "dollar_volume": "$114M",
-      "rs_1m": "+22.40%",
+      "dollar_volume": "$118M",
+      "rs_1m": "+22.42%",
       "aligned": false
     },
     {
       "ticker": "WOLF",
       "bucket": "leading",
-      "price": "$27.54",
-      "change": "+6.29%",
-      "chg_open": "+5.03%",
-      "vs_ema9": "+4.73%",
-      "vs_ema21": "+12.08%",
+      "price": "$27.55",
+      "change": "+6.33%",
+      "chg_open": "+5.07%",
+      "vs_ema9": "+4.76%",
+      "vs_ema21": "+12.12%",
       "near_ema": [],
       "vol_1w": "5.1%",
-      "dollar_volume": "$100M",
-      "rs_1m": "+40.05%",
+      "dollar_volume": "$96M",
+      "rs_1m": "+40.12%",
       "aligned": true
     },
     {
       "ticker": "IONQ",
       "bucket": "leading",
-      "price": "$33.93",
-      "change": "+5.87%",
-      "chg_open": "+2.66%",
-      "vs_ema9": "+5.69%",
-      "vs_ema21": "+8.63%",
+      "price": "$33.92",
+      "change": "+5.83%",
+      "chg_open": "+2.63%",
+      "vs_ema9": "+5.67%",
+      "vs_ema21": "+8.60%",
       "near_ema": [],
       "vol_1w": "7.9%",
-      "dollar_volume": "$901M",
-      "rs_1m": "+29.32%",
+      "dollar_volume": "$919M",
+      "rs_1m": "+29.30%",
       "aligned": false
     },
     {
@@ -97,8 +111,8 @@
       "vs_ema21": "+5.73%",
       "near_ema": [],
       "vol_1w": "4.1%",
-      "dollar_volume": "$227M",
-      "rs_1m": "+10.39%",
+      "dollar_volume": "$224M",
+      "rs_1m": "+10.41%",
       "aligned": true
     },
     {
@@ -112,7 +126,7 @@
       "near_ema": [],
       "vol_1w": "4.0%",
       "dollar_volume": "$1.0B",
-      "rs_1m": "+17.62%",
+      "rs_1m": "+17.63%",
       "aligned": true
     },
     {
@@ -125,8 +139,8 @@
       "vs_ema21": "+14.29%",
       "near_ema": [],
       "vol_1w": "4.1%",
-      "dollar_volume": "$217M",
-      "rs_1m": "+27.50%",
+      "dollar_volume": "$216M",
+      "rs_1m": "+27.52%",
       "aligned": true
     },
     {
@@ -134,27 +148,27 @@
       "bucket": "leading",
       "price": "$29.48",
       "change": "+4.46%",
-      "chg_open": "+1.73%",
+      "chg_open": "+1.66%",
       "vs_ema9": "+6.35%",
       "vs_ema21": "+12.79%",
       "near_ema": [],
       "vol_1w": "3.8%",
-      "dollar_volume": "$171M",
-      "rs_1m": "+23.40%",
+      "dollar_volume": "$173M",
+      "rs_1m": "+23.42%",
       "aligned": true
     },
     {
       "ticker": "ATEN",
       "bucket": "leading",
-      "price": "$49.15",
-      "change": "+3.93%",
-      "chg_open": "+1.97%",
-      "vs_ema9": "+8.16%",
-      "vs_ema21": "+18.86%",
+      "price": "$49.16",
+      "change": "+3.95%",
+      "chg_open": "+1.99%",
+      "vs_ema9": "+8.18%",
+      "vs_ema21": "+18.88%",
       "near_ema": [],
       "vol_1w": "3.6%",
       "dollar_volume": "$73M",
-      "rs_1m": "+47.49%",
+      "rs_1m": "+47.53%",
       "aligned": true
     },
     {
@@ -162,13 +176,13 @@
       "bucket": "leading",
       "price": "$256.69",
       "change": "+3.88%",
-      "chg_open": "+1.82%",
+      "chg_open": "+1.84%",
       "vs_ema9": "+6.26%",
       "vs_ema21": "+10.48%",
       "near_ema": [],
       "vol_1w": "3.8%",
-      "dollar_volume": "$208M",
-      "rs_1m": "+22.05%",
+      "dollar_volume": "$212M",
+      "rs_1m": "+22.06%",
       "aligned": true
     },
     {
@@ -176,43 +190,41 @@
       "bucket": "leading",
       "price": "$259.88",
       "change": "+3.54%",
-      "chg_open": "+3.12%",
+      "chg_open": "+3.01%",
       "vs_ema9": "+5.13%",
       "vs_ema21": "+7.48%",
       "near_ema": [],
       "vol_1w": "6.2%",
-      "dollar_volume": "$3.5B",
-      "rs_1m": "+6.70%",
+      "dollar_volume": "$3.4B",
+      "rs_1m": "+6.72%",
       "aligned": true
     },
     {
       "ticker": "P",
       "bucket": "leading",
-      "price": "$139.06",
-      "change": "+2.52%",
-      "chg_open": "+3.01%",
-      "vs_ema9": "+3.87%",
-      "vs_ema21": "+10.90%",
+      "price": "$139.17",
+      "change": "+2.60%",
+      "chg_open": "+3.09%",
+      "vs_ema9": "+3.94%",
+      "vs_ema21": "+10.97%",
       "near_ema": [],
       "vol_1w": "3.8%",
-      "dollar_volume": "$470M",
-      "rs_1m": "+31.11%",
+      "dollar_volume": "$465M",
+      "rs_1m": "+31.23%",
       "aligned": true
     },
     {
       "ticker": "SPHR",
       "bucket": "leading",
-      "price": "$141.50",
-      "change": "+1.87%",
-      "chg_open": "+1.24%",
-      "vs_ema9": "+1.96%",
-      "vs_ema21": "+3.07%",
-      "near_ema": [
-        "9"
-      ],
+      "price": "$141.64",
+      "change": "+1.97%",
+      "chg_open": "+1.34%",
+      "vs_ema9": "+2.04%",
+      "vs_ema21": "+3.16%",
+      "near_ema": [],
       "vol_1w": "3.6%",
       "dollar_volume": "$126M",
-      "rs_1m": "+2.60%",
+      "rs_1m": "+2.72%",
       "aligned": true
     },
     {
@@ -228,7 +240,7 @@
       ],
       "vol_1w": "8.6%",
       "dollar_volume": "$180M",
-      "rs_1m": "+61.25%",
+      "rs_1m": "+61.26%",
       "aligned": true
     },
     {
@@ -243,8 +255,8 @@
         "9"
       ],
       "vol_1w": "3.8%",
-      "dollar_volume": "$611M",
-      "rs_1m": "+18.28%",
+      "dollar_volume": "$605M",
+      "rs_1m": "+18.30%",
       "aligned": true
     },
     {
@@ -258,23 +270,7 @@
       "near_ema": [],
       "vol_1w": "4.4%",
       "dollar_volume": "$62M",
-      "rs_1m": "+4.42%",
-      "aligned": true
-    },
-    {
-      "ticker": "AVAV",
-      "bucket": "mediocre",
-      "price": "$128.67",
-      "change": "+0.34%",
-      "chg_open": "+1.43%",
-      "vs_ema9": "-2.17%",
-      "vs_ema21": "+1.52%",
-      "near_ema": [
-        "21"
-      ],
-      "vol_1w": "5.4%",
-      "dollar_volume": "$196M",
-      "rs_1m": "+28.45%",
+      "rs_1m": "+4.43%",
       "aligned": true
     },
     {
@@ -288,23 +284,7 @@
       "near_ema": [],
       "vol_1w": "4.5%",
       "dollar_volume": "$57M",
-      "rs_1m": "+13.97%",
-      "aligned": true
-    },
-    {
-      "ticker": "CECO",
-      "bucket": "leading",
-      "price": "$63.77",
-      "change": "-0.30%",
-      "chg_open": "-1.53%",
-      "vs_ema9": "+0.35%",
-      "vs_ema21": "+5.72%",
-      "near_ema": [
-        "9"
-      ],
-      "vol_1w": "3.7%",
-      "dollar_volume": "$71M",
-      "rs_1m": "+25.32%",
+      "rs_1m": "+13.98%",
       "aligned": true
     },
     {
@@ -319,24 +299,40 @@
         "9"
       ],
       "vol_1w": "4.5%",
-      "dollar_volume": "$611M",
-      "rs_1m": "+57.29%",
+      "dollar_volume": "$616M",
+      "rs_1m": "+57.31%",
       "aligned": true
     },
     {
       "ticker": "U",
       "bucket": "leading",
-      "price": "$53.18",
-      "change": "-0.71%",
-      "chg_open": "-0.73%",
-      "vs_ema9": "+1.56%",
-      "vs_ema21": "+3.79%",
+      "price": "$53.20",
+      "change": "-0.67%",
+      "chg_open": "-0.69%",
+      "vs_ema9": "+1.59%",
+      "vs_ema21": "+3.82%",
       "near_ema": [
         "9"
       ],
       "vol_1w": "3.8%",
-      "dollar_volume": "$574M",
-      "rs_1m": "+3.73%",
+      "dollar_volume": "$571M",
+      "rs_1m": "+3.79%",
+      "aligned": true
+    },
+    {
+      "ticker": "CECO",
+      "bucket": "mediocre",
+      "price": "$63.37",
+      "change": "-0.92%",
+      "chg_open": "-2.15%",
+      "vs_ema9": "-0.15%",
+      "vs_ema21": "+5.13%",
+      "near_ema": [
+        "9"
+      ],
+      "vol_1w": "3.7%",
+      "dollar_volume": "$70M",
+      "rs_1m": "+24.55%",
       "aligned": true
     },
     {
@@ -349,8 +345,8 @@
       "vs_ema21": "+12.74%",
       "near_ema": [],
       "vol_1w": "8.9%",
-      "dollar_volume": "$66M",
-      "rs_1m": "+27.66%",
+      "dollar_volume": "$68M",
+      "rs_1m": "+27.68%",
       "aligned": false
     },
     {
@@ -366,8 +362,8 @@
         "21"
       ],
       "vol_1w": "4.4%",
-      "dollar_volume": "$193M",
-      "rs_1m": "+6.11%",
+      "dollar_volume": "$189M",
+      "rs_1m": "+6.12%",
       "aligned": true
     },
     {
@@ -380,8 +376,8 @@
       "vs_ema21": "+7.18%",
       "near_ema": [],
       "vol_1w": "4.7%",
-      "dollar_volume": "$221M",
-      "rs_1m": "+23.70%",
+      "dollar_volume": "$217M",
+      "rs_1m": "+23.71%",
       "aligned": true
     },
     {
@@ -397,7 +393,7 @@
       ],
       "vol_1w": "3.8%",
       "dollar_volume": "$86M",
-      "rs_1m": "+16.02%",
+      "rs_1m": "+16.04%",
       "aligned": true
     },
     {
@@ -414,7 +410,7 @@
       ],
       "vol_1w": "3.6%",
       "dollar_volume": "$1.3B",
-      "rs_1m": "+6.96%",
+      "rs_1m": "+6.98%",
       "aligned": true
     },
     {
@@ -431,21 +427,21 @@
       ],
       "vol_1w": "3.5%",
       "dollar_volume": "$103M",
-      "rs_1m": "+5.38%",
+      "rs_1m": "+5.40%",
       "aligned": true
     },
     {
       "ticker": "MP",
       "bucket": "leading",
-      "price": "$42.03",
-      "change": "-1.74%",
-      "chg_open": "-0.88%",
-      "vs_ema9": "+4.94%",
-      "vs_ema21": "+9.15%",
+      "price": "$42.05",
+      "change": "-1.68%",
+      "chg_open": "-0.83%",
+      "vs_ema9": "+4.99%",
+      "vs_ema21": "+9.20%",
       "near_ema": [],
-      "vol_1w": "9.0%",
-      "dollar_volume": "$353M",
-      "rs_1m": "+13.26%",
+      "vol_1w": "9.1%",
+      "dollar_volume": "$360M",
+      "rs_1m": "+13.35%",
       "aligned": false
     },
     {
@@ -460,57 +456,41 @@
         "9"
       ],
       "vol_1w": "3.9%",
-      "dollar_volume": "$325M",
-      "rs_1m": "+12.69%",
+      "dollar_volume": "$321M",
+      "rs_1m": "+12.71%",
       "aligned": true
     },
     {
       "ticker": "AMC",
       "bucket": "leading",
-      "price": "$3.72",
-      "change": "-1.97%",
-      "chg_open": "-1.46%",
-      "vs_ema9": "+0.05%",
-      "vs_ema21": "+4.11%",
+      "price": "$3.73",
+      "change": "-1.84%",
+      "chg_open": "-1.32%",
+      "vs_ema9": "+0.16%",
+      "vs_ema21": "+4.24%",
       "near_ema": [
         "9"
       ],
       "vol_1w": "4.8%",
-      "dollar_volume": "$85M",
-      "rs_1m": "+21.84%",
+      "dollar_volume": "$84M",
+      "rs_1m": "+22.02%",
       "aligned": true
     },
     {
       "ticker": "KRMN",
       "bucket": "mediocre",
-      "price": "$36.28",
-      "change": "-2.01%",
-      "chg_open": "-2.46%",
-      "vs_ema9": "-2.11%",
-      "vs_ema21": "+0.41%",
+      "price": "$36.27",
+      "change": "-2.05%",
+      "chg_open": "-2.50%",
+      "vs_ema9": "-2.15%",
+      "vs_ema21": "+0.37%",
       "near_ema": [
         "21"
       ],
       "vol_1w": "4.8%",
       "dollar_volume": "$111M",
-      "rs_1m": "+11.96%",
+      "rs_1m": "+11.93%",
       "aligned": false
-    },
-    {
-      "ticker": "NOVT",
-      "bucket": "leading",
-      "price": "$140.98",
-      "change": "-2.04%",
-      "chg_open": "-2.21%",
-      "vs_ema9": "+1.39%",
-      "vs_ema21": "+5.88%",
-      "near_ema": [
-        "9"
-      ],
-      "vol_1w": "4.1%",
-      "dollar_volume": "$71M",
-      "rs_1m": "+20.13%",
-      "aligned": true
     },
     {
       "ticker": "SPCX",
@@ -525,7 +505,7 @@
       ],
       "vol_1w": "3.9%",
       "dollar_volume": "$15.9B",
-      "rs_1m": "+9.59%",
+      "rs_1m": "+9.61%",
       "aligned": true
     },
     {
@@ -541,8 +521,8 @@
         "21"
       ],
       "vol_1w": "3.5%",
-      "dollar_volume": "$60M",
-      "rs_1m": "+6.23%",
+      "dollar_volume": "$59M",
+      "rs_1m": "+6.25%",
       "aligned": true
     },
     {
@@ -550,45 +530,45 @@
       "bucket": "mediocre",
       "price": "$16.50",
       "change": "-2.54%",
-      "chg_open": "-2.54%",
+      "chg_open": "-3.28%",
       "vs_ema9": "-0.26%",
       "vs_ema21": "+9.58%",
       "near_ema": [
         "9"
       ],
-      "vol_1w": "5.5%",
-      "dollar_volume": "$147M",
-      "rs_1m": "+62.35%",
+      "vol_1w": "5.6%",
+      "dollar_volume": "$144M",
+      "rs_1m": "+62.37%",
       "aligned": true
     },
     {
       "ticker": "YOU",
       "bucket": "leading",
-      "price": "$58.22",
-      "change": "-2.59%",
-      "chg_open": "-1.98%",
-      "vs_ema9": "+3.02%",
-      "vs_ema21": "+5.23%",
+      "price": "$58.24",
+      "change": "-2.54%",
+      "chg_open": "-1.94%",
+      "vs_ema9": "+3.05%",
+      "vs_ema21": "+5.27%",
       "near_ema": [],
       "vol_1w": "7.0%",
-      "dollar_volume": "$100M",
-      "rs_1m": "+2.91%",
+      "dollar_volume": "$101M",
+      "rs_1m": "+2.98%",
       "aligned": true
     },
     {
       "ticker": "ANF",
       "bucket": "mediocre",
-      "price": "$184.32",
-      "change": "-2.71%",
-      "chg_open": "-2.52%",
-      "vs_ema9": "-0.53%",
-      "vs_ema21": "+2.19%",
+      "price": "$184.36",
+      "change": "-2.69%",
+      "chg_open": "-2.50%",
+      "vs_ema9": "-0.51%",
+      "vs_ema21": "+2.21%",
       "near_ema": [
         "9"
       ],
       "vol_1w": "4.3%",
-      "dollar_volume": "$230M",
-      "rs_1m": "-0.86%",
+      "dollar_volume": "$227M",
+      "rs_1m": "-0.82%",
       "aligned": true
     },
     {
@@ -603,24 +583,24 @@
         "9"
       ],
       "vol_1w": "5.0%",
-      "dollar_volume": "$61M",
-      "rs_1m": "+5.72%",
+      "dollar_volume": "$60M",
+      "rs_1m": "+5.74%",
       "aligned": true
     },
     {
       "ticker": "SEI",
       "bucket": "leading",
-      "price": "$70.93",
-      "change": "-2.90%",
-      "chg_open": "-2.84%",
-      "vs_ema9": "+0.94%",
-      "vs_ema21": "+4.04%",
+      "price": "$70.91",
+      "change": "-2.93%",
+      "chg_open": "-2.86%",
+      "vs_ema9": "+0.92%",
+      "vs_ema21": "+4.02%",
       "near_ema": [
         "9"
       ],
       "vol_1w": "4.0%",
-      "dollar_volume": "$184M",
-      "rs_1m": "+9.92%",
+      "dollar_volume": "$182M",
+      "rs_1m": "+9.91%",
       "aligned": true
     },
     {
@@ -633,25 +613,25 @@
       "vs_ema21": "+6.91%",
       "near_ema": [],
       "vol_1w": "5.1%",
-      "dollar_volume": "$80M",
-      "rs_1m": "+22.67%",
+      "dollar_volume": "$79M",
+      "rs_1m": "+22.68%",
       "aligned": false
     },
     {
       "ticker": "MANE",
       "bucket": "mediocre",
-      "price": "$144.13",
-      "change": "-3.16%",
-      "chg_open": "-2.87%",
-      "vs_ema9": "-1.81%",
-      "vs_ema21": "+1.35%",
+      "price": "$144.15",
+      "change": "-3.15%",
+      "chg_open": "-2.86%",
+      "vs_ema9": "-1.80%",
+      "vs_ema21": "+1.37%",
       "near_ema": [
         "9",
         "21"
       ],
       "vol_1w": "3.5%",
-      "dollar_volume": "$96M",
-      "rs_1m": "+9.95%",
+      "dollar_volume": "$97M",
+      "rs_1m": "+9.98%",
       "aligned": true
     },
     {
@@ -666,8 +646,8 @@
         "21"
       ],
       "vol_1w": "4.7%",
-      "dollar_volume": "$143M",
-      "rs_1m": "+5.83%",
+      "dollar_volume": "$142M",
+      "rs_1m": "+5.85%",
       "aligned": true
     },
     {
@@ -681,9 +661,9 @@
       "near_ema": [
         "9"
       ],
-      "vol_1w": "4.9%",
-      "dollar_volume": "$78M",
-      "rs_1m": "+23.11%",
+      "vol_1w": "5.0%",
+      "dollar_volume": "$77M",
+      "rs_1m": "+23.13%",
       "aligned": true
     },
     {
@@ -691,27 +671,27 @@
       "bucket": "leading",
       "price": "$10.44",
       "change": "-4.04%",
-      "chg_open": "-4.53%",
+      "chg_open": "-4.57%",
       "vs_ema9": "+3.31%",
       "vs_ema21": "+8.30%",
       "near_ema": [],
       "vol_1w": "8.1%",
-      "dollar_volume": "$76M",
-      "rs_1m": "+20.80%",
+      "dollar_volume": "$77M",
+      "rs_1m": "+20.82%",
       "aligned": false
     },
     {
       "ticker": "SKYD",
       "bucket": "mediocre",
-      "price": "$8.14",
-      "change": "-6.22%",
-      "chg_open": "-5.68%",
-      "vs_ema9": "-2.32%",
-      "vs_ema21": "+3.29%",
+      "price": "$8.13",
+      "change": "-6.34%",
+      "chg_open": "-5.79%",
+      "vs_ema9": "-2.42%",
+      "vs_ema21": "+3.18%",
       "near_ema": [],
       "vol_1w": "5.0%",
-      "dollar_volume": "$201M",
-      "rs_1m": "+25.29%",
+      "dollar_volume": "$200M",
+      "rs_1m": "+25.15%",
       "aligned": true
     },
     {
@@ -719,13 +699,13 @@
       "bucket": "mediocre",
       "price": "$13.30",
       "change": "-9.59%",
-      "chg_open": "-8.81%",
+      "chg_open": "-8.78%",
       "vs_ema9": "-6.68%",
       "vs_ema21": "+6.51%",
       "near_ema": [],
-      "vol_1w": "19.7%",
-      "dollar_volume": "$60M",
-      "rs_1m": "+63.90%",
+      "vol_1w": "19.8%",
+      "dollar_volume": "$61M",
+      "rs_1m": "+63.92%",
       "aligned": true
     }
   ]

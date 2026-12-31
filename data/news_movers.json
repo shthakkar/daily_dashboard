@@ -1,41 +1,23 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30T21:07:37.357581+00:00",
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T14:09:08.840656+00:00",
   "stocks": [
     {
-      "ticker": "DFLI",
-      "price": "$4.00",
-      "change": "+173.97%",
-      "volume": "123.2M",
-      "avg_volume": "55.6K",
-      "rel_volume": "2218.1x",
-      "high_dollar_volume": true
-    },
-    {
-      "ticker": "CYCU",
-      "price": "$2.10",
-      "change": "+131.99%",
-      "volume": "115.3M",
-      "avg_volume": "963.1K",
-      "rel_volume": "119.7x",
+      "ticker": "TONX",
+      "price": "$1.81",
+      "change": "+33.09%",
+      "volume": "6.9M",
+      "avg_volume": "415.4K",
+      "rel_volume": "334.2x",
       "high_dollar_volume": false
     },
     {
-      "ticker": "OBAI",
+      "ticker": "GPUS",
       "price": "$0.12",
-      "change": "-18.41%",
-      "volume": "68.9M",
-      "avg_volume": "1.1M",
-      "rel_volume": "60.2x",
-      "high_dollar_volume": false
-    },
-    {
-      "ticker": "XRX",
-      "price": "$1.37",
-      "change": "-10.46%",
-      "volume": "49.5M",
-      "avg_volume": "13.9M",
-      "rel_volume": "3.6x",
+      "change": "-0.17%",
+      "volume": "6.6M",
+      "avg_volume": "29.7M",
+      "rel_volume": "4.5x",
       "high_dollar_volume": false
     }
   ]
