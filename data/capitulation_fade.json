@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31T21:11:32.058507+00:00",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T14:13:00.372270+00:00",
   "stocks": [],
   "spy_context": {
-    "last_close": 723.37,
-    "chg_3d_pct": -2.06,
-    "chg_5d_pct": -1.51,
-    "vs_sma20_pct": 0.38
+    "last_close": 723.41,
+    "chg_3d_pct": -2.05,
+    "chg_5d_pct": -1.5,
+    "vs_sma20_pct": 0.39
   }
 }

@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31T21:11:32.064297+00:00",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T14:13:00.382433+00:00",
   "stocks": [
     {
       "ticker": "CDW",
       "tightness": 3.5,
       "rating": "Wide",
       "close": 186.96,
-      "avg_rank": 0.9297
+      "avg_rank": 0.9293
     },
     {
       "ticker": "GKOS",
       "tightness": 2.8,
       "rating": "Wide",
-      "close": 273.23,
+      "close": 273.18,
       "avg_rank": 0.942
     },
     {
@@ -27,8 +27,8 @@
       "ticker": "HNGE",
       "tightness": 2.7,
       "rating": "Wide",
-      "close": 130.88,
-      "avg_rank": 0.9642
+      "close": 130.89,
+      "avg_rank": 0.9646
     },
     {
       "ticker": "LSCC",
@@ -42,13 +42,13 @@
       "tightness": 1.4,
       "rating": "Wide",
       "close": 34.59,
-      "avg_rank": 0.949
+      "avg_rank": 0.9486
     },
     {
       "ticker": "BAH",
       "tightness": 1.3,
       "rating": "Wide",
-      "close": 109.95,
+      "close": 109.92,
       "avg_rank": 0.9502
     },
     {
@@ -84,21 +84,21 @@
       "tightness": 1.0,
       "rating": "Wide",
       "close": 514.17,
-      "avg_rank": 0.9708
+      "avg_rank": 0.9704
     },
     {
       "ticker": "RBLX",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 78.69,
+      "close": 78.7,
       "avg_rank": 0.9531
     },
     {
       "ticker": "RBRK",
       "tightness": 1.0,
       "rating": "Wide",
-      "close": 168.05,
-      "avg_rank": 0.9889
+      "close": 167.97,
+      "avg_rank": 0.9885
     },
     {
       "ticker": "S",
